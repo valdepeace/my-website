@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0.1111111111111111%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.1142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A80.03%2C%22crossings%22%3A0%2C%22bends%22%3A4%2C%22length%22%3A1019.2%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22reversals%22%3A4%2C%22startLag%22%3A0.7777777777777778%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.1142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A173.86%2C%22crossings%22%3A0%2C%22bends%22%3A8%2C%22length%22%3A2599%2C%22stretch%22%3A1.12%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A3%2C%22startLag%22%3A0.7777777777777778%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A215.61%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A3467.5%2C%22stretch%22%3A1.39%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A4%2C%22startLag%22%3A0.7777777777777778%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A217.47%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A3404%2C%22stretch%22%3A1.4%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A156.89%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A4719.5%2C%22stretch%22%3A1.74%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A4%2C%22startLag%22%3A0.7777777777777778%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A218.87%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A3406%2C%22stretch%22%3A1.41%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0.7777777777777778%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A232.3%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A4766%2C%22stretch%22%3A2.06%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0.7777777777777778%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A247.37%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A6540.5%2C%22stretch%22%3A2.44%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1070 1195" data-reader-fit="intrinsic-height" data-reader-min-text="7.5" data-reader-primary-text="10" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 12.348s; width: 1070px; height: 1195px; min-width: 0px;" width="1070" height="1195" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
+<svg data-layout-choice="%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0.09090909090909091%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A11%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A5.514285714285714%2C%22narrowCards%22%3A0%2C%22score%22%3A86.65%2C%22crossings%22%3A0%2C%22bends%22%3A17%2C%22length%22%3A2163.8%2C%22stretch%22%3A1.06%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1223 1368" data-reader-fit="intrinsic-height" data-reader-min-text="7.5" data-reader-primary-text="10" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 19.548s; width: 1223px; height: 1368px; min-width: 0px;" width="1223" height="1368" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -561,149 +561,194 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-ripple { 
   0% { r: 2px; opacity: var(--flow-peak, 0.6); }
-  11.044%, 100% { r: 20px; opacity: 0; }
+  6.976%, 100% { r: 20px; opacity: 0; }
 }
 @keyframes archify-relay-comet-0 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.767% { opacity: var(--flow-peak, 0.9); }
-  12.884% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  15.24%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.116% { opacity: var(--flow-peak, 0.9); }
+  11.08% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.569%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-0 { 
-  0%, 3.865% { opacity: 0; }
-  12.884% { opacity: var(--flow-peak, 0.3); }
-  26.137%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  11.08% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  19.451%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-1 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.767% { opacity: var(--flow-peak, 0.9); }
-  10.631% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.987%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  0.781% { opacity: var(--flow-peak, 0.9); }
+  3.906% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  5.395%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-1 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.631% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  23.883%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  3.906% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  12.277%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.237% { opacity: var(--flow-peak, 0.9); }
-  6.185% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  8.541%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  0.781% { opacity: var(--flow-peak, 0.9); }
+  3.906% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  5.395%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.185% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  19.437%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  3.906% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  12.277%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.237% { opacity: var(--flow-peak, 0.9); }
-  6.185% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  8.541%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.116% { opacity: var(--flow-peak, 0.9); }
+  10.316% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.805%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-3 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.185% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  19.437%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.316% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.687%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-4 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.767% { opacity: var(--flow-peak, 0.9); }
-  9.044% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  11.4%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  0.781% { opacity: var(--flow-peak, 0.9); }
+  3.906% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  5.395%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-4 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  9.044% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  22.297%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  3.906% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  12.277%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-5 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.237% { opacity: var(--flow-peak, 0.9); }
-  6.185% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  8.541%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.116% { opacity: var(--flow-peak, 0.9); }
+  6.829% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  8.317%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-5 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.185% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  19.437%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  6.829% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  15.2%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-6 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.237% { opacity: var(--flow-peak, 0.9); }
-  6.185% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  8.541%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  0.781% { opacity: var(--flow-peak, 0.9); }
+  3.906% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  5.395%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-6 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.185% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  19.437%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  3.906% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  12.277%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-7 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.237% { opacity: var(--flow-peak, 0.9); }
-  6.185% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  8.541%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.116% { opacity: var(--flow-peak, 0.9); }
+  6.535% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  8.023%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-7 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.185% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  19.437%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  6.535% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  14.906%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-8 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  0.853% { opacity: var(--flow-peak, 0.9); }
+  4.265% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  5.753%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-8 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  4.265% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  12.636%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-9 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.116% { opacity: var(--flow-peak, 0.9); }
+  8.172% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  9.66%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-9 { 
+  0%, 2.451% { opacity: 0; }
+  8.172% { opacity: var(--flow-peak, 0.3); }
+  16.542%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-10 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.116% { opacity: var(--flow-peak, 0.9); }
+  11.679% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  13.167%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-10 { 
+  0%, 3.504% { opacity: 0; }
+  11.679% { opacity: var(--flow-peak, 0.3); }
+  20.05%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
   0% { filter: var(--ambient-node-base-filter, none); }
-  1.767%, 6.185% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  17.67% { filter: var(--ambient-node-base-filter, none); }
+  1.116%, 3.906% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  11.161% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-1 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  10.631% { filter: var(--ambient-node-base-filter, none); }
-  12.398%, 16.815% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  28.301% { filter: var(--ambient-node-base-filter, none); }
+  11.08% { filter: var(--ambient-node-base-filter, none); }
+  12.197%, 14.987% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  22.242% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-2 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  18.288% { filter: var(--ambient-node-base-filter, none); }
-  20.055%, 24.472% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  35.958% { filter: var(--ambient-node-base-filter, none); }
+  15.917% { filter: var(--ambient-node-base-filter, none); }
+  17.033%, 19.823% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  27.078% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  25.945% { filter: var(--ambient-node-base-filter, none); }
-  27.712%, 32.129% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  43.615% { filter: var(--ambient-node-base-filter, none); }
+  20.754% { filter: var(--ambient-node-base-filter, none); }
+  21.87%, 24.66% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  31.915% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-4 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  36.461% { filter: var(--ambient-node-base-filter, none); }
-  38.228%, 42.646% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  54.131% { filter: var(--ambient-node-base-filter, none); }
+  32% { filter: var(--ambient-node-base-filter, none); }
+  33.116%, 35.907% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  43.161% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-5 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  44.118% { filter: var(--ambient-node-base-filter, none); }
-  45.885%, 50.303% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  61.789% { filter: var(--ambient-node-base-filter, none); }
+  36.837% { filter: var(--ambient-node-base-filter, none); }
+  37.953%, 40.743% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  47.998% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-6 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  51.775% { filter: var(--ambient-node-base-filter, none); }
-  53.542%, 57.96% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  69.446% { filter: var(--ambient-node-base-filter, none); }
+  44.596% { filter: var(--ambient-node-base-filter, none); }
+  45.712%, 48.502% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  55.757% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-7 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  66.132% { filter: var(--ambient-node-base-filter, none); }
-  67.899%, 72.317% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  83.802% { filter: var(--ambient-node-base-filter, none); }
+  49.432% { filter: var(--ambient-node-base-filter, none); }
+  50.548%, 53.338% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  60.593% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-8 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  59.433% { filter: var(--ambient-node-base-filter, none); }
-  61.2%, 65.617% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  77.103% { filter: var(--ambient-node-base-filter, none); }
+  56.897% { filter: var(--ambient-node-base-filter, none); }
+  58.013%, 60.804% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  68.059% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-9 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  62.093% { filter: var(--ambient-node-base-filter, none); }
+  63.209%, 65.999% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  73.254% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-10 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  65.999% { filter: var(--ambient-node-base-filter, none); }
+  67.115%, 69.905% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  77.16% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
 :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
@@ -725,7 +770,7 @@ svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask:not(.c-pill) { rx: 7px; str
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
 :root, svg { --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --text-heading: color-mix(in srgb, #94a3b8 70%, #ffffff); --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: #94a3b8; --mask: #0f172a; --sigil-fill-mix: 25%; --sigil-stroke-mix: 95%; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --frontend-card-fill: rgba(8, 51, 68, 0.4); --backend-card-fill: rgba(6, 78, 59, 0.4); --database-card-fill: rgba(76, 29, 149, 0.4); --cloud-card-fill: rgba(120, 53, 15, 0.3); --security-card-fill: rgba(136, 19, 55, 0.4); --messagebus-card-fill: rgba(251, 146, 60, 0.3); --external-card-fill: rgba(30, 41, 59, 0.5); --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; --reader-accent: ; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
-</style><rect x="0" y="0" width="1070" height="1195" fill="#020617"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="1223" height="1368" fill="#020617"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1105,15 +1150,17 @@ opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
         <title id="archify-diagram-title">Superpowers: how it works</title>
         <desc id="archify-diagram-description">A workflow diagram generated by Archify.
-hook · SessionStart hook — injects using-superpowers. Reads the skill file and emits it as additionalContext in the JSON dialect of the current harness. It injects text only; it blocks nothing.
-brain · brainstorming — questions, play back, design. Draws out intent, plays understanding back, writes and commits a design doc.
-gate · HARD-GATE — no building before approval. Writing product code, scaffolding or installing is forbidden until the human approves the design.
-h_ok · Human approves design — and reviews the plan. Approval of the design (and plan) is a human step.
-plan · writing-plans — bite-sized tasks with tests. Plan with exact files and verification steps; saved under docs/superpowers/plans/.
-impl · Implementer subagent — fresh context per task, TDD. One fresh subagent per task given a constructed brief, never the session history. TDD iron law: no production code without a failing test.
-rev · Task review subagent — spec compliance + code quality. A reviewer subagent checks each task; approval is model judgement.
-verify · Verify before 'done' — fresh evidence, then finish branch. No completion claims without a verification command run in the same message; then finishing-a-development-branch (merge, PR or keep).
-x_fix · Review rejects — fix loop, re-review. Findings go to a fix loop before the task is marked complete.</desc>
+gate · HARD-GATE — A text block in the brainstorming skill: nothing gets built (product code, scaffolding, dependency installs, implementation skills) until the human approves the design. Only the model's compliance holds it; no hook or script checks it.
+rev · Task review subagent — After each task a fresh reviewer subagent returns a spec verdict and a quality verdict. The controller is told never to skip it or accept a report missing either verdict. Approval is the reviewer model's judgement.
+final · Final review + finish branch — When no tasks remain: a whole-branch review on the most capable model, then finishing-a-development-branch, whose Step 1 tells the model to run the full test suite and stop on failures before it offers merge, PR or keep. verification-before-completion is referenced by executing-plans (the inline mode), not by this subagent flow.
+hook · Session hook — Registered for startup, clear and compact. It reads the using-superpowers skill and prints it as additionalContext in the JSON dialect of the current harness (Cursor, Claude Code, Copilot/SDK). It injects text only and blocks nothing.
+brain · brainstorming skill — The injected skill says to invoke a matching skill before any response; 'let's build X' routes to brainstorming. The skill has the model lay out approaches, get one picked, write a design doc under docs/superpowers/specs/ and commit it.
+h_ok · Human approves design — The skill's step list requires the human partner's approval of the design doc before invoking writing-plans. If they opted out of the questions, the gate goes with it.
+plan · writing-plans skill — Writes the implementation plan to docs/superpowers/plans/YYYY-MM-DD-&lt;feature&gt;.md and self-reviews it before handoff.
+h_plan · Human reviews plan — The model links the plan and asks the user to review it and choose subagent-driven or native execution; only subagent-driven is drawn here.
+impl · Implementer subagent — One fresh implementer per task, never in parallel, given a brief file rather than the session history. TDD is applied only 'if task says to' in the implementer prompt; the iron law 'no production code without a failing test first' lives in the test-driven-development skill.
+pkg · review-package script — On a DONE report the controller runs scripts/review-package PLAN BASE HEAD, which writes the commit list, stat and full diff to one file that the reviewer reads. A helper script only; it judges nothing.
+x_fix · Fix loop, max 5 rounds — Triggered by spec fail, a Critical or Important finding, or a confirmed gap. The implementer fixes and a scoped re-review follows; at the cap the controller adjudicates, parks or rules, and records it in the ledger. Minor findings never enter the loop. Enforced by prompt text, not code.</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -1170,18 +1217,18 @@ x_fix · Review rejects — fix loop, re-review. Findings go to a fix loop befor
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Swimlanes -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="52" width="1038" height="145" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="52" width="1191" height="129" rx="10" class="c-lane" stroke-width="1"/>
         <text x="30" y="74" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="217" width="1038" height="145" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="239" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="201" width="1191" height="162" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="223" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="382" width="1038" height="145" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="404" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="383" width="1191" height="146" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="405" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="547" width="1038" height="151" rx="10" class="c-lane" stroke-width="1"/>
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="553" width="1026" height="139" rx="8" class="c-security-group" stroke-width="1"/>
-        <text x="30" y="569" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="549" width="1191" height="135" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="555" width="1179" height="123" rx="8" class="c-security-group" stroke-width="1"/>
+        <text x="30" y="571" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
 
         <!-- Phase headers -->
 
@@ -1190,170 +1237,222 @@ x_fix · Review rejects — fix loop, re-review. Findings go to a fix loop befor
 
 
         <!-- Edge paths -->
-        <path data-edge-from="rev" data-edge-to="x_fix" data-edge-label="spec or quality issue" data-edge-key="0" data-edge-id="exit" data-edge-authored-index="7" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="766.8000000000001,346;766.8000000000001,591" d="M 766.8000000000001 346 L 766.8000000000001 591" class="a-security" data-animate="edge" style="--step: 8;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="hook" data-edge-to="brain" data-edge-label="load skills" data-edge-key="1" data-edge-id="step-0" data-edge-authored-index="0" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="24,468.5;8,468.5;8,372;80,372;80,346" d="M 24 468.5 L 15.68 468.5 Q 8 468.5 8 460.82 L 8 380 Q 8 372 16 372 L 73.5 372 Q 80 372 80 365.5 L 80 346" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="brain" data-edge-to="gate" data-edge-label="check design" data-edge-key="2" data-edge-id="step-1" data-edge-authored-index="1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="126,303.5;201.60000000000002,303.5" d="M 126 303.5 L 201.60000000000002 303.5" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="gate" data-edge-to="h_ok" data-edge-label="request signoff" data-edge-key="3" data-edge-id="step-2" data-edge-authored-index="2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="277.6,261;277.6,181" d="M 277.6 261 L 277.6 181" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="h_ok" data-edge-to="plan" data-edge-label="approve" data-edge-key="4" data-edge-id="step-3" data-edge-authored-index="3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="317.6,138.5;371.6,138.5;371.6,261" d="M 317.6 138.5 L 359.6 138.5 Q 371.6 138.5 371.6 150.5 L 371.6 261" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="plan" data-edge-to="impl" data-edge-label="assign tasks" data-edge-key="5" data-edge-id="step-4" data-edge-authored-index="4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="417.6,303.5;493.20000000000005,303.5" d="M 417.6 303.5 L 493.20000000000005 303.5" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="impl" data-edge-to="rev" data-edge-label="submit patch" data-edge-key="6" data-edge-id="step-5" data-edge-authored-index="5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="625.2,303.5;700.8000000000001,303.5" d="M 625.2 303.5 L 700.8000000000001 303.5" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="rev" data-edge-to="verify" data-edge-label="check outcome" data-edge-key="7" data-edge-id="step-6" data-edge-authored-index="6" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="832.8000000000001,303.5;913.2,303.5" d="M 832.8000000000001 303.5 L 913.2 303.5" class="a-emphasis" data-animate="edge" style="--step: 6;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="hook" data-edge-to="brain" data-edge-label="skill-use rule in context" data-edge-key="0" data-edge-id="e1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="24,470;8,470;8,365;170,365;170,320;154,320" d="M 24 470 L 15.68 470 Q 8 470 8 462.32 L 8 373 Q 8 365 16 365 L 162 365 Q 170 365 170 357 L 170 324 Q 170 320 166 320 L 154 320" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="brain" data-edge-to="gate" data-edge-label="design doc written" data-edge-key="1" data-edge-id="e2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="154,296;258.4,296" d="M 154 296 L 258.4 296" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="gate" data-edge-to="h_ok" data-edge-label="build blocked until approval" data-edge-key="2" data-edge-id="e3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="328.4,245;328.4,165" d="M 328.4 245 L 328.4 165" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="h_ok" data-edge-to="plan" data-edge-label="approved: writing-plans" data-edge-key="3" data-edge-id="e4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="328.4,96;328.4,80;410.4,80;410.4,229;468.4,229;468.4,245" d="M 328.4 96 L 328.4 87.68 Q 328.4 80 336.08 80 L 402.4 80 Q 410.4 80 410.4 88 L 410.4 221 Q 410.4 229 418.4 229 L 464.4 229 Q 468.4 229 468.4 233 L 468.4 245" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="plan" data-edge-to="h_plan" data-edge-label="plan saved, user reviews" data-edge-key="4" data-edge-id="e5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="492.4,245;492.4,165" d="M 492.4 245 L 492.4 165" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="h_plan" data-edge-to="impl" data-edge-label="subagent-driven chosen" data-edge-key="5" data-edge-id="e6" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="552.4,130.5;568.4,130.5;568.4,191;652.4,191;652.4,245" d="M 552.4 130.5 L 560.72 130.5 Q 568.4 130.5 568.4 138.18 L 568.4 183 Q 568.4 191 576.4 191 L 644.4 191 Q 652.4 191 652.4 199 L 652.4 245" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="impl" data-edge-to="pkg" data-edge-label="report status DONE" data-edge-key="6" data-edge-id="e7" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="652.4,347;652.4,427" d="M 652.4 347 L 652.4 427" class="a-emphasis" data-animate="edge" style="--step: 6;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="pkg" data-edge-to="rev" data-edge-label="diff file path" data-edge-key="7" data-edge-id="e8" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="676.4,427;676.4,411;725.4,411;725.4,296;750.4,296" d="M 676.4 427 L 676.4 418.68 Q 676.4 411 684.0799999999999 411 L 717.4 411 Q 725.4 411 725.4 403 L 725.4 302.25 Q 725.4 296 731.65 296 L 750.4 296" class="a-emphasis" data-animate="edge" style="--step: 7;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="rev" data-edge-to="final" data-edge-label="approved, no tasks left" data-edge-key="8" data-edge-id="e9" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="882.4,296;1010.8,296" d="M 882.4 296 L 1010.8 296" class="a-emphasis" data-animate="edge" style="--step: 8;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="rev" data-edge-to="x_fix" data-edge-label="spec fail or Critical finding" data-edge-key="9" data-edge-id="e_fix" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="816.4,347;816.4,593" d="M 816.4 347 L 816.4 593" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="x_fix" data-edge-to="rev" data-edge-label="scoped re-review" data-edge-key="10" data-edge-id="e_fix_back" data-composition-routing="workflow-v2-auto" data-edge-role="branch" data-composition-points="888.4,627.5;904.4,627.5;904.4,442.5;840.4,442.5;840.4,347" d="M 888.4 627.5 L 896.72 627.5 Q 904.4 627.5 904.4 619.82 L 904.4 450.5 Q 904.4 442.5 896.4 442.5 L 848.4 442.5 Q 840.4 442.5 840.4 434.5 L 840.4 347" class="a-dashed" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-dashed)" marker-end="url(#arrowhead-dashed)"/>
 
         <!-- Nodes -->
-        <g id="node-h_ok" data-node-id="h_ok" data-node-detail="and reviews the plan. Approval of the design (and plan) is a human step." data-node-label="Human approves design" tabindex="0" role="button" aria-label="Focus Human approves design, Human" aria-pressed="false" data-node-kind="external" data-node-context="Human" data-node-card="" aria-description="and reviews the plan. Approval of the design (and plan) is a human step.">
+        <g id="node-h_ok" data-node-id="h_ok" data-node-detail="The skill's step list requires the human partner's approval of the design doc before invoking writing-plans. If they opted out of the questions, the gate goes with it." data-node-label="Human approves design" tabindex="0" role="button" aria-label="Focus Human approves design, Human" aria-pressed="false" data-node-kind="external" data-node-context="Human" data-node-card="" aria-description="The skill's step list requires the human partner's approval of the design doc before invoking writing-plans. If they opted out of the questions, the gate goes with it.">
           <title>Human approves design · Human</title>
-          <rect x="177.60000000000002" y="96" width="140" height="85" rx="8" class="c-mask"/>
-          <rect x="177.60000000000002" y="96" width="140" height="85" rx="8" class="c-external" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(186.60000000000002 132.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="258.4" y="96" width="140" height="69" rx="8" class="c-mask"/>
+          <rect x="258.4" y="96" width="140" height="69" rx="8" class="c-external" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(267.4 124.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" x="206.60000000000002" y="142.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="105"><tspan x="206.60000000000002" dy="-8.5">Human </tspan><tspan x="206.60000000000002" dy="17">approves design</tspan></text>
+          <text data-node-label="" x="287.4" y="134.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="105"><tspan x="287.4" dy="-8.5">Human </tspan><tspan x="287.4" dy="17">approves design</tspan></text>
         </g>
 
-        <g id="node-brain" data-node-id="brain" data-node-detail="questions, play back, design. Draws out intent, plays understanding back, writes and commits a design doc." data-node-label="brainstorming" tabindex="0" role="button" aria-label="Focus brainstorming, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="questions, play back, design. Draws out intent, plays understanding back, writes and commits a design doc.">
-          <title>brainstorming · Host harness + LLM (prompt-driven)</title>
-          <rect x="34" y="261" width="92" height="85" rx="8" class="c-mask"/>
-          <rect x="34" y="261" width="92" height="85" rx="8" class="c-backend" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(43 297.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="63" y="307.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="57"><tspan x="63" dy="-8.5">brainst</tspan><tspan x="63" dy="17">orming</tspan></text>
+        <g id="node-h_plan" data-node-id="h_plan" data-node-detail="The model links the plan and asks the user to review it and choose subagent-driven or native execution; only subagent-driven is drawn here." data-node-label="Human reviews plan" tabindex="0" role="button" aria-label="Focus Human reviews plan, picks execution mode, Human" aria-pressed="false" data-node-kind="external" data-node-sublabel="picks execution mode" data-node-context="Human" data-node-card="" aria-description="The model links the plan and asks the user to review it and choose subagent-driven or native execution; only subagent-driven is drawn here.">
+          <title>Human reviews plan · picks execution mode · Human</title>
+          <rect x="432.4" y="96" width="120" height="69" rx="8" class="c-mask"/>
+          <rect x="432.4" y="96" width="120" height="69" rx="8" class="c-external" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(441.4 116) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
+            <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
+          </g></g>
+          <text data-node-label="" x="461.4" y="126" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="85"><tspan x="461.4" dy="-8.5">Human </tspan><tspan x="461.4" dy="17">reviews plan</tspan></text>
+          <text x="438.4" y="151" class="t-muted" font-size="8" text-anchor="start" data-card-width="108">picks execution mode</text>
         </g>
 
-        <g id="node-gate" data-node-id="gate" data-node-detail="no building before approval. Writing product code, scaffolding or installing is forbidden until the human approves the design." data-node-label="HARD-GATE" tabindex="0" role="button" aria-label="Focus HARD-GATE, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="security" data-node-tag="prompt-only" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="no building before approval. Writing product code, scaffolding or installing is forbidden until the human approves the design.">
-          <title>HARD-GATE · Host harness + LLM (prompt-driven) · prompt-only</title>
-          <rect x="201.60000000000002" y="261" width="92" height="85" rx="8" class="c-mask"/>
-          <rect x="201.60000000000002" y="261" width="92" height="85" rx="8" class="c-security" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(210.60000000000002 289) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-brain" data-node-id="brain" data-node-detail="The injected skill says to invoke a matching skill before any response; 'let's build X' routes to brainstorming. The skill has the model lay out approaches, get one picked, write a design doc under docs/superpowers/specs/ and commit it." data-node-label="brainstorming skill" tabindex="0" role="button" aria-label="Focus brainstorming skill, approaches, then written design, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="approaches, then written design" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="The injected skill says to invoke a matching skill before any response; 'let's build X' routes to brainstorming. The skill has the model lay out approaches, get one picked, write a design doc under docs/superpowers/specs/ and commit it.">
+          <title>brainstorming skill · approaches, then written design · Host harness + LLM (prompt-driven)</title>
+          <rect x="30" y="245" width="124" height="102" rx="8" class="c-mask"/>
+          <rect x="30" y="245" width="124" height="102" rx="8" class="c-backend" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(39 273) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
+          </g></g>
+          <text data-node-label="" x="59" y="283" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="89"><tspan x="59" dy="-8.5">brainstorming</tspan><tspan x="59" dy="17"> skill</tspan></text>
+          <text x="36" y="316.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="112"><tspan x="36" dy="-8.5">approaches, then </tspan><tspan x="36" dy="17">written design</tspan></text>
+        </g>
+
+        <g id="node-gate" data-node-id="gate" data-node-detail="A text block in the brainstorming skill: nothing gets built (product code, scaffolding, dependency installs, implementation skills) until the human approves the design. Only the model's compliance holds it; no hook or script checks it." data-node-label="HARD-GATE" tabindex="0" role="button" aria-label="Focus HARD-GATE, no building before approval, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="security" data-node-sublabel="no building before approval" data-node-tag="prompt-only" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="A text block in the brainstorming skill: nothing gets built (product code, scaffolding, dependency installs, implementation skills) until the human approves the design. Only the model's compliance holds it; no hook or script checks it.">
+          <title>HARD-GATE · no building before approval · Host harness + LLM (prompt-driven) · prompt-only</title>
+          <rect x="258.4" y="245" width="140" height="102" rx="8" class="c-mask"/>
+          <rect x="258.4" y="245" width="140" height="102" rx="8" class="c-security" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(267.4 265.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g></g>
-          <text data-node-label="" x="230.60000000000002" y="299" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="57"><tspan x="230.60000000000002" dy="-8.5">HARD-</tspan><tspan x="230.60000000000002" dy="17">GATE</tspan></text>
-          <text x="207.60000000000002" y="324" class="t-security" font-size="7" text-anchor="start" data-card-width="80">prompt-only</text>
+          <text data-node-label="" x="287.4" y="275.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="105">HARD-GATE</text>
+          <text x="264.4" y="300.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="128"><tspan x="264.4" dy="-8.5">no building </tspan><tspan x="264.4" dy="17">before approval</tspan></text>
+          <text x="264.4" y="322.5" class="t-security" font-size="7" text-anchor="start" data-card-width="128">prompt-only</text>
         </g>
 
-        <g id="node-plan" data-node-id="plan" data-node-detail="bite-sized tasks with tests. Plan with exact files and verification steps; saved under docs/superpowers/plans/." data-node-label="writing-plans" tabindex="0" role="button" aria-label="Focus writing-plans, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="bite-sized tasks with tests. Plan with exact files and verification steps; saved under docs/superpowers/plans/.">
-          <title>writing-plans · Host harness + LLM (prompt-driven)</title>
-          <rect x="325.6" y="261" width="92" height="85" rx="8" class="c-mask"/>
-          <rect x="325.6" y="261" width="92" height="85" rx="8" class="c-backend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(334.6 297.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="354.6" y="307.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="57"><tspan x="354.6" dy="-8.5">writing</tspan><tspan x="354.6" dy="17">-plans</tspan></text>
+        <g id="node-plan" data-node-id="plan" data-node-detail="Writes the implementation plan to docs/superpowers/plans/YYYY-MM-DD-&lt;feature&gt;.md and self-reviews it before handoff." data-node-label="writing-plans skill" tabindex="0" role="button" aria-label="Focus writing-plans skill, bite-sized tasks and tests, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="bite-sized tasks and tests" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="Writes the implementation plan to docs/superpowers/plans/YYYY-MM-DD-&lt;feature&gt;.md and self-reviews it before handoff.">
+          <title>writing-plans skill · bite-sized tasks and tests · Host harness + LLM (prompt-driven)</title>
+          <rect x="430.4" y="245" width="124" height="102" rx="8" class="c-mask"/>
+          <rect x="430.4" y="245" width="124" height="102" rx="8" class="c-backend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(439.4 273) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
+          </g></g>
+          <text data-node-label="" x="459.4" y="283" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="89"><tspan x="459.4" dy="-8.5">writing-plans</tspan><tspan x="459.4" dy="17"> skill</tspan></text>
+          <text x="436.4" y="316.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="112"><tspan x="436.4" dy="-8.5">bite-sized </tspan><tspan x="436.4" dy="17">tasks and tests</tspan></text>
         </g>
 
-        <g id="node-impl" data-node-id="impl" data-node-detail="fresh context per task, TDD. One fresh subagent per task given a constructed brief, never the session history. TDD iron law: no production code without a failing test." data-node-label="Implementer subagent" tabindex="0" role="button" aria-label="Focus Implementer subagent, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="fresh context per task, TDD. One fresh subagent per task given a constructed brief, never the session history. TDD iron law: no production code without a failing test.">
-          <title>Implementer subagent · Host harness + LLM (prompt-driven)</title>
-          <rect x="493.20000000000005" y="261" width="132" height="85" rx="8" class="c-mask"/>
-          <rect x="493.20000000000005" y="261" width="132" height="85" rx="8" class="c-backend" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(502.20000000000005 297.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="522.2" y="307.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="97"><tspan x="522.2" dy="-8.5">Implementer </tspan><tspan x="522.2" dy="17">subagent</tspan></text>
+        <g id="node-impl" data-node-id="impl" data-node-detail="One fresh implementer per task, never in parallel, given a brief file rather than the session history. TDD is applied only 'if task says to' in the implementer prompt; the iron law 'no production code without a failing test first' lives in the test-driven-development skill." data-node-label="Implementer subagent" tabindex="0" role="button" aria-label="Focus Implementer subagent, fresh context per task, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="fresh context per task" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="One fresh implementer per task, never in parallel, given a brief file rather than the session history. TDD is applied only 'if task says to' in the implementer prompt; the iron law 'no production code without a failing test first' lives in the test-driven-development skill.">
+          <title>Implementer subagent · fresh context per task · Host harness + LLM (prompt-driven)</title>
+          <rect x="586.4" y="245" width="132" height="102" rx="8" class="c-mask"/>
+          <rect x="586.4" y="245" width="132" height="102" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="bot" class="semantic-sigil s-backend" transform="translate(595.4 281.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <rect x="2.5" y="5" width="11" height="8.5" rx="2.5"/><path d="M8 5V2H6M1 8.5v2m14-2v2M6 8.5v1.6m4-1.6v1.6"/>
+          </g></g>
+          <text data-node-label="" x="615.4" y="291.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="97"><tspan x="615.4" dy="-8.5">Implementer </tspan><tspan x="615.4" dy="17">subagent</tspan></text>
+          <text x="592.4" y="316.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="120">fresh context per task</text>
         </g>
 
-        <g id="node-rev" data-node-id="rev" data-node-detail="spec compliance + code quality. A reviewer subagent checks each task; approval is model judgement." data-node-label="Task review subagent" tabindex="0" role="button" aria-label="Focus Task review subagent, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="security" data-node-tag="prompt-only" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="spec compliance + code quality. A reviewer subagent checks each task; approval is model judgement.">
-          <title>Task review subagent · Host harness + LLM (prompt-driven) · prompt-only</title>
-          <rect x="700.8000000000001" y="261" width="132" height="85" rx="8" class="c-mask"/>
-          <rect x="700.8000000000001" y="261" width="132" height="85" rx="8" class="c-security" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(709.8000000000001 289) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-rev" data-node-id="rev" data-node-detail="After each task a fresh reviewer subagent returns a spec verdict and a quality verdict. The controller is told never to skip it or accept a report missing either verdict. Approval is the reviewer model's judgement." data-node-label="Task review subagent" tabindex="0" role="button" aria-label="Focus Task review subagent, spec compliance + quality, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="security" data-node-sublabel="spec compliance + quality" data-node-tag="prompt-only" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="After each task a fresh reviewer subagent returns a spec verdict and a quality verdict. The controller is told never to skip it or accept a report missing either verdict. Approval is the reviewer model's judgement.">
+          <title>Task review subagent · spec compliance + quality · Host harness + LLM (prompt-driven) · prompt-only</title>
+          <rect x="750.4" y="245" width="132" height="102" rx="8" class="c-mask"/>
+          <rect x="750.4" y="245" width="132" height="102" rx="8" class="c-security" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(759.4 265.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g></g>
-          <text data-node-label="" x="729.8000000000001" y="299" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="97"><tspan x="729.8000000000001" dy="-8.5">Task review </tspan><tspan x="729.8000000000001" dy="17">subagent</tspan></text>
-          <text x="706.8000000000001" y="324" class="t-security" font-size="7" text-anchor="start" data-card-width="120">prompt-only</text>
+          <text data-node-label="" x="779.4" y="275.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="97"><tspan x="779.4" dy="-8.5">Task review </tspan><tspan x="779.4" dy="17">subagent</tspan></text>
+          <text x="756.4" y="309" class="t-muted" font-size="8" text-anchor="start" data-card-width="120"><tspan x="756.4" dy="-8.5">spec compliance </tspan><tspan x="756.4" dy="17">+ quality</tspan></text>
+          <text x="756.4" y="331" class="t-security" font-size="7" text-anchor="start" data-card-width="120">prompt-only</text>
         </g>
 
-        <g id="node-verify" data-node-id="verify" data-node-detail="fresh evidence, then finish branch. No completion claims without a verification command run in the same message; then finishing-a-development-branch (merge, PR or keep)." data-node-label="Verify before 'done'" tabindex="0" role="button" aria-label="Focus Verify before 'done', Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="security" data-node-tag="prompt-only" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="fresh evidence, then finish branch. No completion claims without a verification command run in the same message; then finishing-a-development-branch (merge, PR or keep).">
-          <title>Verify before 'done' · Host harness + LLM (prompt-driven) · prompt-only</title>
-          <rect x="913.2" y="261" width="132" height="85" rx="8" class="c-mask"/>
-          <rect x="913.2" y="261" width="132" height="85" rx="8" class="c-security" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(922.2 289) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-final" data-node-id="final" data-node-detail="When no tasks remain: a whole-branch review on the most capable model, then finishing-a-development-branch, whose Step 1 tells the model to run the full test suite and stop on failures before it offers merge, PR or keep. verification-before-completion is referenced by executing-plans (the inline mode), not by this subagent flow." data-node-label="Final review + finish branch" tabindex="0" role="button" aria-label="Focus Final review + finish branch, tests, then merge/PR/keep, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="security" data-node-sublabel="tests, then merge/PR/keep" data-node-tag="prompt-only" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="When no tasks remain: a whole-branch review on the most capable model, then finishing-a-development-branch, whose Step 1 tells the model to run the full test suite and stop on failures before it offers merge, PR or keep. verification-before-completion is referenced by executing-plans (the inline mode), not by this subagent flow.">
+          <title>Final review + finish branch · tests, then merge/PR/keep · Host harness + LLM (prompt-driven) · prompt-only</title>
+          <rect x="1010.8" y="245" width="188" height="102" rx="8" class="c-mask"/>
+          <rect x="1010.8" y="245" width="188" height="102" rx="8" class="c-security" data-animate="node" style="--step: 9; --flow-node-name: archify-relay-node-9;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(1019.8 274) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g></g>
-          <text data-node-label="" x="942.2" y="299" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="97"><tspan x="942.2" dy="-8.5">Verify </tspan><tspan x="942.2" dy="17">before 'done'</tspan></text>
-          <text x="919.2" y="324" class="t-security" font-size="7" text-anchor="start" data-card-width="120">prompt-only</text>
+          <text data-node-label="" x="1039.8" y="284" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="153"><tspan x="1039.8" dy="-8.5">Final review + </tspan><tspan x="1039.8" dy="17">finish branch</tspan></text>
+          <text x="1016.8" y="309" class="t-muted" font-size="8" text-anchor="start" data-card-width="176">tests, then merge/PR/keep</text>
+          <text x="1016.8" y="322.5" class="t-security" font-size="7" text-anchor="start" data-card-width="176">prompt-only</text>
         </g>
 
-        <g id="node-hook" data-node-id="hook" data-node-detail="injects using-superpowers. Reads the skill file and emits it as additionalContext in the JSON dialect of the current harness. It injects text only; it blocks nothing." data-node-label="SessionStart hook" tabindex="0" role="button" aria-label="Focus SessionStart hook, Project code (deterministic)" aria-pressed="false" data-node-kind="messagebus" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="injects using-superpowers. Reads the skill file and emits it as additionalContext in the JSON dialect of the current harness. It injects text only; it blocks nothing.">
-          <title>SessionStart hook · Project code (deterministic) · deterministic</title>
-          <rect x="24" y="426" width="112" height="85" rx="8" class="c-mask"/>
-          <rect x="24" y="426" width="112" height="85" rx="8" class="c-messagebus" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(33 454) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-hook" data-node-id="hook" data-node-detail="Registered for startup, clear and compact. It reads the using-superpowers skill and prints it as additionalContext in the JSON dialect of the current harness (Cursor, Claude Code, Copilot/SDK). It injects text only and blocks nothing." data-node-label="Session hook" tabindex="0" role="button" aria-label="Focus Session hook, SessionStart: inject skill, Project code (deterministic)" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="SessionStart: inject skill" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Registered for startup, clear and compact. It reads the using-superpowers skill and prints it as additionalContext in the JSON dialect of the current harness (Cursor, Claude Code, Copilot/SDK). It injects text only and blocks nothing.">
+          <title>Session hook · SessionStart: inject skill · Project code (deterministic)</title>
+          <rect x="24" y="427" width="136" height="86" rx="8" class="c-mask"/>
+          <rect x="24" y="427" width="136" height="86" rx="8" class="c-messagebus" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(33 447) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/>
             <circle cx="5" cy="4.5" r="1" class="sigil-fill"/>
             <circle cx="10.5" cy="8" r="1" class="sigil-fill"/>
             <circle cx="7" cy="11.5" r="1" class="sigil-fill"/>
           </g></g>
-          <text data-node-label="" x="53" y="464" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="77"><tspan x="53" dy="-8.5">SessionSt</tspan><tspan x="53" dy="17">art hook</tspan></text>
-          <text x="30" y="489" class="t-messagebus" font-size="7" text-anchor="start" data-card-width="100">deterministic</text>
+          <text data-node-label="" x="53" y="457" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="101">Session hook</text>
+          <text x="30" y="482" class="t-muted" font-size="8" text-anchor="start" data-card-width="124"><tspan x="30" dy="-8.5">SessionStart: </tspan><tspan x="30" dy="17">inject skill</tspan></text>
         </g>
 
-        <g id="node-x_fix" data-node-id="x_fix" data-node-detail="fix loop, re-review. Findings go to a fix loop before the task is marked complete." data-node-label="Review rejects" tabindex="0" role="button" aria-label="Focus Review rejects, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-context="Gates &amp; failures" data-node-card="" aria-description="fix loop, re-review. Findings go to a fix loop before the task is marked complete.">
-          <title>Review rejects · Gates &amp; failures</title>
-          <rect x="720.8000000000001" y="591" width="92" height="85" rx="8" class="c-mask"/>
-          <rect x="720.8000000000001" y="591" width="92" height="85" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(729.8000000000001 627.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-pkg" data-node-id="pkg" data-node-detail="On a DONE report the controller runs scripts/review-package PLAN BASE HEAD, which writes the commit list, stat and full diff to one file that the reviewer reads. A helper script only; it judges nothing." data-node-label="review-package script" tabindex="0" role="button" aria-label="Focus review-package script, commit list + diff to a file, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="commit list + diff to a file" data-node-context="Project code (deterministic)" data-node-card="" aria-description="On a DONE report the controller runs scripts/review-package PLAN BASE HEAD, which writes the commit list, stat and full diff to one file that the reviewer reads. A helper script only; it judges nothing.">
+          <title>review-package script · commit list + diff to a file · Project code (deterministic)</title>
+          <rect x="582.4" y="427" width="140" height="86" rx="8" class="c-mask"/>
+          <rect x="582.4" y="427" width="140" height="86" rx="8" class="c-frontend" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(591.4 447) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <rect x="2" y="3" width="12" height="10" rx="2"/>
+            <path d="M2 6.5h12"/>
+            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
+            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
+          </g></g>
+          <text data-node-label="" x="611.4" y="457" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="105"><tspan x="611.4" dy="-8.5">review-package </tspan><tspan x="611.4" dy="17">script</tspan></text>
+          <text x="588.4" y="490.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="128"><tspan x="588.4" dy="-8.5">commit list + </tspan><tspan x="588.4" dy="17">diff to a file</tspan></text>
+        </g>
+
+        <g id="node-x_fix" data-node-id="x_fix" data-node-detail="Triggered by spec fail, a Critical or Important finding, or a confirmed gap. The implementer fixes and a scoped re-review follows; at the cap the controller adjudicates, parks or rules, and records it in the ledger. Minor findings never enter the loop. Enforced by prompt text, not code." data-node-label="Fix loop, max 5 rounds" tabindex="0" role="button" aria-label="Focus Fix loop, max 5 rounds, fix, then scoped re-review, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-sublabel="fix, then scoped re-review" data-node-context="Gates &amp; failures" data-node-card="" aria-description="Triggered by spec fail, a Critical or Important finding, or a confirmed gap. The implementer fixes and a scoped re-review follows; at the cap the controller adjudicates, parks or rules, and records it in the ledger. Minor findings never enter the loop. Enforced by prompt text, not code.">
+          <title>Fix loop, max 5 rounds · fix, then scoped re-review · Gates &amp; failures</title>
+          <rect x="744.4" y="593" width="144" height="69" rx="8" class="c-mask"/>
+          <rect x="744.4" y="593" width="144" height="69" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-10;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(753.4 613) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="749.8000000000001" y="637.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="57"><tspan x="749.8000000000001" dy="-8.5">Review </tspan><tspan x="749.8000000000001" dy="17">rejects</tspan></text>
+          </g></g>
+          <text data-node-label="" x="773.4" y="623" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="109"><tspan x="773.4" dy="-8.5">Fix loop, </tspan><tspan x="773.4" dy="17">max 5 rounds</tspan></text>
+          <text x="750.4" y="648" class="t-muted" font-size="8" text-anchor="start" data-card-width="132">fix, then scoped re-review</text>
         </g>
 
         <!-- Edge labels -->
-        <g data-edge-from="rev" data-edge-to="x_fix" data-edge-label="spec or quality issue" data-edge-key="0" data-edge-id="exit" data-edge-authored-index="7">
-          <rect x="711.4000000000001" y="458.5" width="110.8" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
-          <text x="766.8000000000001" y="468.5" class="t-edge-security" font-size="8" text-anchor="middle">spec or quality issue</text>
+        <g data-edge-from="hook" data-edge-to="brain" data-edge-label="skill-use rule in context" data-edge-key="0" data-edge-id="e1">
+          <rect x="24" y="345" width="130" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="89" y="355" class="t-edge-emphasis" font-size="8" text-anchor="middle">skill-use rule in context</text>
         </g>
-        <g data-edge-from="hook" data-edge-to="brain" data-edge-label="load skills" data-edge-key="1" data-edge-id="step-0" data-edge-authored-index="0">
-          <rect x="12.600000000000001" y="352" width="62.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="44" y="362" class="t-edge-emphasis" font-size="8" text-anchor="middle">load skills</text>
+        <g data-edge-from="brain" data-edge-to="gate" data-edge-label="design doc written" data-edge-key="1" data-edge-id="e2">
+          <rect x="158" y="276" width="96.39999999999999" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="206.2" y="286" class="t-edge-emphasis" font-size="8" text-anchor="middle">design doc written</text>
         </g>
-        <g data-edge-from="brain" data-edge-to="gate" data-edge-label="check design" data-edge-key="2" data-edge-id="step-1" data-edge-authored-index="1">
-          <rect x="130" y="283.5" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="163.8" y="293.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">check design</text>
+        <g data-edge-from="gate" data-edge-to="h_ok" data-edge-label="build blocked until approval" data-edge-key="2" data-edge-id="e3">
+          <rect x="256.2" y="195" width="144.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="328.4" y="205" class="t-edge-emphasis" font-size="8" text-anchor="middle">build blocked until approval</text>
         </g>
-        <g data-edge-from="gate" data-edge-to="h_ok" data-edge-label="request signoff" data-edge-key="3" data-edge-id="step-2" data-edge-authored-index="2">
-          <rect x="279.6" y="234" width="82" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="320.6" y="244" class="t-edge-emphasis" font-size="8" text-anchor="middle">request signoff</text>
+        <g data-edge-from="h_ok" data-edge-to="plan" data-edge-label="approved: writing-plans" data-edge-key="3" data-edge-id="e4">
+          <rect x="309.2" y="60" width="120.39999999999999" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="369.4" y="70" class="t-edge-emphasis" font-size="8" text-anchor="middle">approved: writing-plans</text>
         </g>
-        <g data-edge-from="h_ok" data-edge-to="plan" data-edge-label="approve" data-edge-key="4" data-edge-id="step-3" data-edge-authored-index="3">
-          <rect x="379.6" y="175" width="43.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="401.40000000000003" y="185" class="t-edge-emphasis" font-size="8" text-anchor="middle">approve</text>
+        <g data-edge-from="plan" data-edge-to="h_plan" data-edge-label="plan saved, user reviews" data-edge-key="4" data-edge-id="e5">
+          <rect x="500.4" y="209" width="125.19999999999999" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="563" y="219" class="t-edge-emphasis" font-size="8" text-anchor="middle">plan saved, user reviews</text>
         </g>
-        <g data-edge-from="plan" data-edge-to="impl" data-edge-label="assign tasks" data-edge-key="5" data-edge-id="step-4" data-edge-authored-index="4">
-          <rect x="421.6" y="283.5" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="455.40000000000003" y="293.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">assign tasks</text>
+        <g data-edge-from="h_plan" data-edge-to="impl" data-edge-label="subagent-driven chosen" data-edge-key="5" data-edge-id="e6">
+          <rect x="576.4" y="159" width="115.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="634.1999999999999" y="169" class="t-edge-emphasis" font-size="8" text-anchor="middle">subagent-driven chosen</text>
         </g>
-        <g data-edge-from="impl" data-edge-to="rev" data-edge-label="submit patch" data-edge-key="6" data-edge-id="step-5" data-edge-authored-index="5">
-          <rect x="629.2" y="283.5" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="663" y="293.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">submit patch</text>
+        <g data-edge-from="impl" data-edge-to="pkg" data-edge-label="report status DONE" data-edge-key="6" data-edge-id="e7">
+          <rect x="547.9999999999999" y="391" width="96.39999999999999" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="596.1999999999999" y="401" class="t-edge-emphasis" font-size="8" text-anchor="middle">report status DONE</text>
         </g>
-        <g data-edge-from="rev" data-edge-to="verify" data-edge-label="check outcome" data-edge-key="7" data-edge-id="step-6" data-edge-authored-index="6">
-          <rect x="836.8" y="283.5" width="72.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="873" y="293.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">check outcome</text>
+        <g data-edge-from="pkg" data-edge-to="rev" data-edge-label="diff file path" data-edge-key="7" data-edge-id="e8">
+          <rect x="662.3" y="391" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="700.9" y="401" class="t-edge-emphasis" font-size="8" text-anchor="middle">diff file path</text>
+        </g>
+        <g data-edge-from="rev" data-edge-to="final" data-edge-label="approved, no tasks left" data-edge-key="8" data-edge-id="e9">
+          <rect x="886.3999999999999" y="276" width="120.39999999999999" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="946.5999999999999" y="286" class="t-edge-emphasis" font-size="8" text-anchor="middle">approved, no tasks left</text>
+        </g>
+        <g data-edge-from="rev" data-edge-to="x_fix" data-edge-label="spec fail or Critical finding" data-edge-key="9" data-edge-id="e_fix">
+          <rect x="741.8" y="460" width="149.2" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="816.4" y="470" class="t-edge-security" font-size="8" text-anchor="middle">spec fail or Critical finding</text>
+        </g>
+        <g data-edge-from="x_fix" data-edge-to="rev" data-edge-label="scoped re-review" data-edge-key="10" data-edge-id="e_fix_back">
+          <rect x="848.4" y="391" width="86.8" height="14" rx="7" class="c-mask c-pill c-pill-dashed"/>
+          <text x="891.8" y="401" class="t-edge-dashed" font-size="8" text-anchor="middle">scoped re-review</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="">
-          <text x="20" y="722" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="742" data-legend-width="118">
-            <rect x="20" y="734" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
-            <text x="42" y="742" class="t-muted" font-size="7.5" font-weight="500">LLM / agent step</text>
+          <text x="20" y="708" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="frontend" data-legend-x="20" data-legend-baseline="728" data-legend-width="76">
+            <rect x="20" y="720" width="14" height="9" rx="2" class="c-frontend" stroke-width="1"/>
+            <text x="42" y="728" class="t-muted" font-size="7.5" font-weight="500">User UI</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-x="145" data-legend-baseline="742" data-legend-width="109">
-            <rect x="145" y="734" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
-            <text x="167" y="742" class="t-muted" font-size="7.5" font-weight="500">Gate / failure</text>
+          <g data-legend-semantic-kind="backend" data-legend-x="103" data-legend-baseline="728" data-legend-width="67">
+            <rect x="103" y="720" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
+            <text x="125" y="728" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
           </g>
-          <g data-legend-semantic-kind="messagebus" data-legend-x="261" data-legend-baseline="742" data-legend-width="99">
-            <rect x="261" y="734" width="14" height="9" rx="2" class="c-messagebus" stroke-width="1"/>
-            <text x="283" y="742" class="t-muted" font-size="7.5" font-weight="500">Hook / event</text>
+          <g data-legend-semantic-kind="security" data-legend-x="177" data-legend-baseline="728" data-legend-width="99">
+            <rect x="177" y="720" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
+            <text x="199" y="728" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
           </g>
-          <g data-legend-semantic-kind="external" data-legend-x="367" data-legend-baseline="742" data-legend-width="104">
-            <rect x="367" y="734" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
-            <text x="389" y="742" class="t-muted" font-size="7.5" font-weight="500">Human / actor</text>
+          <g data-legend-semantic-kind="messagebus" data-legend-x="283" data-legend-baseline="728" data-legend-width="109">
+            <rect x="283" y="720" width="14" height="9" rx="2" class="c-messagebus" stroke-width="1"/>
+            <text x="305" y="728" class="t-muted" font-size="7.5" font-weight="500">Event / action</text>
+          </g>
+          <g data-legend-semantic-kind="external" data-legend-x="399" data-legend-baseline="728" data-legend-width="113">
+            <rect x="399" y="720" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
+            <text x="421" y="728" class="t-muted" font-size="7.5" font-weight="500">External system</text>
           </g>
         </g>
-      <text x="16" y="849" style="white-space: pre; font-size: 13px; fill: var(--text);">1. h_ok — Human approves design — and reviews the plan. Approval of the design (and plan) is a human step.</text><text x="16" y="876" style="white-space: pre; font-size: 13px; fill: var(--text);">2. brain — brainstorming — questions, play back, design. Draws out intent, plays understanding back, writes and commits a design doc</text><text x="16" y="895" style="white-space: pre; font-size: 13px; fill: var(--text);">.</text><text x="16" y="922" style="white-space: pre; font-size: 13px; fill: var(--text);">3. gate — HARD-GATE — no building before approval. Writing product code, scaffolding or installing is forbidden until the human appr</text><text x="16" y="941" style="white-space: pre; font-size: 13px; fill: var(--text);">oves the design.</text><text x="16" y="968" style="white-space: pre; font-size: 13px; fill: var(--text);">4. plan — writing-plans — bite-sized tasks with tests. Plan with exact files and verification steps; saved under docs/superpowers/pl</text><text x="16" y="987" style="white-space: pre; font-size: 13px; fill: var(--text);">ans/.</text><text x="16" y="1014" style="white-space: pre; font-size: 13px; fill: var(--text);">5. impl — Implementer subagent — fresh context per task, TDD. One fresh subagent per task given a constructed brief, never the sessi</text><text x="16" y="1033" style="white-space: pre; font-size: 13px; fill: var(--text);">on history. TDD iron law: no production code without a failing test.</text><text x="16" y="1060" style="white-space: pre; font-size: 13px; fill: var(--text);">6. rev — Task review subagent — spec compliance + code quality. A reviewer subagent checks each task; approval is model judgement.</text><text x="16" y="1087" style="white-space: pre; font-size: 13px; fill: var(--text);">7. verify — Verify before 'done' — fresh evidence, then finish branch. No completion claims without a verification command run in th</text><text x="16" y="1106" style="white-space: pre; font-size: 13px; fill: var(--text);">e same message; then finishing-a-development-branch (merge, PR or keep).</text><text x="16" y="1133" style="white-space: pre; font-size: 13px; fill: var(--text);">8. hook — SessionStart hook — injects using-superpowers. Reads the skill file and emits it as additionalContext in the JSON dialect </text><text x="16" y="1152" style="white-space: pre; font-size: 13px; fill: var(--text);">of the current harness. It injects text only; it blocks nothing.</text><text x="16" y="1179" style="white-space: pre; font-size: 13px; fill: var(--text);">9. x_fix — Review rejects — fix loop, re-review. Findings go to a fix loop before the task is marked complete.</text></svg>
+      <text x="16" y="835" style="white-space: pre; font-size: 13px; fill: var(--text);">1. h_ok — Human approves design — The skill's step list requires the human partner's approval of the design doc before invoking writing-plans. If they </text><text x="16" y="854" style="white-space: pre; font-size: 13px; fill: var(--text);">opted out of the questions, the gate goes with it.</text><text x="16" y="881" style="white-space: pre; font-size: 13px; fill: var(--text);">2. h_plan — Human reviews plan — The model links the plan and asks the user to review it and choose subagent-driven or native execution; only subagent-</text><text x="16" y="900" style="white-space: pre; font-size: 13px; fill: var(--text);">driven is drawn here.</text><text x="16" y="927" style="white-space: pre; font-size: 13px; fill: var(--text);">3. brain — brainstorming skill — The injected skill says to invoke a matching skill before any response; 'let's build X' routes to brainstorming. The s</text><text x="16" y="946" style="white-space: pre; font-size: 13px; fill: var(--text);">kill has the model lay out approaches, get one picked, write a design doc under docs/superpowers/specs/ and commit it.</text><text x="16" y="973" style="white-space: pre; font-size: 13px; fill: var(--text);">4. gate — HARD-GATE — A text block in the brainstorming skill: nothing gets built (product code, scaffolding, dependency installs, implementation skill</text><text x="16" y="992" style="white-space: pre; font-size: 13px; fill: var(--text);">s) until the human approves the design. Only the model's compliance holds it; no hook or script checks it.</text><text x="16" y="1019" style="white-space: pre; font-size: 13px; fill: var(--text);">5. plan — writing-plans skill — Writes the implementation plan to docs/superpowers/plans/YYYY-MM-DD-&lt;feature&gt;.md and self-reviews it before handoff.</text><text x="16" y="1046" style="white-space: pre; font-size: 13px; fill: var(--text);">6. impl — Implementer subagent — One fresh implementer per task, never in parallel, given a brief file rather than the session history. TDD is applied </text><text x="16" y="1065" style="white-space: pre; font-size: 13px; fill: var(--text);">only 'if task says to' in the implementer prompt; the iron law 'no production code without a failing test first' lives in the test-driven-development s</text><text x="16" y="1084" style="white-space: pre; font-size: 13px; fill: var(--text);">kill.</text><text x="16" y="1111" style="white-space: pre; font-size: 13px; fill: var(--text);">7. rev — Task review subagent — After each task a fresh reviewer subagent returns a spec verdict and a quality verdict. The controller is told never to</text><text x="16" y="1130" style="white-space: pre; font-size: 13px; fill: var(--text);"> skip it or accept a report missing either verdict. Approval is the reviewer model's judgement.</text><text x="16" y="1157" style="white-space: pre; font-size: 13px; fill: var(--text);">8. final — Final review + finish branch — When no tasks remain: a whole-branch review on the most capable model, then finishing-a-development-branch, w</text><text x="16" y="1176" style="white-space: pre; font-size: 13px; fill: var(--text);">hose Step 1 tells the model to run the full test suite and stop on failures before it offers merge, PR or keep. verification-before-completion is refer</text><text x="16" y="1195" style="white-space: pre; font-size: 13px; fill: var(--text);">enced by executing-plans (the inline mode), not by this subagent flow.</text><text x="16" y="1222" style="white-space: pre; font-size: 13px; fill: var(--text);">9. hook — Session hook — Registered for startup, clear and compact. It reads the using-superpowers skill and prints it as additionalContext in the JSON</text><text x="16" y="1241" style="white-space: pre; font-size: 13px; fill: var(--text);"> dialect of the current harness (Cursor, Claude Code, Copilot/SDK). It injects text only and blocks nothing.</text><text x="16" y="1268" style="white-space: pre; font-size: 13px; fill: var(--text);">10. pkg — review-package script — On a DONE report the controller runs scripts/review-package PLAN BASE HEAD, which writes the commit list, stat and fu</text><text x="16" y="1287" style="white-space: pre; font-size: 13px; fill: var(--text);">ll diff to one file that the reviewer reads. A helper script only; it judges nothing.</text><text x="16" y="1314" style="white-space: pre; font-size: 13px; fill: var(--text);">11. x_fix — Fix loop, max 5 rounds — Triggered by spec fail, a Critical or Important finding, or a confirmed gap. The implementer fixes and a scoped re</text><text x="16" y="1333" style="white-space: pre; font-size: 13px; fill: var(--text);">-review follows; at the cap the controller adjudicates, parks or rules, and records it in the ledger. Minor findings never enter the loop. Enforced by </text><text x="16" y="1352" style="white-space: pre; font-size: 13px; fill: var(--text);">prompt text, not code.</text></svg>

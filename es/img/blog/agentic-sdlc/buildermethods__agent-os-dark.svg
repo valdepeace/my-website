@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A45.97%2C%22crossings%22%3A0%2C%22bends%22%3A6%2C%22length%22%3A1458.4%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A35.78%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A1166.4%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A45.97%2C%22crossings%22%3A0%2C%22bends%22%3A6%2C%22length%22%3A1458.4%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A45.97%2C%22crossings%22%3A0%2C%22bends%22%3A6%2C%22length%22%3A1458.4%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22reversals%22%3A3%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A57.6%2C%22crossings%22%3A0%2C%22bends%22%3A3%2C%22length%22%3A2529%2C%22stretch%22%3A1.5%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fambiguous-corridor%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A73.38%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A3309%2C%22stretch%22%3A1.44%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A73.38%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A3309%2C%22stretch%22%3A1.44%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A120.4%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A4344.5%2C%22stretch%22%3A1.61%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0.5%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A135.52%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A3296%2C%22stretch%22%3A1.44%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1221 1242" data-reader-fit="intrinsic-height" data-reader-min-text="8.5" data-reader-primary-text="12" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 11.416s; width: 1221px; height: 1242px; min-width: 0px;" width="1221" height="1242" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
+<svg data-layout-choice="%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A40.19%2C%22crossings%22%3A0%2C%22bends%22%3A3%2C%22length%22%3A1729.6%2C%22stretch%22%3A1.02%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A33.77%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A1455.6%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A40.19%2C%22crossings%22%3A0%2C%22bends%22%3A3%2C%22length%22%3A1729.6%2C%22stretch%22%3A1.02%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A40.19%2C%22crossings%22%3A0%2C%22bends%22%3A3%2C%22length%22%3A1729.6%2C%22stretch%22%3A1.02%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22reversals%22%3A3%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A62.55%2C%22crossings%22%3A0%2C%22bends%22%3A5%2C%22length%22%3A3236%2C%22stretch%22%3A1.4%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A74.66%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A4422.5%2C%22stretch%22%3A1.44%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A74.66%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A4422.5%2C%22stretch%22%3A1.44%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A129.37%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A5537.5%2C%22stretch%22%3A1.42%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0.5555555555555556%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A142.64%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A4385.5%2C%22stretch%22%3A1.45%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1217 1244" data-reader-fit="intrinsic-height" data-reader-min-text="8.5" data-reader-primary-text="12" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 11.221s; width: 1217px; height: 1244px; min-width: 0px;" width="1217" height="1244" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -561,132 +561,149 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-ripple { 
   0% { r: 2px; opacity: var(--flow-peak, 0.6); }
-  11.945%, 100% { r: 20px; opacity: 0; }
+  12.153%, 100% { r: 20px; opacity: 0; }
 }
 @keyframes archify-relay-comet-0 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.911% { opacity: var(--flow-peak, 0.9); }
-  14.107% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  16.655%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.944% { opacity: var(--flow-peak, 0.9); }
+  13.426% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  16.019%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-0 { 
-  0%, 4.232% { opacity: 0; }
-  14.107% { opacity: var(--flow-peak, 0.3); }
-  28.441%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  13.426% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  28.009%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-1 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.911% { opacity: var(--flow-peak, 0.9); }
-  14.107% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  16.655%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.361% { opacity: var(--flow-peak, 0.9); }
+  6.806% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  9.398%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-1 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  14.107% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  28.441%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  6.806% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  21.389%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.424% { opacity: var(--flow-peak, 0.9); }
-  7.122% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.67%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.361% { opacity: var(--flow-peak, 0.9); }
+  6.806% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  9.398%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.122% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  21.456%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  6.806% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  21.389%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.338% { opacity: var(--flow-peak, 0.9); }
-  6.689% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.238%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.468% { opacity: var(--flow-peak, 0.9); }
+  7.338% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  9.931%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-3 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.689% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  21.024%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  7.338% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  21.921%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-4 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.338% { opacity: var(--flow-peak, 0.9); }
-  6.689% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.238%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.361% { opacity: var(--flow-peak, 0.9); }
+  6.806% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  9.398%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-4 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.689% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  21.024%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  6.806% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  21.389%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-5 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.338% { opacity: var(--flow-peak, 0.9); }
-  6.689% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.238%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.944% { opacity: var(--flow-peak, 0.9); }
+  13.426% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  16.019%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-5 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.689% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  21.024%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  13.426% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  28.009%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-6 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.911% { opacity: var(--flow-peak, 0.9); }
-  14.107% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  16.655%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.944% { opacity: var(--flow-peak, 0.9); }
+  12.963% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  15.556%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-6 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  14.107% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  28.441%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0%, 3.889% { opacity: 0; }
+  12.963% { opacity: var(--flow-peak, 0.3); }
+  27.546%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-7 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.944% { opacity: var(--flow-peak, 0.9); }
+  21.875% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  24.468%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-7 { 
+  0%, 6.563% { opacity: 0; }
+  21.875% { opacity: var(--flow-peak, 0.3); }
+  36.458%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
   0% { filter: var(--ambient-node-base-filter, none); }
-  1.911%, 6.689% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  19.113% { filter: var(--ambient-node-base-filter, none); }
+  1.944%, 6.806% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  19.444% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-1 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  14.107% { filter: var(--ambient-node-base-filter, none); }
-  16.018%, 20.796% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  33.22% { filter: var(--ambient-node-base-filter, none); }
+  13.426% { filter: var(--ambient-node-base-filter, none); }
+  15.37%, 20.231% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  32.87% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-2 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  29.807% { filter: var(--ambient-node-base-filter, none); }
-  31.718%, 36.496% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  48.919% { filter: var(--ambient-node-base-filter, none); }
+  21.852% { filter: var(--ambient-node-base-filter, none); }
+  23.796%, 28.657% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  41.296% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  22.821% { filter: var(--ambient-node-base-filter, none); }
-  24.733%, 29.511% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  41.934% { filter: var(--ambient-node-base-filter, none); }
+  28.009% { filter: var(--ambient-node-base-filter, none); }
+  29.954%, 34.815% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  47.454% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-4 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  31.104% { filter: var(--ambient-node-base-filter, none); }
-  33.015%, 37.793% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  50.216% { filter: var(--ambient-node-base-filter, none); }
+  30.278% { filter: var(--ambient-node-base-filter, none); }
+  32.222%, 37.083% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  49.722% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-5 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  39.386% { filter: var(--ambient-node-base-filter, none); }
-  41.297%, 46.075% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  58.498% { filter: var(--ambient-node-base-filter, none); }
+  39.236% { filter: var(--ambient-node-base-filter, none); }
+  41.181%, 46.042% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  58.681% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-6 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  47.668% { filter: var(--ambient-node-base-filter, none); }
-  49.579%, 54.357% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  66.78% { filter: var(--ambient-node-base-filter, none); }
+  47.662% { filter: var(--ambient-node-base-filter, none); }
+  49.606%, 54.468% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  67.106% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-7 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  63.367% { filter: var(--ambient-node-base-filter, none); }
-  65.279%, 70.057% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  82.48% { filter: var(--ambient-node-base-filter, none); }
+  62.731% { filter: var(--ambient-node-base-filter, none); }
+  64.676%, 69.537% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  82.176% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-8 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  62.708% { filter: var(--ambient-node-base-filter, none); }
+  64.653%, 69.514% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  82.153% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
 :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
@@ -708,7 +725,7 @@ svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask:not(.c-pill) { rx: 7px; str
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
 :root, svg { --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --text-heading: color-mix(in srgb, #94a3b8 70%, #ffffff); --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: #94a3b8; --mask: #0f172a; --sigil-fill-mix: 25%; --sigil-stroke-mix: 95%; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --frontend-card-fill: rgba(8, 51, 68, 0.4); --backend-card-fill: rgba(6, 78, 59, 0.4); --database-card-fill: rgba(76, 29, 149, 0.4); --cloud-card-fill: rgba(120, 53, 15, 0.3); --security-card-fill: rgba(136, 19, 55, 0.4); --messagebus-card-fill: rgba(251, 146, 60, 0.3); --external-card-fill: rgba(30, 41, 59, 0.5); --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; --reader-accent: ; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
-</style><rect x="0" y="0" width="1221" height="1242" fill="#020617"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="1217" height="1244" fill="#020617"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1088,14 +1105,15 @@ opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
         <title id="archify-diagram-title">Agent OS: how it works</title>
         <desc id="archify-diagram-description">A workflow diagram generated by Archify.
-user · Developer — runs install, answers questions. Every command is written to ask the user through the AskUserQuestion tool and to confirm before writing.
-chain · Profile chain check — missing profile or cycle stops. Install aborts if the profile is missing or the inheritance chain is circular; it also refuses to run inside the base install.
-install · project-install.sh — copies standards + commands. Copies the profile chain's standards into agent-os/standards, builds index.yml with placeholder descriptions, and copies the five commands into .claude/commands/agent-os.
-discover · /discover-standards — interview, draft, save. Agent surfaces patterns from the codebase, asks why, drafts each standard and updates the index.
-index · /index-standards — describe new, drop stale. Scans standards, proposes one-line descriptions for new files, removes entries for deleted files, rewrites index.yml.
-shape · /shape-spec — questions, standards, plan. Asks scope, visuals, reference code and product context, surfaces relevant standards from index.yml, and makes Task 1 'Save spec documentation'.
-specs · specs/&lt;ts&gt;-slug/ — plan, shape, standards, refs. plan.md, shape.md, standards.md, references.md and visuals/ written when the approved plan executes Task 1.
-failinstall · Install aborted — exit 1 with message. Unknown profile, circular inheritance or install inside the base directory print an error and exit.</desc>
+user · Developer — Runs project-install.sh with an optional --profile, confirms before existing standards are overwritten, then runs the slash commands one by one. Every command tells the agent to ask through AskUserQuestion.
+chain · Profile chain check — load_configuration picks the profile, then builds the inherits_from chain base first. A missing profile directory or a circular chain prints an error and exits 1 before anything is copied.
+install · Project install — Copies each profile's standards in chain order into agent-os/standards, rebuilds index.yml with a placeholder description for new files, and copies the five command files into .claude/commands/agent-os. It then prints the next steps for the user.
+discover · /discover-standards — The agent surfaces patterns from the codebase, asks why for each selected one, drafts the standard, confirms with the user and only then creates the file. Its last step updates index.yml, the same job as the separate /index-standards command, which is only needed after manual edits.
+plan · Plan-mode check — shape-spec tells the agent to check that it is in plan mode and to stop immediately otherwise. The host reports the mode; nothing in the project code enforces it.
+shape · /shape-spec — Asks scope, visuals, reference code and product context, reads index.yml to propose relevant standards, and structures the plan so Task 1 is Save spec documentation.
+specs · specs/&lt;ts&gt;-slug/ — plan.md, shape.md, standards.md, references.md and visuals/ are written only when the user approves the plan and Task 1 executes.
+failinstall · Install aborted — An unknown profile, a profile missing from the inheritance chain, a circular chain, or running inside the base installation directory prints an error and exits 1.
+failplan · Shape-spec stops — Outside plan mode the command's instruction is to stop and tell the user to enter plan mode and rerun /shape-spec.</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -1152,21 +1170,21 @@ failinstall · Install aborted — exit 1 with message. Unknown profile, circula
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Swimlanes -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="24" width="1189" height="128" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="24" width="1185" height="124" rx="10" class="c-lane" stroke-width="1"/>
         <text x="30" y="46" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="182" width="1189" height="128" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="204" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="170" width="1185" height="124" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="192" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="340" width="1189" height="128" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="362" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="324" width="1185" height="124" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="346" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="498" width="1189" height="128" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="520" class="t-heading" font-size="10" font-weight="600">04 / Artifacts &amp; state</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="470" width="1185" height="124" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="492" class="t-heading" font-size="10" font-weight="600">04 / Artifacts &amp; state</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-4" x="16" y="656" width="1189" height="134" rx="10" class="c-lane" stroke-width="1"/>
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-4-exception" x="22" y="662" width="1177" height="122" rx="8" class="c-security-group" stroke-width="1"/>
-        <text x="30" y="678" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-4" x="16" y="616" width="1185" height="130" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-4-exception" x="22" y="622" width="1173" height="118" rx="8" class="c-security-group" stroke-width="1"/>
+        <text x="30" y="638" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
 
         <!-- Phase headers -->
 
@@ -1175,155 +1193,181 @@ failinstall · Install aborted — exit 1 with message. Unknown profile, circula
 
 
         <!-- Edge paths -->
-        <path data-edge-from="chain" data-edge-to="failinstall" data-edge-label="invalid profile" data-edge-key="0" data-edge-id="exit" data-edge-authored-index="6" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="242.60000000000002,452;242.60000000000002,700" d="M 242.60000000000002 452 L 242.60000000000002 700" class="a-security" data-animate="edge" style="--step: 7;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="user" data-edge-to="chain" data-edge-label="select profile" data-edge-key="1" data-edge-id="step-0" data-edge-authored-index="0" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="314.6,136;314.6,384" d="M 314.6 136 L 314.6 384" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="chain" data-edge-to="install" data-edge-label="resolve inheritance" data-edge-key="2" data-edge-id="step-1" data-edge-authored-index="1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="330.6,418;455.79999999999995,418" d="M 330.6 418 L 455.79999999999995 418" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="install" data-edge-to="discover" data-edge-label="install prompts" data-edge-key="3" data-edge-id="step-2" data-edge-authored-index="2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="543.8,384;543.8,294" d="M 543.8 384 L 543.8 294" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="discover" data-edge-to="index" data-edge-label="index standards" data-edge-key="4" data-edge-id="step-3" data-edge-authored-index="3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="631.8,260;737.8000000000001,260" d="M 631.8 260 L 737.8000000000001 260" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="index" data-edge-to="shape" data-edge-label="load standards" data-edge-key="5" data-edge-id="step-4" data-edge-authored-index="4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="913.8000000000001,260;1015,260" d="M 913.8000000000001 260 L 1015 260" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="shape" data-edge-to="specs" data-edge-label="save draft" data-edge-key="6" data-edge-id="step-5" data-edge-authored-index="5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1103,294;1103,542" d="M 1103 294 L 1103 542" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="user" data-edge-to="chain" data-edge-label="select profile" data-edge-key="0" data-edge-id="e1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="322.6,132;322.6,364" d="M 322.6 132 L 322.6 364" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="chain" data-edge-to="install" data-edge-label="chain resolved" data-edge-key="1" data-edge-id="e2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="338.6,398;431.79999999999995,398" d="M 338.6 398 L 431.79999999999995 398" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="install" data-edge-to="discover" data-edge-label="user runs /discover-standards" data-edge-key="2" data-edge-id="e3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="527.8,364;527.8,278" d="M 527.8 364 L 527.8 278" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="discover" data-edge-to="plan" data-edge-label="user runs /shape-spec" data-edge-key="3" data-edge-id="e5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="623.8,244;750.6,244" d="M 623.8 244 L 750.6 244" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="plan" data-edge-to="shape" data-edge-label="in plan mode" data-edge-key="4" data-edge-id="e6" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="926.6,244;1010.2,244" d="M 926.6 244 L 1010.2 244" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="shape" data-edge-to="specs" data-edge-label="approve, run Task 1" data-edge-key="5" data-edge-id="e7" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1098.2,278;1098.2,510" d="M 1098.2 278 L 1098.2 510" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="chain" data-edge-to="failinstall" data-edge-label="invalid profile" data-edge-key="6" data-edge-id="e8" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="242.60000000000002,432;242.60000000000002,656" d="M 242.60000000000002 432 L 242.60000000000002 656" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="plan" data-edge-to="failplan" data-edge-label="not in plan mode" data-edge-key="7" data-edge-id="e9" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="838.6,278;838.6,656" d="M 838.6 278 L 838.6 656" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
 
         <!-- Nodes -->
-        <g id="node-user" data-node-id="user" data-node-detail="runs install, answers questions. Every command is written to ask the user through the AskUserQuestion tool and to confirm before writing." data-node-label="Developer" tabindex="0" role="button" aria-label="Focus Developer, Human" aria-pressed="false" data-node-kind="external" data-node-context="Human" data-node-card="" aria-description="runs install, answers questions. Every command is written to ask the user through the AskUserQuestion tool and to confirm before writing.">
-          <title>Developer · Human</title>
-          <rect x="154.60000000000002" y="68" width="176" height="68" rx="8" class="c-mask"/>
-          <rect x="154.60000000000002" y="68" width="176" height="68" rx="8" class="c-external" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(162.26666666666668 96.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
-            <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
+        <g id="node-user" data-node-id="user" data-node-detail="Runs project-install.sh with an optional --profile, confirms before existing standards are overwritten, then runs the slash commands one by one. Every command tells the agent to ask through AskUserQuestion." data-node-label="Developer" tabindex="0" role="button" aria-label="Focus Developer, runs install, then each command, Human" aria-pressed="false" data-node-kind="external" data-node-sublabel="runs install, then each command" data-node-context="Human" data-node-card="" aria-description="Runs project-install.sh with an optional --profile, confirms before existing standards are overwritten, then runs the slash commands one by one. Every command tells the agent to ask through AskUserQuestion.">
+          <title>Developer · runs install, then each command · Human</title>
+          <rect x="146.60000000000002" y="64" width="192" height="68" rx="8" class="c-mask"/>
+          <rect x="146.60000000000002" y="64" width="192" height="68" rx="8" class="c-external" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="person" class="semantic-sigil s-external" transform="translate(154.26666666666668 92.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <circle cx="8" cy="4.5" r="2.5"/><path d="M3 14v-2a5 5 0 0 1 10 0v2"/>
           </g>
-          <text data-node-label="" x="179.60000000000002" y="106" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">Developer</text>
+          <text data-node-label="" x="171.60000000000002" y="93.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Developer</text>
+          <text x="171.60000000000002" y="110" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="162">runs install, then each command</text>
         </g>
 
-        <g id="node-discover" data-node-id="discover" data-node-detail="interview, draft, save. Agent surfaces patterns from the codebase, asks why, drafts each standard and updates the index." data-node-label="/discover-standards" tabindex="0" role="button" aria-label="Focus /discover-standards, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="interview, draft, save. Agent surfaces patterns from the codebase, asks why, drafts each standard and updates the index.">
-          <title>/discover-standards · Host harness + LLM (prompt-driven)</title>
-          <rect x="455.79999999999995" y="226" width="176" height="68" rx="8" class="c-mask"/>
-          <rect x="455.79999999999995" y="226" width="176" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(463.46666666666664 254.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-discover" data-node-id="discover" data-node-detail="The agent surfaces patterns from the codebase, asks why for each selected one, drafts the standard, confirms with the user and only then creates the file. Its last step updates index.yml, the same job as the separate /index-standards command, which is only needed after manual edits." data-node-label="/discover-standards" tabindex="0" role="button" aria-label="Focus /discover-standards, interview, draft, index, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="interview, draft, index" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="The agent surfaces patterns from the codebase, asks why for each selected one, drafts the standard, confirms with the user and only then creates the file. Its last step updates index.yml, the same job as the separate /index-standards command, which is only needed after manual edits.">
+          <title>/discover-standards · interview, draft, index · Host harness + LLM (prompt-driven)</title>
+          <rect x="431.79999999999995" y="210" width="192" height="68" rx="8" class="c-mask"/>
+          <rect x="431.79999999999995" y="210" width="192" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(439.46666666666664 238.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
           </g>
-          <text data-node-label="" x="480.79999999999995" y="264" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">/discover-standards</text>
+          <text data-node-label="" x="456.79999999999995" y="239.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">/discover-standards</text>
+          <text x="456.79999999999995" y="256" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="162">interview, draft, index</text>
         </g>
 
-        <g id="node-index" data-node-id="index" data-node-detail="describe new, drop stale. Scans standards, proposes one-line descriptions for new files, removes entries for deleted files, rewrites index.yml." data-node-label="/index-standards" tabindex="0" role="button" aria-label="Focus /index-standards, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="describe new, drop stale. Scans standards, proposes one-line descriptions for new files, removes entries for deleted files, rewrites index.yml.">
-          <title>/index-standards · Host harness + LLM (prompt-driven)</title>
-          <rect x="737.8000000000001" y="226" width="176" height="68" rx="8" class="c-mask"/>
-          <rect x="737.8000000000001" y="226" width="176" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(745.4666666666667 254.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
-          </g>
-          <text data-node-label="" x="762.8000000000001" y="264" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">/index-standards</text>
-        </g>
-
-        <g id="node-shape" data-node-id="shape" data-node-detail="questions, standards, plan. Asks scope, visuals, reference code and product context, surfaces relevant standards from index.yml, and makes Task 1 'Save spec documentation'." data-node-label="/shape-spec" tabindex="0" role="button" aria-label="Focus /shape-spec, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="questions, standards, plan. Asks scope, visuals, reference code and product context, surfaces relevant standards from index.yml, and makes Task 1 'Save spec documentation'.">
-          <title>/shape-spec · Host harness + LLM (prompt-driven)</title>
-          <rect x="1015" y="226" width="176" height="68" rx="8" class="c-mask"/>
-          <rect x="1015" y="226" width="176" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(1022.6666666666666 254.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
-          </g>
-          <text data-node-label="" x="1040" y="264" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">/shape-spec</text>
-        </g>
-
-        <g id="node-chain" data-node-id="chain" data-node-detail="missing profile or cycle stops. Install aborts if the profile is missing or the inheritance chain is circular; it also refuses to run inside the base install." data-node-label="Profile chain check" tabindex="0" role="button" aria-label="Focus Profile chain check, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="missing profile or cycle stops. Install aborts if the profile is missing or the inheritance chain is circular; it also refuses to run inside the base install.">
-          <title>Profile chain check · Project code (deterministic) · deterministic</title>
-          <rect x="154.60000000000002" y="384" width="176" height="68" rx="8" class="c-mask"/>
-          <rect x="154.60000000000002" y="384" width="176" height="68" rx="8" class="c-security" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(162.26666666666668 412.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-plan" data-node-id="plan" data-node-detail="shape-spec tells the agent to check that it is in plan mode and to stop immediately otherwise. The host reports the mode; nothing in the project code enforces it." data-node-label="Plan-mode check" tabindex="0" role="button" aria-label="Focus Plan-mode check, shape-spec precondition, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="security" data-node-sublabel="shape-spec precondition" data-node-tag="prompt-only" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="shape-spec tells the agent to check that it is in plan mode and to stop immediately otherwise. The host reports the mode; nothing in the project code enforces it.">
+          <title>Plan-mode check · shape-spec precondition · Host harness + LLM (prompt-driven) · prompt-only</title>
+          <rect x="750.6" y="210" width="176" height="68" rx="8" class="c-mask"/>
+          <rect x="750.6" y="210" width="176" height="68" rx="8" class="c-security" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(758.2666666666667 238.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="179.60000000000002" y="413.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">Profile chain check</text>
-          <text x="179.60000000000002" y="430" class="t-security" font-size="8" text-anchor="start" data-card-width="146">deterministic</text>
+          <text data-node-label="" x="775.6" y="232" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">Plan-mode check</text>
+          <text x="775.6" y="248.5" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="146">shape-spec precondition</text>
+          <text x="775.6" y="262" class="t-security" font-size="8" text-anchor="start" data-card-width="146">prompt-only</text>
         </g>
 
-        <g id="node-install" data-node-id="install" data-node-detail="copies standards + commands. Copies the profile chain's standards into agent-os/standards, builds index.yml with placeholder descriptions, and copies the five commands into .claude/commands/agent-os." data-node-label="project-install.sh" tabindex="0" role="button" aria-label="Focus project-install.sh, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-context="Project code (deterministic)" data-node-card="" aria-description="copies standards + commands. Copies the profile chain's standards into agent-os/standards, builds index.yml with placeholder descriptions, and copies the five commands into .claude/commands/agent-os.">
-          <title>project-install.sh · Project code (deterministic)</title>
-          <rect x="455.79999999999995" y="384" width="176" height="68" rx="8" class="c-mask"/>
-          <rect x="455.79999999999995" y="384" width="176" height="68" rx="8" class="c-frontend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(463.46666666666664 412.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-shape" data-node-id="shape" data-node-detail="Asks scope, visuals, reference code and product context, reads index.yml to propose relevant standards, and structures the plan so Task 1 is Save spec documentation." data-node-label="/shape-spec" tabindex="0" role="button" aria-label="Focus /shape-spec, questions, standards, plan, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="questions, standards, plan" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="Asks scope, visuals, reference code and product context, reads index.yml to propose relevant standards, and structures the plan so Task 1 is Save spec documentation.">
+          <title>/shape-spec · questions, standards, plan · Host harness + LLM (prompt-driven)</title>
+          <rect x="1010.2" y="210" width="176" height="68" rx="8" class="c-mask"/>
+          <rect x="1010.2" y="210" width="176" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(1017.8666666666667 238.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
+          </g>
+          <text data-node-label="" x="1035.2" y="239.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">/shape-spec</text>
+          <text x="1035.2" y="256" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="146">questions, standards, plan</text>
+        </g>
+
+        <g id="node-chain" data-node-id="chain" data-node-detail="load_configuration picks the profile, then builds the inherits_from chain base first. A missing profile directory or a circular chain prints an error and exits 1 before anything is copied." data-node-label="Profile chain check" tabindex="0" role="button" aria-label="Focus Profile chain check, missing profile or cycle exits, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="missing profile or cycle exits" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="load_configuration picks the profile, then builds the inherits_from chain base first. A missing profile directory or a circular chain prints an error and exits 1 before anything is copied.">
+          <title>Profile chain check · missing profile or cycle exits · Project code (deterministic) · deterministic</title>
+          <rect x="146.60000000000002" y="364" width="192" height="68" rx="8" class="c-mask"/>
+          <rect x="146.60000000000002" y="364" width="192" height="68" rx="8" class="c-security" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(154.26666666666668 392.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" x="171.60000000000002" y="386" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Profile chain check</text>
+          <text x="171.60000000000002" y="402.5" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="162">missing profile or cycle exits</text>
+          <text x="171.60000000000002" y="416" class="t-security" font-size="8" text-anchor="start" data-card-width="162">deterministic</text>
+        </g>
+
+        <g id="node-install" data-node-id="install" data-node-detail="Copies each profile's standards in chain order into agent-os/standards, rebuilds index.yml with a placeholder description for new files, and copies the five command files into .claude/commands/agent-os. It then prints the next steps for the user." data-node-label="Project install" tabindex="0" role="button" aria-label="Focus Project install, copies standards and commands, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="copies standards and commands" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Copies each profile's standards in chain order into agent-os/standards, rebuilds index.yml with a placeholder description for new files, and copies the five command files into .claude/commands/agent-os. It then prints the next steps for the user.">
+          <title>Project install · copies standards and commands · Project code (deterministic)</title>
+          <rect x="431.79999999999995" y="364" width="192" height="68" rx="8" class="c-mask"/>
+          <rect x="431.79999999999995" y="364" width="192" height="68" rx="8" class="c-frontend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(439.46666666666664 392.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="480.79999999999995" y="422" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">project-install.sh</text>
+          <text data-node-label="" x="456.79999999999995" y="393.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Project install</text>
+          <text x="456.79999999999995" y="410" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="162">copies standards and commands</text>
         </g>
 
-        <g id="node-specs" data-node-id="specs" data-node-detail="plan, shape, standards, refs. plan.md, shape.md, standards.md, references.md and visuals/ written when the approved plan executes Task 1." data-node-label="specs/&lt;ts&gt;-slug/" tabindex="0" role="button" aria-label="Focus specs/&lt;ts&gt;-slug/, Artifacts &amp; state" aria-pressed="false" data-node-kind="database" data-node-context="Artifacts &amp; state" data-node-card="" aria-description="plan, shape, standards, refs. plan.md, shape.md, standards.md, references.md and visuals/ written when the approved plan executes Task 1.">
-          <title>specs/&lt;ts&gt;-slug/ · Artifacts &amp; state</title>
-          <rect x="1015" y="542" width="176" height="68" rx="8" class="c-mask"/>
-          <rect x="1015" y="542" width="176" height="68" rx="8" class="c-database" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(1022.6666666666666 570.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-specs" data-node-id="specs" data-node-detail="plan.md, shape.md, standards.md, references.md and visuals/ are written only when the user approves the plan and Task 1 executes." data-node-label="specs/&lt;ts&gt;-slug/" tabindex="0" role="button" aria-label="Focus specs/&lt;ts&gt;-slug/, plan, shape, standards, refs, Artifacts &amp; state" aria-pressed="false" data-node-kind="database" data-node-sublabel="plan, shape, standards, refs" data-node-context="Artifacts &amp; state" data-node-card="" aria-description="plan.md, shape.md, standards.md, references.md and visuals/ are written only when the user approves the plan and Task 1 executes.">
+          <title>specs/&lt;ts&gt;-slug/ · plan, shape, standards, refs · Artifacts &amp; state</title>
+          <rect x="1010.2" y="510" width="176" height="68" rx="8" class="c-mask"/>
+          <rect x="1010.2" y="510" width="176" height="68" rx="8" class="c-database" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(1017.8666666666667 538.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
-          <text data-node-label="" x="1040" y="580" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">specs/&lt;ts&gt;-slug/</text>
+          <text data-node-label="" x="1035.2" y="539.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">specs/&lt;ts&gt;-slug/</text>
+          <text x="1035.2" y="556" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="146">plan, shape, standards, refs</text>
         </g>
 
-        <g id="node-failinstall" data-node-id="failinstall" data-node-detail="exit 1 with message. Unknown profile, circular inheritance or install inside the base directory print an error and exit." data-node-label="Install aborted" tabindex="0" role="button" aria-label="Focus Install aborted, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-context="Gates &amp; failures" data-node-card="" aria-description="exit 1 with message. Unknown profile, circular inheritance or install inside the base directory print an error and exit.">
-          <title>Install aborted · Gates &amp; failures</title>
-          <rect x="154.60000000000002" y="700" width="176" height="68" rx="8" class="c-mask"/>
-          <rect x="154.60000000000002" y="700" width="176" height="68" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(162.26666666666668 728.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-failinstall" data-node-id="failinstall" data-node-detail="An unknown profile, a profile missing from the inheritance chain, a circular chain, or running inside the base installation directory prints an error and exits 1." data-node-label="Install aborted" tabindex="0" role="button" aria-label="Focus Install aborted, exit 1 with message, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-sublabel="exit 1 with message" data-node-context="Gates &amp; failures" data-node-card="" aria-description="An unknown profile, a profile missing from the inheritance chain, a circular chain, or running inside the base installation directory prints an error and exits 1.">
+          <title>Install aborted · exit 1 with message · Gates &amp; failures</title>
+          <rect x="146.60000000000002" y="656" width="192" height="68" rx="8" class="c-mask"/>
+          <rect x="146.60000000000002" y="656" width="192" height="68" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(154.26666666666668 684.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="179.60000000000002" y="738" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">Install aborted</text>
+          <text data-node-label="" x="171.60000000000002" y="685.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Install aborted</text>
+          <text x="171.60000000000002" y="702" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="162">exit 1 with message</text>
+        </g>
+
+        <g id="node-failplan" data-node-id="failplan" data-node-detail="Outside plan mode the command's instruction is to stop and tell the user to enter plan mode and rerun /shape-spec." data-node-label="Shape-spec stops" tabindex="0" role="button" aria-label="Focus Shape-spec stops, asks user to enter plan mode, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-sublabel="asks user to enter plan mode" data-node-context="Gates &amp; failures" data-node-card="" aria-description="Outside plan mode the command's instruction is to stop and tell the user to enter plan mode and rerun /shape-spec.">
+          <title>Shape-spec stops · asks user to enter plan mode · Gates &amp; failures</title>
+          <rect x="750.6" y="656" width="176" height="68" rx="8" class="c-mask"/>
+          <rect x="750.6" y="656" width="176" height="68" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(758.2666666666667 684.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" x="775.6" y="685.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="146">Shape-spec stops</text>
+          <text x="775.6" y="702" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="146">asks user to enter plan mode</text>
         </g>
 
         <!-- Edge labels -->
-        <g data-edge-from="chain" data-edge-to="failinstall" data-edge-label="invalid profile" data-edge-key="0" data-edge-id="exit" data-edge-authored-index="6">
-          <rect x="201.60000000000002" y="566" width="82" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
-          <text x="242.60000000000002" y="576" class="t-edge-security" font-size="8" text-anchor="middle">invalid profile</text>
+        <g data-edge-from="user" data-edge-to="chain" data-edge-label="select profile" data-edge-key="0" data-edge-id="e1">
+          <rect x="284" y="238" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="322.6" y="248" class="t-edge-emphasis" font-size="8" text-anchor="middle">select profile</text>
         </g>
-        <g data-edge-from="user" data-edge-to="chain" data-edge-label="select profile" data-edge-key="1" data-edge-id="step-0" data-edge-authored-index="0">
-          <rect x="276" y="250" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="314.6" y="260" class="t-edge-emphasis" font-size="8" text-anchor="middle">select profile</text>
+        <g data-edge-from="chain" data-edge-to="install" data-edge-label="chain resolved" data-edge-key="1" data-edge-id="e2">
+          <rect x="346.59999999999997" y="378" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="385.2" y="388" class="t-edge-emphasis" font-size="8" text-anchor="middle">chain resolved</text>
         </g>
-        <g data-edge-from="chain" data-edge-to="install" data-edge-label="resolve inheritance" data-edge-key="2" data-edge-id="step-1" data-edge-authored-index="1">
-          <rect x="342.59999999999997" y="398" width="101.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="393.2" y="408" class="t-edge-emphasis" font-size="8" text-anchor="middle">resolve inheritance</text>
+        <g data-edge-from="install" data-edge-to="discover" data-edge-label="user runs /discover-standards" data-edge-key="2" data-edge-id="e3">
+          <rect x="535.8" y="302" width="149.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="610.4" y="312" class="t-edge-emphasis" font-size="8" text-anchor="middle">user runs /discover-standards</text>
         </g>
-        <g data-edge-from="install" data-edge-to="discover" data-edge-label="install prompts" data-edge-key="3" data-edge-id="step-2" data-edge-authored-index="2">
-          <rect x="551.8" y="318" width="82" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="592.8" y="328" class="t-edge-emphasis" font-size="8" text-anchor="middle">install prompts</text>
+        <g data-edge-from="discover" data-edge-to="plan" data-edge-label="user runs /shape-spec" data-edge-key="3" data-edge-id="e5">
+          <rect x="631.8000000000001" y="224" width="110.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="687.2" y="234" class="t-edge-emphasis" font-size="8" text-anchor="middle">user runs /shape-spec</text>
         </g>
-        <g data-edge-from="discover" data-edge-to="index" data-edge-label="index standards" data-edge-key="4" data-edge-id="step-3" data-edge-authored-index="3">
-          <rect x="643.8" y="240" width="82" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="684.8" y="250" class="t-edge-emphasis" font-size="8" text-anchor="middle">index standards</text>
+        <g data-edge-from="plan" data-edge-to="shape" data-edge-label="in plan mode" data-edge-key="4" data-edge-id="e6">
+          <rect x="934.6000000000001" y="224" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="968.4000000000001" y="234" class="t-edge-emphasis" font-size="8" text-anchor="middle">in plan mode</text>
         </g>
-        <g data-edge-from="index" data-edge-to="shape" data-edge-label="load standards" data-edge-key="5" data-edge-id="step-4" data-edge-authored-index="4">
-          <rect x="925.8000000000001" y="240" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="964.4000000000001" y="250" class="t-edge-emphasis" font-size="8" text-anchor="middle">load standards</text>
+        <g data-edge-from="shape" data-edge-to="specs" data-edge-label="approve, run Task 1" data-edge-key="5" data-edge-id="e7">
+          <rect x="1047.6000000000001" y="384" width="101.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="1098.2" y="394" class="t-edge-emphasis" font-size="8" text-anchor="middle">approve, run Task 1</text>
         </g>
-        <g data-edge-from="shape" data-edge-to="specs" data-edge-label="save draft" data-edge-key="6" data-edge-id="step-5" data-edge-authored-index="5">
-          <rect x="1074" y="408" width="58" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="1103" y="418" class="t-edge-emphasis" font-size="8" text-anchor="middle">save draft</text>
+        <g data-edge-from="chain" data-edge-to="failinstall" data-edge-label="invalid profile" data-edge-key="6" data-edge-id="e8">
+          <rect x="201.60000000000002" y="534" width="82" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="242.60000000000002" y="544" class="t-edge-security" font-size="8" text-anchor="middle">invalid profile</text>
+        </g>
+        <g data-edge-from="plan" data-edge-to="failplan" data-edge-label="not in plan mode" data-edge-key="7" data-edge-id="e9">
+          <rect x="846.6" y="302" width="86.8" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="890" y="312" class="t-edge-security" font-size="8" text-anchor="middle">not in plan mode</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="">
-          <text x="20" y="814" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="frontend" data-legend-x="20" data-legend-baseline="834" data-legend-width="76">
-            <rect x="20" y="826" width="14" height="9" rx="2" class="c-frontend" stroke-width="1"/>
-            <text x="42" y="834" class="t-muted" font-size="7.5" font-weight="500">User UI</text>
+          <text x="20" y="770" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="frontend" data-legend-x="20" data-legend-baseline="790" data-legend-width="76">
+            <rect x="20" y="782" width="14" height="9" rx="2" class="c-frontend" stroke-width="1"/>
+            <text x="42" y="790" class="t-muted" font-size="7.5" font-weight="500">User UI</text>
           </g>
-          <g data-legend-semantic-kind="backend" data-legend-x="103" data-legend-baseline="834" data-legend-width="67">
-            <rect x="103" y="826" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
-            <text x="125" y="834" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
+          <g data-legend-semantic-kind="backend" data-legend-x="103" data-legend-baseline="790" data-legend-width="67">
+            <rect x="103" y="782" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
+            <text x="125" y="790" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-x="177" data-legend-baseline="834" data-legend-width="62">
-            <rect x="177" y="826" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
-            <text x="199" y="834" class="t-muted" font-size="7.5" font-weight="500">Gate</text>
+          <g data-legend-semantic-kind="security" data-legend-x="177" data-legend-baseline="790" data-legend-width="62">
+            <rect x="177" y="782" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
+            <text x="199" y="790" class="t-muted" font-size="7.5" font-weight="500">Gate</text>
           </g>
-          <g data-legend-semantic-kind="database" data-legend-x="246" data-legend-baseline="834" data-legend-width="118">
-            <rect x="246" y="826" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
-            <text x="268" y="834" class="t-muted" font-size="7.5" font-weight="500">Artifact / state</text>
+          <g data-legend-semantic-kind="database" data-legend-x="246" data-legend-baseline="790" data-legend-width="118">
+            <rect x="246" y="782" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
+            <text x="268" y="790" class="t-muted" font-size="7.5" font-weight="500">Artifact / state</text>
           </g>
-          <g data-legend-semantic-kind="external" data-legend-x="371" data-legend-baseline="834" data-legend-width="113">
-            <rect x="371" y="826" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
-            <text x="393" y="834" class="t-muted" font-size="7.5" font-weight="500">External system</text>
+          <g data-legend-semantic-kind="external" data-legend-x="371" data-legend-baseline="790" data-legend-width="113">
+            <rect x="371" y="782" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
+            <text x="393" y="790" class="t-muted" font-size="7.5" font-weight="500">External system</text>
           </g>
         </g>
-      <text x="16" y="885" style="white-space: pre; font-size: 13px; fill: var(--text);">1. user — Developer — runs install, answers questions. Every command is written to ask the user through the AskUserQuestion tool and to confirm before </text><text x="16" y="904" style="white-space: pre; font-size: 13px; fill: var(--text);">writing.</text><text x="16" y="931" style="white-space: pre; font-size: 13px; fill: var(--text);">2. discover — /discover-standards — interview, draft, save. Agent surfaces patterns from the codebase, asks why, drafts each standard and updates the i</text><text x="16" y="950" style="white-space: pre; font-size: 13px; fill: var(--text);">ndex.</text><text x="16" y="977" style="white-space: pre; font-size: 13px; fill: var(--text);">3. index — /index-standards — describe new, drop stale. Scans standards, proposes one-line descriptions for new files, removes entries for deleted file</text><text x="16" y="996" style="white-space: pre; font-size: 13px; fill: var(--text);">s, rewrites index.yml.</text><text x="16" y="1023" style="white-space: pre; font-size: 13px; fill: var(--text);">4. shape — /shape-spec — questions, standards, plan. Asks scope, visuals, reference code and product context, surfaces relevant standards from index.ym</text><text x="16" y="1042" style="white-space: pre; font-size: 13px; fill: var(--text);">l, and makes Task 1 'Save spec documentation'.</text><text x="16" y="1069" style="white-space: pre; font-size: 13px; fill: var(--text);">5. chain — Profile chain check — missing profile or cycle stops. Install aborts if the profile is missing or the inheritance chain is circular; it also</text><text x="16" y="1088" style="white-space: pre; font-size: 13px; fill: var(--text);"> refuses to run inside the base install.</text><text x="16" y="1115" style="white-space: pre; font-size: 13px; fill: var(--text);">6. install — project-install.sh — copies standards + commands. Copies the profile chain's standards into agent-os/standards, builds index.yml with plac</text><text x="16" y="1134" style="white-space: pre; font-size: 13px; fill: var(--text);">eholder descriptions, and copies the five commands into .claude/commands/agent-os.</text><text x="16" y="1161" style="white-space: pre; font-size: 13px; fill: var(--text);">7. specs — specs/&lt;ts&gt;-slug/ — plan, shape, standards, refs. plan.md, shape.md, standards.md, references.md and visuals/ written when the approved plan </text><text x="16" y="1180" style="white-space: pre; font-size: 13px; fill: var(--text);">executes Task 1.</text><text x="16" y="1207" style="white-space: pre; font-size: 13px; fill: var(--text);">8. failinstall — Install aborted — exit 1 with message. Unknown profile, circular inheritance or install inside the base directory print an error and e</text><text x="16" y="1226" style="white-space: pre; font-size: 13px; fill: var(--text);">xit.</text></svg>
+      <text x="16" y="841" style="white-space: pre; font-size: 13px; fill: var(--text);">1. user — Developer — Runs project-install.sh with an optional --profile, confirms before existing standards are overwritten, then runs the slash comm</text><text x="16" y="860" style="white-space: pre; font-size: 13px; fill: var(--text);">ands one by one. Every command tells the agent to ask through AskUserQuestion.</text><text x="16" y="887" style="white-space: pre; font-size: 13px; fill: var(--text);">2. discover — /discover-standards — The agent surfaces patterns from the codebase, asks why for each selected one, drafts the standard, confirms with </text><text x="16" y="906" style="white-space: pre; font-size: 13px; fill: var(--text);">the user and only then creates the file. Its last step updates index.yml, the same job as the separate /index-standards command, which is only needed </text><text x="16" y="925" style="white-space: pre; font-size: 13px; fill: var(--text);">after manual edits.</text><text x="16" y="952" style="white-space: pre; font-size: 13px; fill: var(--text);">3. plan — Plan-mode check — shape-spec tells the agent to check that it is in plan mode and to stop immediately otherwise. The host reports the mode; </text><text x="16" y="971" style="white-space: pre; font-size: 13px; fill: var(--text);">nothing in the project code enforces it.</text><text x="16" y="998" style="white-space: pre; font-size: 13px; fill: var(--text);">4. shape — /shape-spec — Asks scope, visuals, reference code and product context, reads index.yml to propose relevant standards, and structures the pl</text><text x="16" y="1017" style="white-space: pre; font-size: 13px; fill: var(--text);">an so Task 1 is Save spec documentation.</text><text x="16" y="1044" style="white-space: pre; font-size: 13px; fill: var(--text);">5. chain — Profile chain check — load_configuration picks the profile, then builds the inherits_from chain base first. A missing profile directory or </text><text x="16" y="1063" style="white-space: pre; font-size: 13px; fill: var(--text);">a circular chain prints an error and exits 1 before anything is copied.</text><text x="16" y="1090" style="white-space: pre; font-size: 13px; fill: var(--text);">6. install — Project install — Copies each profile's standards in chain order into agent-os/standards, rebuilds index.yml with a placeholder descripti</text><text x="16" y="1109" style="white-space: pre; font-size: 13px; fill: var(--text);">on for new files, and copies the five command files into .claude/commands/agent-os. It then prints the next steps for the user.</text><text x="16" y="1136" style="white-space: pre; font-size: 13px; fill: var(--text);">7. specs — specs/&lt;ts&gt;-slug/ — plan.md, shape.md, standards.md, references.md and visuals/ are written only when the user approves the plan and Task 1 </text><text x="16" y="1155" style="white-space: pre; font-size: 13px; fill: var(--text);">executes.</text><text x="16" y="1182" style="white-space: pre; font-size: 13px; fill: var(--text);">8. failinstall — Install aborted — An unknown profile, a profile missing from the inheritance chain, a circular chain, or running inside the base inst</text><text x="16" y="1201" style="white-space: pre; font-size: 13px; fill: var(--text);">allation directory prints an error and exits 1.</text><text x="16" y="1228" style="white-space: pre; font-size: 13px; fill: var(--text);">9. failplan — Shape-spec stops — Outside plan mode the command's instruction is to stop and tell the user to enter plan mode and rerun /shape-spec.</text></svg>

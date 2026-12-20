@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22lane-columns%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7714285714285714%2C%22narrowCards%22%3A0%2C%22score%22%3A40.88%2C%22crossings%22%3A0%2C%22bends%22%3A2%2C%22length%22%3A555.6%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7714285714285714%2C%22narrowCards%22%3A0%2C%22score%22%3A41.07%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A411.6%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7714285714285714%2C%22narrowCards%22%3A0%2C%22score%22%3A40.15%2C%22crossings%22%3A0%2C%22bends%22%3A2%2C%22length%22%3A555.6%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7714285714285714%2C%22narrowCards%22%3A0%2C%22score%22%3A40.15%2C%22crossings%22%3A0%2C%22bends%22%3A2%2C%22length%22%3A555.6%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7714285714285714%2C%22narrowCards%22%3A0%2C%22score%22%3A41.77%2C%22crossings%22%3A0%2C%22bends%22%3A3%2C%22length%22%3A1415%2C%22stretch%22%3A1.02%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7714285714285714%2C%22narrowCards%22%3A0%2C%22score%22%3A40.14%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A614%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7714285714285714%2C%22narrowCards%22%3A0%2C%22score%22%3A32.71%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A446%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A58.9%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A1829%2C%22stretch%22%3A1.74%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A58.9%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A1829%2C%22stretch%22%3A1.74%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A58.9%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A1829%2C%22stretch%22%3A1.74%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A120.08%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A2585%2C%22stretch%22%3A2.4%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A58.9%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A1829%2C%22stretch%22%3A1.74%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A117.03%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A2460%2C%22stretch%22%3A2.37%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A146.4%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A4116%2C%22stretch%22%3A2.94%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A104.11%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A2231%2C%22stretch%22%3A1.92%7D%5D%7D" viewBox="0 0 1054 592" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 7.999s; width: 1054px; height: 592px; min-width: 0px;" width="1054" height="592" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
+<svg data-layout-choice="%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A11%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A84.36%2C%22crossings%22%3A0%2C%22bends%22%3A19%2C%22length%22%3A6295.4%2C%22stretch%22%3A1.17%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A11%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A62.26%2C%22crossings%22%3A0%2C%22bends%22%3A17%2C%22length%22%3A4005.3%2C%22stretch%22%3A1.21%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A11%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A73.8%2C%22crossings%22%3A0%2C%22bends%22%3A23%2C%22length%22%3A6116.4%2C%22stretch%22%3A1.16%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A11%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A73.8%2C%22crossings%22%3A0%2C%22bends%22%3A23%2C%22length%22%3A6116.4%2C%22stretch%22%3A1.16%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0.1111111111111111%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A11%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A102.43%2C%22crossings%22%3A0%2C%22bends%22%3A22%2C%22length%22%3A8187%2C%22stretch%22%3A1.45%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A11%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A118.19%2C%22crossings%22%3A0%2C%22bends%22%3A22%2C%22length%22%3A8867.5%2C%22stretch%22%3A1.8%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A11%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A163.69%2C%22crossings%22%3A0%2C%22bends%22%3A22%2C%22length%22%3A11938.5%2C%22stretch%22%3A2.24%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 896 1333" data-reader-fit="width-first" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 14.321s; width: 896px; height: 1333px; min-width: 0px;" width="896" height="1333" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -561,98 +561,182 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-ripple { 
   0% { r: 2px; opacity: var(--flow-peak, 0.6); }
-  17.048%, 100% { r: 20px; opacity: 0; }
+  9.522%, 100% { r: 20px; opacity: 0; }
 }
 @keyframes archify-relay-comet-0 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  2.452% { opacity: var(--flow-peak, 0.9); }
-  12.258% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  15.895%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.523% { opacity: var(--flow-peak, 0.9); }
+  9.86% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.892%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-0 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  12.258% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  32.716%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  9.86% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  21.286%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-1 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.909% { opacity: var(--flow-peak, 0.9); }
-  9.547% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  13.184%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.523% { opacity: var(--flow-peak, 0.9); }
+  19.044% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  21.075%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-1 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  9.547% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  30.005%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0%, 5.713% { opacity: 0; }
+  19.044% { opacity: var(--flow-peak, 0.3); }
+  30.47%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.909% { opacity: var(--flow-peak, 0.9); }
-  9.547% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  13.184%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.523% { opacity: var(--flow-peak, 0.9); }
+  19.044% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  21.075%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  9.547% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  30.005%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  19.044% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  30.47%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.909% { opacity: var(--flow-peak, 0.9); }
-  9.547% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  13.184%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.523% { opacity: var(--flow-peak, 0.9); }
+  9.702% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.733%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-3 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  9.547% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  30.005%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  9.702% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  21.128%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-4 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  2.452% { opacity: var(--flow-peak, 0.9); }
-  12.258% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  15.895%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.523% { opacity: var(--flow-peak, 0.9); }
+  16.684% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  18.715%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-4 { 
-  0%, 3.678% { opacity: 0; }
-  12.258% { opacity: var(--flow-peak, 0.3); }
-  32.716%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  16.684% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  28.11%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-5 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.208% { opacity: var(--flow-peak, 0.9); }
+  6.04% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  8.071%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-5 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  6.04% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  17.466%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-6 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.066% { opacity: var(--flow-peak, 0.9); }
+  5.332% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.364%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-6 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  5.332% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  16.758%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-7 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.066% { opacity: var(--flow-peak, 0.9); }
+  5.332% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.364%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-7 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  5.332% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  16.758%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-8 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.523% { opacity: var(--flow-peak, 0.9); }
+  19.044% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  21.075%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-8 { 
+  0%, 5.713% { opacity: 0; }
+  19.044% { opacity: var(--flow-peak, 0.3); }
+  30.47%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-9 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.523% { opacity: var(--flow-peak, 0.9); }
+  17.237% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  19.268%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-9 { 
+  0%, 5.171% { opacity: 0; }
+  17.237% { opacity: var(--flow-peak, 0.3); }
+  28.663%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-10 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.523% { opacity: var(--flow-peak, 0.9); }
+  10.383% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.415%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-10 { 
+  0%, 3.115% { opacity: 0; }
+  10.383% { opacity: var(--flow-peak, 0.3); }
+  21.809%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
   0% { filter: var(--ambient-node-base-filter, none); }
-  2.728%, 9.547% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  27.277% { filter: var(--ambient-node-base-filter, none); }
+  1.523%, 5.332% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  15.235% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-1 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  12.258% { filter: var(--ambient-node-base-filter, none); }
-  14.986%, 21.805% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  39.536% { filter: var(--ambient-node-base-filter, none); }
+  9.86% { filter: var(--ambient-node-base-filter, none); }
+  11.384%, 15.192% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  25.095% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-2 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  24.079% { filter: var(--ambient-node-base-filter, none); }
-  26.806%, 33.626% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  51.356% { filter: var(--ambient-node-base-filter, none); }
+  20.831% { filter: var(--ambient-node-base-filter, none); }
+  22.355%, 26.164% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  36.066% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  26.79% { filter: var(--ambient-node-base-filter, none); }
-  29.518%, 36.337% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  54.067% { filter: var(--ambient-node-base-filter, none); }
+  30.173% { filter: var(--ambient-node-base-filter, none); }
+  31.697%, 35.506% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  45.408% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-4 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  35.899% { filter: var(--ambient-node-base-filter, none); }
-  38.626%, 45.446% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  63.176% { filter: var(--ambient-node-base-filter, none); }
+  38.785% { filter: var(--ambient-node-base-filter, none); }
+  40.308%, 44.117% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  54.02% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-5 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  47.719% { filter: var(--ambient-node-base-filter, none); }
-  50.447%, 57.266% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  74.996% { filter: var(--ambient-node-base-filter, none); }
+  50.487% { filter: var(--ambient-node-base-filter, none); }
+  52.01%, 55.819% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  65.722% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-6 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  46.094% { filter: var(--ambient-node-base-filter, none); }
+  47.617%, 51.426% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  61.329% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-7 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  52.696% { filter: var(--ambient-node-base-filter, none); }
+  54.219%, 58.028% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  67.931% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-8 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  59.298% { filter: var(--ambient-node-base-filter, none); }
+  60.821%, 64.63% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  74.532% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
 :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
@@ -674,7 +758,7 @@ svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask:not(.c-pill) { rx: 7px; str
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
 :root, svg { --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --text-heading: color-mix(in srgb, #94a3b8 70%, #ffffff); --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: #94a3b8; --mask: #0f172a; --sigil-fill-mix: 25%; --sigil-stroke-mix: 95%; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --frontend-card-fill: rgba(8, 51, 68, 0.4); --backend-card-fill: rgba(6, 78, 59, 0.4); --database-card-fill: rgba(76, 29, 149, 0.4); --cloud-card-fill: rgba(120, 53, 15, 0.3); --security-card-fill: rgba(136, 19, 55, 0.4); --messagebus-card-fill: rgba(251, 146, 60, 0.3); --external-card-fill: rgba(30, 41, 59, 0.5); --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; --reader-accent: ; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
-</style><rect x="0" y="0" width="1054" height="592" fill="#020617"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="896" height="1333" fill="#020617"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1053,7 +1137,16 @@ License. It is embedded in the analysis page and runs only when Atlas 3D is
 opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
         <title id="archify-diagram-title">Archify: deliver a diagram</title>
-        <desc id="archify-diagram-description">A workflow diagram generated by Archify.</desc>
+        <desc id="archify-diagram-description">A workflow diagram generated by Archify.
+author · Write candidate JSON — The skill tells the agent to write the complete candidate spec and then run finalize directly. Its first gate is showcase validation, so no separate pre-validation is needed.
+deliver · Validate and render — finalize runs the deliver command, which validates the candidate (validation is embedded in deliver, not a separate process) and renders the HTML. For showcase quality any composition warning is turned into a failure.
+html · HTML and delivery receipt — deliver checks the rendered page with check-render-output.mjs before publishing it. If that check fails, the previous artifact is preserved. A delivery receipt records the specification and artifact hashes.
+check · Strict artifact check — finalize runs check with --require-provenance. The receipt must show every check passing and provenance current, bound to the delivery receipt of this run.
+browser · Headless Chrome check — For diagrams (always) and for explainers when requested, finalize launches Chrome headless and inspects the page: containment, readability, viewer chrome and light/dark theme states. It starts only after deliver and check pass.
+handoff · Final handoff check — Before reporting success finalize rechecks that the artifact and delivery receipt still match and that the frozen candidate file did not change.
+receipt · Pass receipt and summary — A passing run sets ok and writes the full receipt and a compact finalize summary next to the output.
+stop · Stop at first failing gate — The first stage that is not a pass breaks the loop, records failedStage and diagnostics and exits non-zero. Only a source line out of range is auto-repaired once; every other failure is returned.
+repair · Repair candidate, rerun — A non-zero exit is never success: the agent reads the diagnostics, repairs the failed gate and reruns the complete finalize command. For a frozen candidate the input stays unchanged and the failing gate is reported.</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -1110,15 +1203,18 @@ opened. The complete license is preserved in
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Swimlanes -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="24" width="272" height="500" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="46" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="52" width="852" height="146" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="74" class="t-heading" font-size="10" font-weight="600">01 / Host harness + LLM (prompt-driven)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="391" y="24" width="272" height="500" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="405" y="46" class="t-heading" font-size="10" font-weight="600">02 / Project code</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="218" width="852" height="162" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="240" class="t-heading" font-size="10" font-weight="600">02 / Project code (deterministic)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="766" y="24" width="272" height="500" rx="10" class="c-lane" stroke-width="1"/>
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-2-exception" x="772" y="30" width="260" height="488" rx="8" class="c-security-group" stroke-width="1"/>
-        <text x="780" y="46" class="t-security" font-size="10" font-weight="600">EX / Gates and failures</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="400" width="852" height="129" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="422" class="t-heading" font-size="10" font-weight="600">03 / Artifacts &amp; state</text>
+
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="549" width="852" height="135" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="555" width="840" height="123" rx="8" class="c-security-group" stroke-width="1"/>
+        <text x="30" y="571" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
 
         <!-- Phase headers -->
 
@@ -1127,120 +1223,189 @@ opened. The complete license is preserved in
 
 
         <!-- Edge paths -->
-        <path data-edge-from="node-0" data-edge-to="node-1" data-edge-label="check candidate" data-edge-key="0" data-edge-id="edge-1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="264,110;415,110" d="M 264 110 L 415 110" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="node-1" data-edge-to="node-2" data-edge-label="render" data-edge-key="1" data-edge-id="edge-2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="527,144;527,192" d="M 527 144 L 527 192" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="node-2" data-edge-to="node-3" data-edge-label="verify artifact" data-edge-key="2" data-edge-id="edge-3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="527,260;527,308" d="M 527 260 L 527 308" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="node-3" data-edge-to="node-4" data-edge-label="load viewer" data-edge-key="3" data-edge-id="edge-4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="527,376;527,424" d="M 527 376 L 527 424" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="node-1" data-edge-to="node-5" data-edge-label="validation fails" data-edge-key="4" data-edge-id="edge-5" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="639,110;790,110" d="M 639 110 L 790 110" class="a-security" data-animate="edge" style="--step: 9;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="author" data-edge-to="deliver" data-edge-label="run finalize" data-edge-key="0" data-edge-id="e1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="106,182;106,208;28,208;28,313;44,313" d="M 106 182 L 106 200 Q 106 208 98 208 L 36 208 Q 28 208 28 216 L 28 309 Q 28 313 32 313 L 44 313" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="stop" data-edge-to="repair" data-edge-label="read diagnostics" data-edge-key="1" data-edge-id="e10" data-edge-authored-index="9" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="629.2,627.5;880,627.5;880,139;619.2,139" d="M 629.2 627.5 L 868 627.5 Q 880 627.5 880 615.5 L 880 151 Q 880 139 868 139 L 619.2 139" class="a-security" data-animate="edge" style="--step: 8;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="repair" data-edge-to="deliver" data-edge-label="rerun finalize" data-edge-key="2" data-edge-id="e11" data-edge-authored-index="10" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="467.20000000000005,139;286.6,139;286.6,246;106,246;106,262" d="M 467.20000000000005 139 L 294.6 139 Q 286.6 139 286.6 147 L 286.6 238 Q 286.6 246 278.6 246 L 110 246 Q 106 246 106 250 L 106 262" class="a-default" data-animate="edge" style="--step: 9;" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="deliver" data-edge-to="html" data-edge-label="render and publish" data-edge-key="3" data-edge-id="e2" data-edge-authored-index="1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="106,364;106,390;204,390;204,471.5;188,471.5" d="M 106 364 L 106 382 Q 106 390 114 390 L 196 390 Q 204 390 204 398 L 204 467.5 Q 204 471.5 200 471.5 L 188 471.5" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="html" data-edge-to="check" data-edge-label="next stage" data-edge-key="4" data-edge-id="e3" data-edge-authored-index="2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="106,513;106,545;270,545;270,364" d="M 106 513 L 106 533 Q 106 545 118 545 L 258 545 Q 270 545 270 533 L 270 364" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="check" data-edge-to="browser" data-edge-label="pass, then launch Chrome" data-edge-key="5" data-edge-id="e4" data-edge-authored-index="3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="340,313;473.20000000000005,313" d="M 340 313 L 473.20000000000005 313" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="browser" data-edge-to="handoff" data-edge-label="all viewports pass" data-edge-key="6" data-edge-id="e5" data-edge-authored-index="4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="613.2,313;717.6,313" d="M 613.2 313 L 717.6 313" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="handoff" data-edge-to="receipt" data-edge-label="write receipt" data-edge-key="7" data-edge-id="e6" data-edge-authored-index="5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="779.6,364;779.6,444" d="M 779.6 364 L 779.6 444" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="deliver" data-edge-to="stop" data-edge-label="invalid or warnings" data-edge-key="8" data-edge-id="e7" data-edge-authored-index="6" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="44,337;15,337;15,627.5;457.20000000000005,627.5" d="M 44 337 L 27 337 Q 15 337 15 349 L 15 615.5 Q 15 627.5 27 627.5 L 457.20000000000005 627.5" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="check" data-edge-to="stop" data-edge-label="check or provenance fails" data-edge-key="9" data-edge-id="e8" data-edge-authored-index="7" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="340,337;398.6,337;398.6,609;457.20000000000005,609" d="M 340 337 L 386.6 337 Q 398.6 337 398.6 349 L 398.6 597 Q 398.6 609 410.6 609 L 457.20000000000005 609" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="browser" data-edge-to="stop" data-edge-label="browser check fails" data-edge-key="10" data-edge-id="e9" data-edge-authored-index="8" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="543.2,364;543.2,593" d="M 543.2 364 L 543.2 593" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
 
         <!-- Nodes -->
-        <g id="node-node-0" data-node-id="node-0" data-node-label="Supply candidate" tabindex="0" role="button" aria-label="Focus Supply candidate, Human" aria-pressed="false" data-node-kind="external" data-node-context="Human" data-node-card="">
-          <title>Supply candidate · Human</title>
-          <rect x="40" y="76" width="224" height="68" rx="8" class="c-mask"/>
-          <rect x="40" y="76" width="224" height="68" rx="8" class="c-external" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(47.666666666666664 104.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
-            <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
-          </g>
-          <text data-node-label="" x="65" y="114" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="194">Supply candidate</text>
+        <g id="node-author" data-node-id="author" data-node-detail="The skill tells the agent to write the complete candidate spec and then run finalize directly. Its first gate is showcase validation, so no separate pre-validation is needed." data-node-label="Write candidate JSON" tabindex="0" role="button" aria-label="Focus Write candidate JSON, agent follows SKILL.md, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="agent follows SKILL.md" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="The skill tells the agent to write the complete candidate spec and then run finalize directly. Its first gate is showcase validation, so no separate pre-validation is needed.">
+          <title>Write candidate JSON · agent follows SKILL.md · Host harness + LLM (prompt-driven)</title>
+          <rect x="40" y="96" width="132" height="86" rx="8" class="c-mask"/>
+          <rect x="40" y="96" width="132" height="86" rx="8" class="c-backend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(49 124.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
+          </g></g>
+          <text data-node-label="" x="69" y="134.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="97"><tspan x="69" dy="-8.5">Write </tspan><tspan x="69" dy="17">candidate JSON</tspan></text>
+          <text x="46" y="159.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="120">agent follows SKILL.md</text>
         </g>
 
-        <g id="node-node-1" data-node-id="node-1" data-node-label="Validate schema and layout" tabindex="0" role="button" aria-label="Focus Validate schema and layout, Project code" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code" data-node-card="">
-          <title>Validate schema and layout · Project code · deterministic</title>
-          <rect x="415" y="76" width="224" height="68" rx="8" class="c-mask"/>
-          <rect x="415" y="76" width="224" height="68" rx="8" class="c-security" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(422.6666666666667 104.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-repair" data-node-id="repair" data-node-detail="A non-zero exit is never success: the agent reads the diagnostics, repairs the failed gate and reruns the complete finalize command. For a frozen candidate the input stays unchanged and the failing gate is reported." data-node-label="Repair candidate, rerun" tabindex="0" role="button" aria-label="Focus Repair candidate, rerun, agent edits, new finalize run, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="agent edits, new finalize run" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="A non-zero exit is never success: the agent reads the diagnostics, repairs the failed gate and reruns the complete finalize command. For a frozen candidate the input stays unchanged and the failing gate is reported.">
+          <title>Repair candidate, rerun · agent edits, new finalize run · Host harness + LLM (prompt-driven)</title>
+          <rect x="467.20000000000005" y="96" width="152" height="86" rx="8" class="c-mask"/>
+          <rect x="467.20000000000005" y="96" width="152" height="86" rx="8" class="c-backend" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(476.20000000000005 116) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
+          </g></g>
+          <text data-node-label="" x="496.20000000000005" y="126" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="117"><tspan x="496.20000000000005" dy="-8.5">Repair </tspan><tspan x="496.20000000000005" dy="17">candidate, rerun</tspan></text>
+          <text x="473.20000000000005" y="159.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="140"><tspan x="473.20000000000005" dy="-8.5">agent edits, </tspan><tspan x="473.20000000000005" dy="17">new finalize run</tspan></text>
+        </g>
+
+        <g id="node-deliver" data-node-id="deliver" data-node-detail="finalize runs the deliver command, which validates the candidate (validation is embedded in deliver, not a separate process) and renders the HTML. For showcase quality any composition warning is turned into a failure." data-node-label="Validate and render" tabindex="0" role="button" aria-label="Focus Validate and render, deliver stage, zero warnings, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="deliver stage, zero warnings" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="finalize runs the deliver command, which validates the candidate (validation is embedded in deliver, not a separate process) and renders the HTML. For showcase quality any composition warning is turned into a failure.">
+          <title>Validate and render · deliver stage, zero warnings · Project code (deterministic) · deterministic</title>
+          <rect x="44" y="262" width="124" height="102" rx="8" class="c-mask"/>
+          <rect x="44" y="262" width="124" height="102" rx="8" class="c-security" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(53 282.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="440" y="105.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="194">Validate schema and layout</text>
-          <text x="440" y="122" class="t-security" font-size="8" text-anchor="start" data-card-width="194">deterministic</text>
+          </g></g>
+          <text data-node-label="" x="73" y="292.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="89"><tspan x="73" dy="-8.5">Validate </tspan><tspan x="73" dy="17">and render</tspan></text>
+          <text x="50" y="326" class="t-muted" font-size="8" text-anchor="start" data-card-width="112"><tspan x="50" dy="-8.5">deliver stage, </tspan><tspan x="50" dy="17">zero warnings</tspan></text>
+          <text x="50" y="348" class="t-security" font-size="7" text-anchor="start" data-card-width="112">deterministic</text>
         </g>
 
-        <g id="node-node-2" data-node-id="node-2" data-node-label="Deliver interactive HTML" tabindex="0" role="button" aria-label="Focus Deliver interactive HTML, Project code" aria-pressed="false" data-node-kind="frontend" data-node-context="Project code" data-node-card="">
-          <title>Deliver interactive HTML · Project code</title>
-          <rect x="415" y="192" width="224" height="68" rx="8" class="c-mask"/>
-          <rect x="415" y="192" width="224" height="68" rx="8" class="c-frontend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(422.6666666666667 220.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <rect x="2" y="3" width="12" height="10" rx="2"/>
-            <path d="M2 6.5h12"/>
-            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
-            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
-          </g>
-          <text data-node-label="" x="440" y="230" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="194">Deliver interactive HTML</text>
-        </g>
-
-        <g id="node-node-3" data-node-id="node-3" data-node-label="Check provenance" tabindex="0" role="button" aria-label="Focus Check provenance, Project code" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code" data-node-card="">
-          <title>Check provenance · Project code · deterministic</title>
-          <rect x="415" y="308" width="224" height="68" rx="8" class="c-mask"/>
-          <rect x="415" y="308" width="224" height="68" rx="8" class="c-security" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(422.6666666666667 336.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-check" data-node-id="check" data-node-detail="finalize runs check with --require-provenance. The receipt must show every check passing and provenance current, bound to the delivery receipt of this run." data-node-label="Strict artifact check" tabindex="0" role="button" aria-label="Focus Strict artifact check, check --require-provenance, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="check --require-provenance" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="finalize runs check with --require-provenance. The receipt must show every check passing and provenance current, bound to the delivery receipt of this run.">
+          <title>Strict artifact check · check --require-provenance · Project code (deterministic) · deterministic</title>
+          <rect x="200" y="262" width="140" height="102" rx="8" class="c-mask"/>
+          <rect x="200" y="262" width="140" height="102" rx="8" class="c-security" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(209 291) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="440" y="337.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="194">Check provenance</text>
-          <text x="440" y="354" class="t-security" font-size="8" text-anchor="start" data-card-width="194">deterministic</text>
+          </g></g>
+          <text data-node-label="" x="229" y="301" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="105"><tspan x="229" dy="-8.5">Strict </tspan><tspan x="229" dy="17">artifact check</tspan></text>
+          <text x="206" y="326" class="t-muted" font-size="8" text-anchor="start" data-card-width="128">check --require-provenance</text>
+          <text x="206" y="339.5" class="t-security" font-size="7" text-anchor="start" data-card-width="128">deterministic</text>
         </g>
 
-        <g id="node-node-4" data-node-id="node-4" data-node-label="Check in browser" tabindex="0" role="button" aria-label="Focus Check in browser, Project code" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code" data-node-card="">
-          <title>Check in browser · Project code · deterministic</title>
-          <rect x="415" y="424" width="224" height="68" rx="8" class="c-mask"/>
-          <rect x="415" y="424" width="224" height="68" rx="8" class="c-security" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(422.6666666666667 452.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-browser" data-node-id="browser" data-node-detail="For diagrams (always) and for explainers when requested, finalize launches Chrome headless and inspects the page: containment, readability, viewer chrome and light/dark theme states. It starts only after deliver and check pass." data-node-label="Headless Chrome check" tabindex="0" role="button" aria-label="Focus Headless Chrome check, containment, readability, themes, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="containment, readability, themes" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="For diagrams (always) and for explainers when requested, finalize launches Chrome headless and inspects the page: containment, readability, viewer chrome and light/dark theme states. It starts only after deliver and check pass.">
+          <title>Headless Chrome check · containment, readability, themes · Project code (deterministic) · deterministic</title>
+          <rect x="473.20000000000005" y="262" width="140" height="102" rx="8" class="c-mask"/>
+          <rect x="473.20000000000005" y="262" width="140" height="102" rx="8" class="c-security" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(482.20000000000005 282.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="440" y="453.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="194">Check in browser</text>
-          <text x="440" y="470" class="t-security" font-size="8" text-anchor="start" data-card-width="194">deterministic</text>
+          </g></g>
+          <text data-node-label="" x="502.20000000000005" y="292.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="105"><tspan x="502.20000000000005" dy="-8.5">Headless </tspan><tspan x="502.20000000000005" dy="17">Chrome check</tspan></text>
+          <text x="479.20000000000005" y="326" class="t-muted" font-size="8" text-anchor="start" data-card-width="128"><tspan x="479.20000000000005" dy="-8.5">containment, </tspan><tspan x="479.20000000000005" dy="17">readability, themes</tspan></text>
+          <text x="479.20000000000005" y="348" class="t-security" font-size="7" text-anchor="start" data-card-width="128">deterministic</text>
         </g>
 
-        <g id="node-node-5" data-node-id="node-5" data-node-label="Finalize stops" tabindex="0" role="button" aria-label="Focus Finalize stops, Gates and failures" aria-pressed="false" data-node-kind="security" data-node-context="Gates and failures" data-node-card="">
-          <title>Finalize stops · Gates and failures</title>
-          <rect x="790" y="76" width="224" height="68" rx="8" class="c-mask"/>
-          <rect x="790" y="76" width="224" height="68" rx="8" class="c-security" data-animate="node" style="--step: 10; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(797.6666666666666 104.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-handoff" data-node-id="handoff" data-node-detail="Before reporting success finalize rechecks that the artifact and delivery receipt still match and that the frozen candidate file did not change." data-node-label="Final handoff check" tabindex="0" role="button" aria-label="Focus Final handoff check, artifact and candidate unchanged, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="artifact and candidate unchanged" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Before reporting success finalize rechecks that the artifact and delivery receipt still match and that the frozen candidate file did not change.">
+          <title>Final handoff check · artifact and candidate unchanged · Project code (deterministic) · deterministic</title>
+          <rect x="717.6" y="262" width="124" height="102" rx="8" class="c-mask"/>
+          <rect x="717.6" y="262" width="124" height="102" rx="8" class="c-security" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(726.6 282.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="815" y="114" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="194">Finalize stops</text>
+          </g></g>
+          <text data-node-label="" x="746.6" y="292.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="89"><tspan x="746.6" dy="-8.5">Final </tspan><tspan x="746.6" dy="17">handoff check</tspan></text>
+          <text x="723.6" y="326" class="t-muted" font-size="8" text-anchor="start" data-card-width="112"><tspan x="723.6" dy="-8.5">artifact and </tspan><tspan x="723.6" dy="17">candidate unchanged</tspan></text>
+          <text x="723.6" y="348" class="t-security" font-size="7" text-anchor="start" data-card-width="112">deterministic</text>
+        </g>
+
+        <g id="node-html" data-node-id="html" data-node-detail="deliver checks the rendered page with check-render-output.mjs before publishing it. If that check fails, the previous artifact is preserved. A delivery receipt records the specification and artifact hashes." data-node-label="HTML and delivery receipt" tabindex="0" role="button" aria-label="Focus HTML and delivery receipt, previous file kept on failure, Artifacts &amp; state" aria-pressed="false" data-node-kind="database" data-node-sublabel="previous file kept on failure" data-node-context="Artifacts &amp; state" data-node-card="" aria-description="deliver checks the rendered page with check-render-output.mjs before publishing it. If that check fails, the previous artifact is preserved. A delivery receipt records the specification and artifact hashes.">
+          <title>HTML and delivery receipt · previous file kept on failure · Artifacts &amp; state</title>
+          <rect x="24" y="444" width="164" height="69" rx="8" class="c-mask"/>
+          <rect x="24" y="444" width="164" height="69" rx="8" class="c-database" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(33 464) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g></g>
+          <text data-node-label="" x="53" y="474" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="129"><tspan x="53" dy="-8.5">HTML and </tspan><tspan x="53" dy="17">delivery receipt</tspan></text>
+          <text x="30" y="499" class="t-muted" font-size="8" text-anchor="start" data-card-width="152">previous file kept on failure</text>
+        </g>
+
+        <g id="node-receipt" data-node-id="receipt" data-node-detail="A passing run sets ok and writes the full receipt and a compact finalize summary next to the output." data-node-label="Pass receipt and summary" tabindex="0" role="button" aria-label="Focus Pass receipt and summary, exit 0, four gates passed, Artifacts &amp; state" aria-pressed="false" data-node-kind="database" data-node-sublabel="exit 0, four gates passed" data-node-context="Artifacts &amp; state" data-node-card="" aria-description="A passing run sets ok and writes the full receipt and a compact finalize summary next to the output.">
+          <title>Pass receipt and summary · exit 0, four gates passed · Artifacts &amp; state</title>
+          <rect x="699.6" y="444" width="160" height="69" rx="8" class="c-mask"/>
+          <rect x="699.6" y="444" width="160" height="69" rx="8" class="c-database" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(708.6 464) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g></g>
+          <text data-node-label="" x="728.6" y="474" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="125"><tspan x="728.6" dy="-8.5">Pass receipt </tspan><tspan x="728.6" dy="17">and summary</tspan></text>
+          <text x="705.6" y="499" class="t-muted" font-size="8" text-anchor="start" data-card-width="148">exit 0, four gates passed</text>
+        </g>
+
+        <g id="node-stop" data-node-id="stop" data-node-detail="The first stage that is not a pass breaks the loop, records failedStage and diagnostics and exits non-zero. Only a source line out of range is auto-repaired once; every other failure is returned." data-node-label="Stop at first failing gate" tabindex="0" role="button" aria-label="Focus Stop at first failing gate, non-zero exit, diagnostics, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-sublabel="non-zero exit, diagnostics" data-node-context="Gates &amp; failures" data-node-card="" aria-description="The first stage that is not a pass breaks the loop, records failedStage and diagnostics and exits non-zero. Only a source line out of range is auto-repaired once; every other failure is returned.">
+          <title>Stop at first failing gate · non-zero exit, diagnostics · Gates &amp; failures</title>
+          <rect x="457.20000000000005" y="593" width="172" height="69" rx="8" class="c-mask"/>
+          <rect x="457.20000000000005" y="593" width="172" height="69" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(466.20000000000005 613) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g></g>
+          <text data-node-label="" x="486.20000000000005" y="623" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="137"><tspan x="486.20000000000005" dy="-8.5">Stop at first </tspan><tspan x="486.20000000000005" dy="17">failing gate</tspan></text>
+          <text x="463.20000000000005" y="648" class="t-muted" font-size="8" text-anchor="start" data-card-width="160">non-zero exit, diagnostics</text>
         </g>
 
         <!-- Edge labels -->
-        <g data-edge-from="node-0" data-edge-to="node-1" data-edge-label="check candidate" data-edge-key="0" data-edge-id="edge-1">
-          <rect x="298.5" y="90" width="82" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="339.5" y="100" class="t-edge-emphasis" font-size="8" text-anchor="middle">check candidate</text>
+        <g data-edge-from="author" data-edge-to="deliver" data-edge-label="run finalize" data-edge-key="0" data-edge-id="e1">
+          <rect x="33.2" y="188" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="67" y="198" class="t-edge-emphasis" font-size="8" text-anchor="middle">run finalize</text>
         </g>
-        <g data-edge-from="node-1" data-edge-to="node-2" data-edge-label="render" data-edge-key="1" data-edge-id="edge-2">
-          <rect x="507.6" y="158" width="38.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="527" y="168" class="t-edge-emphasis" font-size="8" text-anchor="middle">render</text>
+        <g data-edge-from="stop" data-edge-to="repair" data-edge-label="read diagnostics" data-edge-key="1" data-edge-id="e10" data-edge-authored-index="9">
+          <rect x="706.2" y="119" width="86.8" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="749.6" y="129" class="t-edge-security" font-size="8" text-anchor="middle">read diagnostics</text>
         </g>
-        <g data-edge-from="node-2" data-edge-to="node-3" data-edge-label="verify artifact" data-edge-key="2" data-edge-id="edge-3">
-          <rect x="486" y="274" width="82" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="527" y="284" class="t-edge-emphasis" font-size="8" text-anchor="middle">verify artifact</text>
+        <g data-edge-from="repair" data-edge-to="deliver" data-edge-label="rerun finalize" data-edge-key="2" data-edge-id="e11" data-edge-authored-index="10">
+          <rect x="338.3" y="119" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="376.90000000000003" y="129" class="t-muted" font-size="8" text-anchor="middle">rerun finalize</text>
         </g>
-        <g data-edge-from="node-3" data-edge-to="node-4" data-edge-label="load viewer" data-edge-key="3" data-edge-id="edge-4">
-          <rect x="495.6" y="390" width="62.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="527" y="400" class="t-edge-emphasis" font-size="8" text-anchor="middle">load viewer</text>
+        <g data-edge-from="deliver" data-edge-to="html" data-edge-label="render and publish" data-edge-key="3" data-edge-id="e2" data-edge-authored-index="1">
+          <rect x="106.80000000000001" y="370" width="96.39999999999999" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="155" y="380" class="t-edge-emphasis" font-size="8" text-anchor="middle">render and publish</text>
         </g>
-        <g data-edge-from="node-1" data-edge-to="node-5" data-edge-label="validation fails" data-edge-key="4" data-edge-id="edge-5">
-          <rect x="671.1" y="90" width="86.8" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
-          <text x="714.5" y="100" class="t-edge-security" font-size="8" text-anchor="middle">validation fails</text>
+        <g data-edge-from="html" data-edge-to="check" data-edge-label="next stage" data-edge-key="4" data-edge-id="e3" data-edge-authored-index="2">
+          <rect x="278" y="507" width="58" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="307" y="517" class="t-edge-emphasis" font-size="8" text-anchor="middle">next stage</text>
+        </g>
+        <g data-edge-from="check" data-edge-to="browser" data-edge-label="pass, then launch Chrome" data-edge-key="5" data-edge-id="e4" data-edge-authored-index="3">
+          <rect x="344" y="293" width="125.19999999999999" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="406.6" y="303" class="t-edge-emphasis" font-size="8" text-anchor="middle">pass, then launch Chrome</text>
+        </g>
+        <g data-edge-from="browser" data-edge-to="handoff" data-edge-label="all viewports pass" data-edge-key="6" data-edge-id="e5" data-edge-authored-index="4">
+          <rect x="617.2" y="293" width="96.39999999999999" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="665.4000000000001" y="303" class="t-edge-emphasis" font-size="8" text-anchor="middle">all viewports pass</text>
+        </g>
+        <g data-edge-from="handoff" data-edge-to="receipt" data-edge-label="write receipt" data-edge-key="7" data-edge-id="e6" data-edge-authored-index="5">
+          <rect x="787.6" y="408" width="72.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="823.8000000000001" y="418" class="t-edge-emphasis" font-size="8" text-anchor="middle">write receipt</text>
+        </g>
+        <g data-edge-from="deliver" data-edge-to="stop" data-edge-label="invalid or warnings" data-edge-key="8" data-edge-id="e7" data-edge-authored-index="6">
+          <rect x="185.50000000000003" y="607.5" width="101.2" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="236.10000000000002" y="617.5" class="t-edge-security" font-size="8" text-anchor="middle">invalid or warnings</text>
+        </g>
+        <g data-edge-from="check" data-edge-to="stop" data-edge-label="check or provenance fails" data-edge-key="9" data-edge-id="e8" data-edge-authored-index="7">
+          <rect x="333.6" y="463" width="130" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="398.6" y="473" class="t-edge-security" font-size="8" text-anchor="middle">check or provenance fails</text>
+        </g>
+        <g data-edge-from="browser" data-edge-to="stop" data-edge-label="browser check fails" data-edge-key="10" data-edge-id="e9" data-edge-authored-index="8">
+          <rect x="492.6" y="468.5" width="101.2" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="543.2" y="478.5" class="t-edge-security" font-size="8" text-anchor="middle">browser check fails</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="">
-          <text x="20" y="548" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="frontend" data-legend-x="20" data-legend-baseline="568" data-legend-width="76">
-            <rect x="20" y="560" width="14" height="9" rx="2" class="c-frontend" stroke-width="1"/>
-            <text x="42" y="568" class="t-muted" font-size="7.5" font-weight="500">User UI</text>
+          <text x="20" y="708" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="728" data-legend-width="67">
+            <rect x="20" y="720" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
+            <text x="42" y="728" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-x="103" data-legend-baseline="568" data-legend-width="99">
-            <rect x="103" y="560" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
-            <text x="125" y="568" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
+          <g data-legend-semantic-kind="security" data-legend-x="94" data-legend-baseline="728" data-legend-width="99">
+            <rect x="94" y="720" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
+            <text x="116" y="728" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
           </g>
-          <g data-legend-semantic-kind="external" data-legend-x="209" data-legend-baseline="568" data-legend-width="113">
-            <rect x="209" y="560" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
-            <text x="231" y="568" class="t-muted" font-size="7.5" font-weight="500">External system</text>
+          <g data-legend-semantic-kind="database" data-legend-x="200" data-legend-baseline="728" data-legend-width="99">
+            <rect x="200" y="720" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
+            <text x="222" y="728" class="t-muted" font-size="7.5" font-weight="500">Data / state</text>
           </g>
         </g>
-      </svg>
+      <text x="16" y="835" style="white-space: pre; font-size: 13px; fill: var(--text);">1. author — Write candidate JSON — The skill tells the agent to write the complete candidate spec and then ru</text><text x="16" y="854" style="white-space: pre; font-size: 13px; fill: var(--text);">n finalize directly. Its first gate is showcase validation, so no separate pre-validation is needed.</text><text x="16" y="881" style="white-space: pre; font-size: 13px; fill: var(--text);">2. repair — Repair candidate, rerun — A non-zero exit is never success: the agent reads the diagnostics, repa</text><text x="16" y="900" style="white-space: pre; font-size: 13px; fill: var(--text);">irs the failed gate and reruns the complete finalize command. For a frozen candidate the input stays unchange</text><text x="16" y="919" style="white-space: pre; font-size: 13px; fill: var(--text);">d and the failing gate is reported.</text><text x="16" y="946" style="white-space: pre; font-size: 13px; fill: var(--text);">3. deliver — Validate and render — finalize runs the deliver command, which validates the candidate (validati</text><text x="16" y="965" style="white-space: pre; font-size: 13px; fill: var(--text);">on is embedded in deliver, not a separate process) and renders the HTML. For showcase quality any composition</text><text x="16" y="984" style="white-space: pre; font-size: 13px; fill: var(--text);"> warning is turned into a failure.</text><text x="16" y="1011" style="white-space: pre; font-size: 13px; fill: var(--text);">4. check — Strict artifact check — finalize runs check with --require-provenance. The receipt must show every</text><text x="16" y="1030" style="white-space: pre; font-size: 13px; fill: var(--text);"> check passing and provenance current, bound to the delivery receipt of this run.</text><text x="16" y="1057" style="white-space: pre; font-size: 13px; fill: var(--text);">5. browser — Headless Chrome check — For diagrams (always) and for explainers when requested, finalize launch</text><text x="16" y="1076" style="white-space: pre; font-size: 13px; fill: var(--text);">es Chrome headless and inspects the page: containment, readability, viewer chrome and light/dark theme states</text><text x="16" y="1095" style="white-space: pre; font-size: 13px; fill: var(--text);">. It starts only after deliver and check pass.</text><text x="16" y="1122" style="white-space: pre; font-size: 13px; fill: var(--text);">6. handoff — Final handoff check — Before reporting success finalize rechecks that the artifact and delivery </text><text x="16" y="1141" style="white-space: pre; font-size: 13px; fill: var(--text);">receipt still match and that the frozen candidate file did not change.</text><text x="16" y="1168" style="white-space: pre; font-size: 13px; fill: var(--text);">7. html — HTML and delivery receipt — deliver checks the rendered page with check-render-output.mjs before pu</text><text x="16" y="1187" style="white-space: pre; font-size: 13px; fill: var(--text);">blishing it. If that check fails, the previous artifact is preserved. A delivery receipt records the specific</text><text x="16" y="1206" style="white-space: pre; font-size: 13px; fill: var(--text);">ation and artifact hashes.</text><text x="16" y="1233" style="white-space: pre; font-size: 13px; fill: var(--text);">8. receipt — Pass receipt and summary — A passing run sets ok and writes the full receipt and a compact final</text><text x="16" y="1252" style="white-space: pre; font-size: 13px; fill: var(--text);">ize summary next to the output.</text><text x="16" y="1279" style="white-space: pre; font-size: 13px; fill: var(--text);">9. stop — Stop at first failing gate — The first stage that is not a pass breaks the loop, records failedStag</text><text x="16" y="1298" style="white-space: pre; font-size: 13px; fill: var(--text);">e and diagnostics and exits non-zero. Only a source line out of range is auto-repaired once; every other fail</text><text x="16" y="1317" style="white-space: pre; font-size: 13px; fill: var(--text);">ure is returned.</text></svg>

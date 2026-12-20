@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.457142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A38.49%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A646%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.457142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A43.69%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A552%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.457142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A37.68%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A646%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.457142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A37.68%2C%22crossings%22%3A0%2C%22bends%22%3A0%2C%22length%22%3A646%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A3%2C%22startLag%22%3A0.25%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A149.47%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A2722%2C%22stretch%22%3A1.52%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A3%2C%22startLag%22%3A0.25%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A149.47%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A2722%2C%22stretch%22%3A1.52%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0.25%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A164.84%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A3516.5%2C%22stretch%22%3A2.02%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A3%2C%22startLag%22%3A0.375%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A170.36%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A2703%2C%22stretch%22%3A1.86%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0.25%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.071428571428571%2C%22narrowCards%22%3A0%2C%22score%22%3A164.5%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A3404%2C%22stretch%22%3A2.29%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0.125%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.071428571428571%2C%22narrowCards%22%3A0%2C%22score%22%3A170.54%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A5796%2C%22stretch%22%3A3.22%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A160.53%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A3131.5%2C%22stretch%22%3A2.04%7D%5D%7D" viewBox="0 0 1168 1095" data-reader-fit="intrinsic-height" data-reader-min-text="8.5" data-reader-primary-text="12" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 9.673s; width: 1168px; height: 1095px; min-width: 0px;" width="1168" height="1095" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
+<svg data-layout-choice="%7B%22strategy%22%3A%22split-lanes%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A3%2C%22startLag%22%3A0.2%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A9%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A154.19%2C%22crossings%22%3A0%2C%22bends%22%3A18%2C%22length%22%3A5108.5%2C%22stretch%22%3A1.5%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A4%2C%22startLag%22%3A0.3%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A9%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A166.03%2C%22crossings%22%3A0%2C%22bends%22%3A18%2C%22length%22%3A5068.5%2C%22stretch%22%3A1.5%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0.2%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A9%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A168.37%2C%22crossings%22%3A0%2C%22bends%22%3A18%2C%22length%22%3A6881.5%2C%22stretch%22%3A1.65%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A4%2C%22startLag%22%3A0.3%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A9%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A165.87%2C%22crossings%22%3A0%2C%22bends%22%3A18%2C%22length%22%3A4892.5%2C%22stretch%22%3A1.39%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0.2%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A9%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A168.19%2C%22crossings%22%3A0%2C%22bends%22%3A18%2C%22length%22%3A6732.5%2C%22stretch%22%3A1.86%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0.2%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A9%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A150.93%2C%22crossings%22%3A0%2C%22bends%22%3A18%2C%22length%22%3A9197.5%2C%22stretch%22%3A2.37%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A2%2C%22labels%22%3A9%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A138.22%2C%22crossings%22%3A0%2C%22bends%22%3A18%2C%22length%22%3A6175%2C%22stretch%22%3A1.65%7D%5D%7D" viewBox="0 0 1184 2020" data-reader-fit="width-first" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 20.545s; width: 1184px; height: 2020px; min-width: 0px;" width="1184" height="2020" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -561,132 +561,166 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-ripple { 
   0% { r: 2px; opacity: var(--flow-peak, 0.6); }
-  14.098%, 100% { r: 20px; opacity: 0; }
+  6.637%, 100% { r: 20px; opacity: 0; }
 }
 @keyframes archify-relay-comet-0 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.579% { opacity: var(--flow-peak, 0.9); }
-  7.895% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  10.902%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  8.753% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  10.169%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-0 { 
-  0%, 2.368% { opacity: 0; }
-  7.895% { opacity: var(--flow-peak, 0.3); }
-  24.812%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  8.753% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  16.718%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-1 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.579% { opacity: var(--flow-peak, 0.9); }
-  7.895% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  10.902%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  9.025% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  10.441%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-1 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.895% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  24.812%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  9.025% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  16.989%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.579% { opacity: var(--flow-peak, 0.9); }
-  7.895% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  10.902%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  9.555% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  10.971%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.895% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  24.812%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  9.555% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  17.519%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.579% { opacity: var(--flow-peak, 0.9); }
-  7.895% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  10.902%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.357% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.773%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-3 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.895% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  24.812%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.357% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.322%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-4 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.579% { opacity: var(--flow-peak, 0.9); }
-  7.895% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  10.902%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  6.051% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.467%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-4 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.895% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  24.812%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  6.051% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  14.015%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-5 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.579% { opacity: var(--flow-peak, 0.9); }
-  7.895% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  10.902%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.357% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.773%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-5 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.895% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  24.812%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.357% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.322%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-6 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.579% { opacity: var(--flow-peak, 0.9); }
-  7.895% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  10.902%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.357% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.773%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-6 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.895% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  24.812%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.357% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.322%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-7 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.357% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.773%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-7 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  10.357% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.322%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-8 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.357% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.773%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-8 { 
+  0%, 3.107% { opacity: 0; }
+  10.357% { opacity: var(--flow-peak, 0.3); }
+  18.322%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
   0% { filter: var(--ambient-node-base-filter, none); }
-  2.256%, 7.895% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  22.556% { filter: var(--ambient-node-base-filter, none); }
+  1.062%, 3.717% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  10.619% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-1 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  7.895% { filter: var(--ambient-node-base-filter, none); }
-  10.15%, 15.789% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  30.451% { filter: var(--ambient-node-base-filter, none); }
+  8.753% { filter: var(--ambient-node-base-filter, none); }
+  9.815%, 12.47% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  19.373% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-2 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  17.669% { filter: var(--ambient-node-base-filter, none); }
-  19.925%, 25.564% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  40.226% { filter: var(--ambient-node-base-filter, none); }
+  18.468% { filter: var(--ambient-node-base-filter, none); }
+  19.53%, 22.185% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  29.088% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  27.444% { filter: var(--ambient-node-base-filter, none); }
-  29.699%, 35.338% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  50% { filter: var(--ambient-node-base-filter, none); }
+  28.714% { filter: var(--ambient-node-base-filter, none); }
+  29.776%, 32.431% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  39.333% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-4 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  37.218% { filter: var(--ambient-node-base-filter, none); }
-  39.474%, 45.113% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  59.774% { filter: var(--ambient-node-base-filter, none); }
+  39.761% { filter: var(--ambient-node-base-filter, none); }
+  40.823%, 43.478% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  50.381% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-5 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  37.218% { filter: var(--ambient-node-base-filter, none); }
-  39.474%, 45.113% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  59.774% { filter: var(--ambient-node-base-filter, none); }
+  39.761% { filter: var(--ambient-node-base-filter, none); }
+  40.823%, 43.478% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  50.381% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-6 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  46.992% { filter: var(--ambient-node-base-filter, none); }
-  49.248%, 54.887% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  69.549% { filter: var(--ambient-node-base-filter, none); }
+  46.503% { filter: var(--ambient-node-base-filter, none); }
+  47.565%, 50.219% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  57.122% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-7 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  56.767% { filter: var(--ambient-node-base-filter, none); }
-  59.023%, 64.662% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  79.323% { filter: var(--ambient-node-base-filter, none); }
+  57.55% { filter: var(--ambient-node-base-filter, none); }
+  58.612%, 61.267% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  68.17% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-8 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  68.598% { filter: var(--ambient-node-base-filter, none); }
+  69.66%, 72.315% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  79.218% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-9 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  79.646% { filter: var(--ambient-node-base-filter, none); }
+  80.708%, 83.363% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  90.265% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
 :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
@@ -708,7 +742,7 @@ svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask:not(.c-pill) { rx: 7px; str
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
 :root, svg { --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --text-heading: color-mix(in srgb, #94a3b8 70%, #ffffff); --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: #94a3b8; --mask: #0f172a; --sigil-fill-mix: 25%; --sigil-stroke-mix: 95%; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --frontend-card-fill: rgba(8, 51, 68, 0.4); --backend-card-fill: rgba(6, 78, 59, 0.4); --database-card-fill: rgba(76, 29, 149, 0.4); --cloud-card-fill: rgba(120, 53, 15, 0.3); --security-card-fill: rgba(136, 19, 55, 0.4); --messagebus-card-fill: rgba(251, 146, 60, 0.3); --external-card-fill: rgba(30, 41, 59, 0.5); --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; --reader-accent: ; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
-</style><rect x="0" y="0" width="1168" height="1095" fill="#020617"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="1184" height="2020" fill="#020617"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1088,14 +1122,16 @@ opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
         <title id="archify-diagram-title">Symphony: how it works</title>
         <desc id="archify-diagram-description">A workflow diagram generated by Archify.
-poll · Poll + reconcile — orchestrator tick. Each tick fetches candidate issues and reconciles running ones against current tracker state.
-elig · Dispatch eligibility — state, blockers, free slots. Dispatch only when the issue state is active and global and per-state concurrency slots are free (max_concurrent_agents default 10).
-ws · Per-issue workspace — after_create hook (git clone). Creates the issue directory under workspace.root and runs the after_create hook.
-path · Workspace root check — cwd must stay under root. Expanded workspace path must be inside the workspace root; otherwise workspace_outside_root.
-app · Codex app-server turn — sandbox + approval policy. Starts a turn with approvalPolicy and sandbox policy from config; approval_policy never means requests are auto-approved by Symphony. Sample config: approval never, workspace-write, network on.
-agent · Codex follows WORKFLOW.md — reproduce, plan, implement, PR. All delivery policy is prompt text: workpad comment, status map, validation, PR feedback sweep.
-review · Human Review / Merging — approves; land skill merges. A human reviews the PR and moves the issue to Merging; the land skill then squash-merges when checks are green.
-x_path · Rejected: outside root — run never starts. Returned as an error before the agent launches.</desc>
+poll · Poll + reconcile — Each poll cycle reconciles running issues against the tracker, then fetches issues in the configured active_states (maybe_dispatch). Fetch failures are logged and the cycle dispatches nothing.
+elig · Dispatch eligibility — should_dispatch_issue? requires: required fields present, labels routable, state active and not terminal, issue not already claimed, running or parked after an operator-input stop, and global plus per-state slots free (max_concurrent_agents default 10). Tracker blocked_by is not checked here.
+dispatch · Re-fetch, start worker task — dispatch_issue re-fetches the issue and skips it when it is no longer a candidate, then starts AgentRunner.run under a Task.Supervisor and records the issue as running.
+path · Workspace path check — create_for_issue validates the per-issue path before creating the directory: outside the root, a symlink escape or the root itself returns an error. App-server start repeats a cwd check before launching Codex.
+ws · Create workspace + hooks — Creates the directory if missing. after_create (git clone in the sample WORKFLOW.md) runs only for a newly created directory and its failure removes it; before_run runs before every attempt and its failure ends the attempt.
+app · Start Codex app-server — Validates cwd, launches the configured Codex app-server command through bash, then sends thread/start and turn/start with cwd, approvalPolicy and sandbox policy from WORKFLOW.md. Only approval_policy 'never' makes Symphony auto-approve Codex approval requests; otherwise the run is flagged approval_required.
+agent · Codex follows WORKFLOW.md — Delivery policy lives in the prompt: workpad comment, status map, validation, PR feedback sweep. Codex itself moves the Linear issue to Human Review through its Linear tools.
+recheck · Re-check issue state — After each completed turn the runner re-fetches the issue. If it is still active and routable it starts another turn (up to agent.max_turns, default 20); otherwise the run ends. Human Review is not in the sample active_states.
+review · Human review and merge — A human reviews the PR; approval is the human moving the issue to Merging, after which Codex follows the land skill (squash-merge when checks are green).
+x_path · Rejected: outside root — create_for_issue returns an error, AgentRunner.run raises, and the orchestrator treats the abnormal exit as a failure and schedules a retry. Codex is never launched for this attempt.</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -1152,18 +1188,18 @@ x_path · Rejected: outside root — run never starts. Returned as an error befo
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Swimlanes -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="24" width="1136" height="145" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="46" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="52" width="1152" height="140" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="74" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="199" width="1136" height="145" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="221" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="212" width="1152" height="140" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="234" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="374" width="1136" height="145" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="396" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="372" width="1152" height="848" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="394" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="549" width="1136" height="151" rx="10" class="c-lane" stroke-width="1"/>
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="555" width="1124" height="139" rx="8" class="c-security-group" stroke-width="1"/>
-        <text x="30" y="571" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="1240" width="1152" height="142" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="1246" width="1140" height="130" rx="8" class="c-security-group" stroke-width="1"/>
+        <text x="30" y="1262" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
 
         <!-- Phase headers -->
 
@@ -1172,158 +1208,204 @@ x_path · Rejected: outside root — run never starts. Returned as an error befo
 
 
         <!-- Edge paths -->
-        <path data-edge-from="path" data-edge-to="x_path" data-edge-label="outside root" data-edge-key="0" data-edge-id="exit" data-edge-authored-index="6" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="828,503;828,593" d="M 828 503 L 828 593" class="a-security" data-animate="edge" style="--step: 7;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="poll" data-edge-to="elig" data-edge-label="select issue" data-edge-key="1" data-edge-id="step-0" data-edge-authored-index="0" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="174,460.5;265.6,460.5" d="M 174 460.5 L 265.6 460.5" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="elig" data-edge-to="ws" data-edge-label="prepare directory" data-edge-key="2" data-edge-id="step-1" data-edge-authored-index="1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="409.6,460.5;525.2,460.5" d="M 409.6 460.5 L 525.2 460.5" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="ws" data-edge-to="path" data-edge-label="check scope" data-edge-key="3" data-edge-id="step-2" data-edge-authored-index="2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="669.2,460.5;756,460.5" d="M 669.2 460.5 L 756 460.5" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="path" data-edge-to="app" data-edge-label="start turn" data-edge-key="4" data-edge-id="step-3" data-edge-authored-index="3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="900,460.5;982,460.5" d="M 900 460.5 L 982 460.5" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="app" data-edge-to="agent" data-edge-label="run workflow" data-edge-key="5" data-edge-id="step-4" data-edge-authored-index="4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1054,418;1054,328" d="M 1054 418 L 1054 328" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="agent" data-edge-to="review" data-edge-label="hand off" data-edge-key="6" data-edge-id="step-5" data-edge-authored-index="5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1054,243;1054,153" d="M 1054 243 L 1054 153" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="poll" data-edge-to="elig" data-edge-label="active issues, sorted" data-edge-key="0" data-edge-id="e1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="460,456;328,456;328,556;460,556" d="M 460 456 L 340 456 Q 328 456 328 468 L 328 544 Q 328 556 340 556 L 460 556" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="elig" data-edge-to="dispatch" data-edge-label="eligible issue" data-edge-key="1" data-edge-id="e2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="460,583;316,583;316,670;460,670" d="M 460 583 L 328 583 Q 316 583 316 595 L 316 658 Q 316 670 328 670 L 460 670" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="dispatch" data-edge-to="path" data-edge-label="worker task starts" data-edge-key="2" data-edge-id="e3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="460,702.5;304,702.5;304,787;460,787" d="M 460 702.5 L 316 702.5 Q 304 702.5 304 714.5 L 304 775 Q 304 787 316 787 L 460 787" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="path" data-edge-to="ws" data-edge-label="path inside root" data-edge-key="3" data-edge-id="e4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="460,844;292,844;292,939;460,939" d="M 460 844 L 304 844 Q 292 844 292 856 L 292 927 Q 292 939 304 939 L 460 939" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="ws" data-edge-to="app" data-edge-label="hooks passed" data-edge-key="4" data-edge-id="e5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="660,939;788,939;788,1047;800,1047" d="M 660 939 L 784 939 Q 788 939 788 943 L 788 1044 Q 788 1047 791 1047 L 800 1047" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="app" data-edge-to="agent" data-edge-label="turn/start with prompt" data-edge-key="5" data-edge-id="e6" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1000,1047;1132,1047;1132,311;1000,311" d="M 1000 1047 L 1120 1047 Q 1132 1047 1132 1035 L 1132 323 Q 1132 311 1120 311 L 1000 311" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="agent" data-edge-to="recheck" data-edge-label="turn completed" data-edge-key="6" data-edge-id="e7" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1000,284;1144,284;1144,1139;1000,1139" d="M 1000 284 L 1132 284 Q 1144 284 1144 296 L 1144 1127 Q 1144 1139 1132 1139 L 1000 1139" class="a-emphasis" data-animate="edge" style="--step: 6;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="recheck" data-edge-to="review" data-edge-label="issue left active states" data-edge-key="7" data-edge-id="e8" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1000,1171.5;1156,1171.5;1156,136;1000,136" d="M 1000 1171.5 L 1144 1171.5 Q 1156 1171.5 1156 1159.5 L 1156 148 Q 1156 136 1144 136 L 1000 136" class="a-emphasis" data-animate="edge" style="--step: 7;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="path" data-edge-to="x_path" data-edge-label="outside root" data-edge-key="8" data-edge-id="x1" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="460,814;280,814;280,1324;460,1324" d="M 460 814 L 292 814 Q 280 814 280 826 L 280 1312 Q 280 1324 292 1324 L 460 1324" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
 
         <!-- Nodes -->
-        <g id="node-review" data-node-id="review" data-node-detail="approves; land skill merges. A human reviews the PR and moves the issue to Merging; the land skill then squash-merges when checks are green." data-node-label="Human Review / Merging" tabindex="0" role="button" aria-label="Focus Human Review / Merging, Human" aria-pressed="false" data-node-kind="external" data-node-context="Human" data-node-card="" aria-description="approves; land skill merges. A human reviews the PR and moves the issue to Merging; the land skill then squash-merges when checks are green.">
-          <title>Human Review / Merging · Human</title>
-          <rect x="982" y="68" width="144" height="85" rx="8" class="c-mask"/>
-          <rect x="982" y="68" width="144" height="85" rx="8" class="c-external" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(989.6666666666666 105.16666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-review" data-node-id="review" data-node-detail="A human reviews the PR; approval is the human moving the issue to Merging, after which Codex follows the land skill (squash-merge when checks are green)." data-node-label="Human review and merge" tabindex="0" role="button" aria-label="Focus Human review and merge, human moves issue to Merging, Human" aria-pressed="false" data-node-kind="external" data-node-sublabel="human moves issue to Merging" data-node-context="Human" data-node-card="" aria-description="A human reviews the PR; approval is the human moving the issue to Merging, after which Codex follows the land skill (squash-merge when checks are green).">
+          <title>Human review and merge · human moves issue to Merging · Human</title>
+          <rect x="800" y="100" width="200" height="72" rx="8" class="c-mask"/>
+          <rect x="800" y="100" width="200" height="72" rx="8" class="c-external" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-9;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(809 130) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" x="1007" y="114.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="114"><tspan x="1007" dy="-8.5">Human Review / </tspan><tspan x="1007" dy="17">Merging</tspan></text>
+          <text data-node-label="" x="829" y="136.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165">Human review and merge</text>
+          <text x="829" y="151.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="165">human moves issue to Merging</text>
         </g>
 
-        <g id="node-agent" data-node-id="agent" data-node-detail="reproduce, plan, implement, PR. All delivery policy is prompt text: workpad comment, status map, validation, PR feedback sweep." data-node-label="Codex follows WORKFLOW.md" tabindex="0" role="button" aria-label="Focus Codex follows WORKFLOW.md, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="reproduce, plan, implement, PR. All delivery policy is prompt text: workpad comment, status map, validation, PR feedback sweep.">
-          <title>Codex follows WORKFLOW.md · Host harness + LLM (prompt-driven)</title>
-          <rect x="970" y="243" width="168" height="85" rx="8" class="c-mask"/>
-          <rect x="970" y="243" width="168" height="85" rx="8" class="c-backend" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(977.6666666666666 280.1666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+        <g id="node-agent" data-node-id="agent" data-node-detail="Delivery policy lives in the prompt: workpad comment, status map, validation, PR feedback sweep. Codex itself moves the Linear issue to Human Review through its Linear tools." data-node-label="Codex follows WORKFLOW.md" tabindex="0" role="button" aria-label="Focus Codex follows WORKFLOW.md, reproduce, plan, implement, PR, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="reproduce, plan, implement, PR" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="Delivery policy lives in the prompt: workpad comment, status map, validation, PR feedback sweep. Codex itself moves the Linear issue to Human Review through its Linear tools.">
+          <title>Codex follows WORKFLOW.md · reproduce, plan, implement, PR · Host harness + LLM (prompt-driven)</title>
+          <rect x="800" y="260" width="200" height="72" rx="8" class="c-mask"/>
+          <rect x="800" y="260" width="200" height="72" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(809 290) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
           </g>
-          <text data-node-label="" x="995" y="289.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="138"><tspan x="995" dy="-8.5">Codex follows </tspan><tspan x="995" dy="17">WORKFLOW.md</tspan></text>
+          <text data-node-label="" x="829" y="296.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165"><tspan x="829" dy="-8">Codex follows </tspan><tspan x="829" dy="16">WORKFLOW.md</tspan></text>
+          <text x="829" y="319.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="165">reproduce, plan, implement, PR</text>
         </g>
 
-        <g id="node-poll" data-node-id="poll" data-node-detail="orchestrator tick. Each tick fetches candidate issues and reconciles running ones against current tracker state." data-node-label="Poll + reconcile" tabindex="0" role="button" aria-label="Focus Poll + reconcile, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-context="Project code (deterministic)" data-node-card="" aria-description="orchestrator tick. Each tick fetches candidate issues and reconciles running ones against current tracker state.">
-          <title>Poll + reconcile · Project code (deterministic)</title>
-          <rect x="30" y="418" width="144" height="85" rx="8" class="c-mask"/>
-          <rect x="30" y="418" width="144" height="85" rx="8" class="c-frontend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(37.666666666666664 455.1666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-poll" data-node-id="poll" data-node-detail="Each poll cycle reconciles running issues against the tracker, then fetches issues in the configured active_states (maybe_dispatch). Fetch failures are logged and the cycle dispatches nothing." data-node-label="Poll + reconcile" tabindex="0" role="button" aria-label="Focus Poll + reconcile, orchestrator tick, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="orchestrator tick" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Each poll cycle reconciles running issues against the tracker, then fetches issues in the configured active_states (maybe_dispatch). Fetch failures are logged and the cycle dispatches nothing.">
+          <title>Poll + reconcile · orchestrator tick · Project code (deterministic)</title>
+          <rect x="460" y="420" width="200" height="72" rx="8" class="c-mask"/>
+          <rect x="460" y="420" width="200" height="72" rx="8" class="c-frontend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(469 450) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="55" y="464.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="114"><tspan x="55" dy="-8.5">Poll + </tspan><tspan x="55" dy="17">reconcile</tspan></text>
+          <text data-node-label="" x="489" y="456.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165">Poll + reconcile</text>
+          <text x="489" y="471.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="165">orchestrator tick</text>
         </g>
 
-        <g id="node-elig" data-node-id="elig" data-node-detail="state, blockers, free slots. Dispatch only when the issue state is active and global and per-state concurrency slots are free (max_concurrent_agents default 10)." data-node-label="Dispatch eligibility" tabindex="0" role="button" aria-label="Focus Dispatch eligibility, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="state, blockers, free slots. Dispatch only when the issue state is active and global and per-state concurrency slots are free (max_concurrent_agents default 10).">
-          <title>Dispatch eligibility · Project code (deterministic) · deterministic</title>
-          <rect x="265.6" y="418" width="144" height="85" rx="8" class="c-mask"/>
-          <rect x="265.6" y="418" width="144" height="85" rx="8" class="c-security" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(273.2666666666667 446.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-elig" data-node-id="elig" data-node-detail="should_dispatch_issue? requires: required fields present, labels routable, state active and not terminal, issue not already claimed, running or parked after an operator-input stop, and global plus per-state slots free (max_concurrent_agents default 10). Tracker blocked_by is not checked here." data-node-label="Dispatch eligibility" tabindex="0" role="button" aria-label="Focus Dispatch eligibility, active state, routable, free slots, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="active state, routable, free slots" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="should_dispatch_issue? requires: required fields present, labels routable, state active and not terminal, issue not already claimed, running or parked after an operator-input stop, and global plus per-state slots free (max_concurrent_agents default 10). Tracker blocked_by is not checked here.">
+          <title>Dispatch eligibility · active state, routable, free slots · Project code (deterministic) · deterministic</title>
+          <rect x="460" y="528" width="200" height="86" rx="8" class="c-mask"/>
+          <rect x="460" y="528" width="200" height="86" rx="8" class="c-security" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(469 554) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g></g>
-          <text data-node-label="" x="290.6" y="456" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="114"><tspan x="290.6" dy="-8.5">Dispatch </tspan><tspan x="290.6" dy="17">eligibility</tspan></text>
-          <text x="270.6" y="481" class="t-security" font-size="8" text-anchor="start" data-card-width="134">deterministic</text>
+          <text data-node-label="" x="489" y="564" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165">Dispatch eligibility</text>
+          <text x="466" y="579" class="t-muted" font-size="8" text-anchor="start" data-card-width="188">active state, routable, free slots</text>
+          <text x="466" y="594" class="t-security" font-size="8" text-anchor="start" data-card-width="188">deterministic</text>
         </g>
 
-        <g id="node-ws" data-node-id="ws" data-node-detail="after_create hook (git clone). Creates the issue directory under workspace.root and runs the after_create hook." data-node-label="Per-issue workspace" tabindex="0" role="button" aria-label="Focus Per-issue workspace, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-context="Project code (deterministic)" data-node-card="" aria-description="after_create hook (git clone). Creates the issue directory under workspace.root and runs the after_create hook.">
-          <title>Per-issue workspace · Project code (deterministic)</title>
-          <rect x="525.2" y="418" width="144" height="85" rx="8" class="c-mask"/>
-          <rect x="525.2" y="418" width="144" height="85" rx="8" class="c-frontend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(532.8666666666667 455.1666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-dispatch" data-node-id="dispatch" data-node-detail="dispatch_issue re-fetches the issue and skips it when it is no longer a candidate, then starts AgentRunner.run under a Task.Supervisor and records the issue as running." data-node-label="Re-fetch, start worker task" tabindex="0" role="button" aria-label="Focus Re-fetch, start worker task, one Task per issue, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="one Task per issue" data-node-context="Project code (deterministic)" data-node-card="" aria-description="dispatch_issue re-fetches the issue and skips it when it is no longer a candidate, then starts AgentRunner.run under a Task.Supervisor and records the issue as running.">
+          <title>Re-fetch, start worker task · one Task per issue · Project code (deterministic)</title>
+          <rect x="460" y="650" width="200" height="81" rx="8" class="c-mask"/>
+          <rect x="460" y="650" width="200" height="81" rx="8" class="c-frontend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(469 684.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="550.2" y="464.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="114"><tspan x="550.2" dy="-8.5">Per-issue </tspan><tspan x="550.2" dy="17">workspace</tspan></text>
+          <text data-node-label="" x="489" y="691" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165"><tspan x="489" dy="-8">Re-fetch, start </tspan><tspan x="489" dy="16">worker task</tspan></text>
+          <text x="489" y="714" class="t-muted" font-size="8" text-anchor="start" data-card-width="165">one Task per issue</text>
         </g>
 
-        <g id="node-path" data-node-id="path" data-node-detail="cwd must stay under root. Expanded workspace path must be inside the workspace root; otherwise workspace_outside_root." data-node-label="Workspace root check" tabindex="0" role="button" aria-label="Focus Workspace root check, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="cwd must stay under root. Expanded workspace path must be inside the workspace root; otherwise workspace_outside_root.">
-          <title>Workspace root check · Project code (deterministic) · deterministic</title>
-          <rect x="756" y="418" width="144" height="85" rx="8" class="c-mask"/>
-          <rect x="756" y="418" width="144" height="85" rx="8" class="c-security" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(763.6666666666666 446.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-path" data-node-id="path" data-node-detail="create_for_issue validates the per-issue path before creating the directory: outside the root, a symlink escape or the root itself returns an error. App-server start repeats a cwd check before launching Codex." data-node-label="Workspace path check" tabindex="0" role="button" aria-label="Focus Workspace path check, must be inside workspace.root, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="must be inside workspace.root" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="create_for_issue validates the per-issue path before creating the directory: outside the root, a symlink escape or the root itself returns an error. App-server start repeats a cwd check before launching Codex.">
+          <title>Workspace path check · must be inside workspace.root · Project code (deterministic) · deterministic</title>
+          <rect x="460" y="767" width="200" height="100" rx="8" class="c-mask"/>
+          <rect x="460" y="767" width="200" height="100" rx="8" class="c-security" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(469 811) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" x="489" y="810" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165">Workspace path check</text>
+          <text x="489" y="825" class="t-muted" font-size="8" text-anchor="start" data-card-width="165">must be inside workspace.root</text>
+          <text x="489" y="840" class="t-security" font-size="8" text-anchor="start" data-card-width="165">deterministic</text>
+        </g>
+
+        <g id="node-ws" data-node-id="ws" data-node-detail="Creates the directory if missing. after_create (git clone in the sample WORKFLOW.md) runs only for a newly created directory and its failure removes it; before_run runs before every attempt and its failure ends the attempt." data-node-label="Create workspace + hooks" tabindex="0" role="button" aria-label="Focus Create workspace + hooks, mkdir, after_create, before_run, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="mkdir, after_create, before_run" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Creates the directory if missing. after_create (git clone in the sample WORKFLOW.md) runs only for a newly created directory and its failure removes it; before_run runs before every attempt and its failure ends the attempt.">
+          <title>Create workspace + hooks · mkdir, after_create, before_run · Project code (deterministic)</title>
+          <rect x="460" y="903" width="200" height="72" rx="8" class="c-mask"/>
+          <rect x="460" y="903" width="200" height="72" rx="8" class="c-frontend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(469 933) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <rect x="2" y="3" width="12" height="10" rx="2"/>
+            <path d="M2 6.5h12"/>
+            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
+            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
+          </g>
+          <text data-node-label="" x="489" y="939.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165"><tspan x="489" dy="-8">Create workspace </tspan><tspan x="489" dy="16">+ hooks</tspan></text>
+          <text x="489" y="962.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="165">mkdir, after_create, before_run</text>
+        </g>
+
+        <g id="node-app" data-node-id="app" data-node-detail="Validates cwd, launches the configured Codex app-server command through bash, then sends thread/start and turn/start with cwd, approvalPolicy and sandbox policy from WORKFLOW.md. Only approval_policy 'never' makes Symphony auto-approve Codex approval requests; otherwise the run is flagged approval_required." data-node-label="Start Codex app-server" tabindex="0" role="button" aria-label="Focus Start Codex app-server, cwd check, thread/start, turn/start, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="cwd check, thread/start, turn/start" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Validates cwd, launches the configured Codex app-server command through bash, then sends thread/start and turn/start with cwd, approvalPolicy and sandbox policy from WORKFLOW.md. Only approval_policy 'never' makes Symphony auto-approve Codex approval requests; otherwise the run is flagged approval_required.">
+          <title>Start Codex app-server · cwd check, thread/start, turn/start · Project code (deterministic)</title>
+          <rect x="800" y="1011" width="200" height="72" rx="8" class="c-mask"/>
+          <rect x="800" y="1011" width="200" height="72" rx="8" class="c-frontend" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(809 1037.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <rect x="2" y="3" width="12" height="10" rx="2"/>
+            <path d="M2 6.5h12"/>
+            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
+            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g></g>
-          <text data-node-label="" x="781" y="456" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="114"><tspan x="781" dy="-8.5">Workspace </tspan><tspan x="781" dy="17">root check</tspan></text>
-          <text x="761" y="481" class="t-security" font-size="8" text-anchor="start" data-card-width="134">deterministic</text>
+          <text data-node-label="" x="829" y="1047.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165">Start Codex app-server</text>
+          <text x="806" y="1062.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="188">cwd check, thread/start, turn/start</text>
         </g>
 
-        <g id="node-app" data-node-id="app" data-node-detail="sandbox + approval policy. Starts a turn with approvalPolicy and sandbox policy from config; approval_policy never means requests are auto-approved by Symphony. Sample config: approval never, workspace-write, network on." data-node-label="Codex app-server turn" tabindex="0" role="button" aria-label="Focus Codex app-server turn, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-context="Project code (deterministic)" data-node-card="" aria-description="sandbox + approval policy. Starts a turn with approvalPolicy and sandbox policy from config; approval_policy never means requests are auto-approved by Symphony. Sample config: approval never, workspace-write, network on.">
-          <title>Codex app-server turn · Project code (deterministic)</title>
-          <rect x="982" y="418" width="144" height="85" rx="8" class="c-mask"/>
-          <rect x="982" y="418" width="144" height="85" rx="8" class="c-frontend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(989.6666666666666 455.1666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-recheck" data-node-id="recheck" data-node-detail="After each completed turn the runner re-fetches the issue. If it is still active and routable it starts another turn (up to agent.max_turns, default 20); otherwise the run ends. Human Review is not in the sample active_states." data-node-label="Re-check issue state" tabindex="0" role="button" aria-label="Focus Re-check issue state, continue turn or stop, Project code (deterministic)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="continue turn or stop" data-node-context="Project code (deterministic)" data-node-card="" aria-description="After each completed turn the runner re-fetches the issue. If it is still active and routable it starts another turn (up to agent.max_turns, default 20); otherwise the run ends. Human Review is not in the sample active_states.">
+          <title>Re-check issue state · continue turn or stop · Project code (deterministic)</title>
+          <rect x="800" y="1119" width="200" height="81" rx="8" class="c-mask"/>
+          <rect x="800" y="1119" width="200" height="81" rx="8" class="c-frontend" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(809 1153.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="1007" y="464.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="114"><tspan x="1007" dy="-8.5">Codex </tspan><tspan x="1007" dy="17">app-server turn</tspan></text>
+          <text data-node-label="" x="829" y="1160" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165">Re-check issue state</text>
+          <text x="829" y="1175" class="t-muted" font-size="8" text-anchor="start" data-card-width="165">continue turn or stop</text>
         </g>
 
-        <g id="node-x_path" data-node-id="x_path" data-node-detail="run never starts. Returned as an error before the agent launches." data-node-label="Rejected: outside root" tabindex="0" role="button" aria-label="Focus Rejected: outside root, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-context="Gates &amp; failures" data-node-card="" aria-description="run never starts. Returned as an error before the agent launches.">
-          <title>Rejected: outside root · Gates &amp; failures</title>
-          <rect x="756" y="593" width="144" height="85" rx="8" class="c-mask"/>
-          <rect x="756" y="593" width="144" height="85" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(763.6666666666666 630.1666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-x_path" data-node-id="x_path" data-node-detail="create_for_issue returns an error, AgentRunner.run raises, and the orchestrator treats the abnormal exit as a failure and schedules a retry. Codex is never launched for this attempt." data-node-label="Rejected: outside root" tabindex="0" role="button" aria-label="Focus Rejected: outside root, worker fails, retry scheduled, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-sublabel="worker fails, retry scheduled" data-node-context="Gates &amp; failures" data-node-card="" aria-description="create_for_issue returns an error, AgentRunner.run raises, and the orchestrator treats the abnormal exit as a failure and schedules a retry. Codex is never launched for this attempt.">
+          <title>Rejected: outside root · worker fails, retry scheduled · Gates &amp; failures</title>
+          <rect x="460" y="1288" width="200" height="72" rx="8" class="c-mask"/>
+          <rect x="460" y="1288" width="200" height="72" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(469 1318) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="781" y="639.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="114"><tspan x="781" dy="-8.5">Rejected: </tspan><tspan x="781" dy="17">outside root</tspan></text>
+          <text data-node-label="" x="489" y="1324.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="165">Rejected: outside root</text>
+          <text x="489" y="1339.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="165">worker fails, retry scheduled</text>
         </g>
 
         <!-- Edge labels -->
-        <g data-edge-from="path" data-edge-to="x_path" data-edge-label="outside root" data-edge-key="0" data-edge-id="exit" data-edge-authored-index="6">
-          <rect x="836" y="527" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
-          <text x="869.8" y="537" class="t-edge-security" font-size="8" text-anchor="middle">outside root</text>
+        <g data-edge-from="poll" data-edge-to="elig" data-edge-label="active issues, sorted" data-edge-key="0" data-edge-id="e1">
+          <rect x="344" y="443.5" width="96" height="25" rx="12.5" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
+          <text x="392" y="459" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="392" dy="-5.5">active </tspan><tspan x="392" dy="11">issues, sorted</tspan></text>
         </g>
-        <g data-edge-from="poll" data-edge-to="elig" data-edge-label="select issue" data-edge-key="1" data-edge-id="step-0" data-edge-authored-index="0">
-          <rect x="186" y="440.5" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="219.8" y="450.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">select issue</text>
+        <g data-edge-from="elig" data-edge-to="dispatch" data-edge-label="eligible issue" data-edge-key="1" data-edge-id="e2">
+          <rect x="354" y="576" width="86" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="397" y="586" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="397" dy="0">eligible issue</tspan></text>
         </g>
-        <g data-edge-from="elig" data-edge-to="ws" data-edge-label="prepare directory" data-edge-key="2" data-edge-id="step-1" data-edge-authored-index="1">
-          <rect x="421.6" y="440.5" width="91.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="467.40000000000003" y="450.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">prepare directory</text>
+        <g data-edge-from="dispatch" data-edge-to="path" data-edge-label="worker task starts" data-edge-key="2" data-edge-id="e3">
+          <rect x="344" y="690" width="96" height="25" rx="12.5" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
+          <text x="392" y="705.5" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="392" dy="-5.5">worker </tspan><tspan x="392" dy="11">task starts</tspan></text>
         </g>
-        <g data-edge-from="ws" data-edge-to="path" data-edge-label="check scope" data-edge-key="3" data-edge-id="step-2" data-edge-authored-index="2">
-          <rect x="681.2" y="440.5" width="62.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="712.6" y="450.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">check scope</text>
+        <g data-edge-from="path" data-edge-to="ws" data-edge-label="path inside root" data-edge-key="3" data-edge-id="e4">
+          <rect x="345" y="837" width="95" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="392.5" y="847" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="392.5" dy="0">path inside root</tspan></text>
         </g>
-        <g data-edge-from="path" data-edge-to="app" data-edge-label="start turn" data-edge-key="4" data-edge-id="step-3" data-edge-authored-index="3">
-          <rect x="912" y="440.5" width="58" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="941" y="450.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">start turn</text>
+        <g data-edge-from="ws" data-edge-to="app" data-edge-label="hooks passed" data-edge-key="4" data-edge-id="e5">
+          <rect x="680" y="932" width="76" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="718" y="942" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="718" dy="0">hooks passed</tspan></text>
         </g>
-        <g data-edge-from="app" data-edge-to="agent" data-edge-label="run workflow" data-edge-key="5" data-edge-id="step-4" data-edge-authored-index="4">
-          <rect x="1062" y="352" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="1095.8" y="362" class="t-edge-emphasis" font-size="8" text-anchor="middle">run workflow</text>
+        <g data-edge-from="app" data-edge-to="agent" data-edge-label="turn/start with prompt" data-edge-key="5" data-edge-id="e6">
+          <rect x="1020" y="1034.5" width="96" height="25" rx="12.5" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
+          <text x="1068" y="1050" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="1068" dy="-5.5">turn/start </tspan><tspan x="1068" dy="11">with prompt</tspan></text>
         </g>
-        <g data-edge-from="agent" data-edge-to="review" data-edge-label="hand off" data-edge-key="6" data-edge-id="step-5" data-edge-authored-index="5">
-          <rect x="1062" y="177" width="48.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="1086.2" y="187" class="t-edge-emphasis" font-size="8" text-anchor="middle">hand off</text>
+        <g data-edge-from="agent" data-edge-to="recheck" data-edge-label="turn completed" data-edge-key="6" data-edge-id="e7">
+          <rect x="1020" y="277" width="86" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="1063" y="287" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="1063" dy="0">turn completed</tspan></text>
+        </g>
+        <g data-edge-from="recheck" data-edge-to="review" data-edge-label="issue left active states" data-edge-key="7" data-edge-id="e8">
+          <rect x="1020" y="1159" width="96" height="25" rx="12.5" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
+          <text x="1068" y="1174.5" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="1068" dy="-5.5">issue left </tspan><tspan x="1068" dy="11">active states</tspan></text>
+        </g>
+        <g data-edge-from="path" data-edge-to="x_path" data-edge-label="outside root" data-edge-key="8" data-edge-id="x1">
+          <rect x="364" y="807" width="76" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="402" y="817" class="t-edge-security" font-size="8" text-anchor="middle"><tspan x="402" dy="0">outside root</tspan></text>
         </g>
 
         <!-- Legend -->
         <g data-legend="">
-          <text x="20" y="724" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="frontend" data-legend-x="20" data-legend-baseline="744" data-legend-width="123">
-            <rect x="20" y="736" width="14" height="9" rx="2" class="c-frontend" stroke-width="1"/>
-            <text x="42" y="744" class="t-muted" font-size="7.5" font-weight="500">Project code step</text>
+          <text x="20" y="1406" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="frontend" data-legend-x="20" data-legend-baseline="1426" data-legend-width="76">
+            <rect x="20" y="1418" width="14" height="9" rx="2" class="c-frontend" stroke-width="1"/>
+            <text x="42" y="1426" class="t-muted" font-size="7.5" font-weight="500">User UI</text>
           </g>
-          <g data-legend-semantic-kind="backend" data-legend-x="150" data-legend-baseline="744" data-legend-width="118">
-            <rect x="150" y="736" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
-            <text x="172" y="744" class="t-muted" font-size="7.5" font-weight="500">LLM / agent step</text>
+          <g data-legend-semantic-kind="backend" data-legend-x="103" data-legend-baseline="1426" data-legend-width="67">
+            <rect x="103" y="1418" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
+            <text x="125" y="1426" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-x="275" data-legend-baseline="744" data-legend-width="109">
-            <rect x="275" y="736" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
-            <text x="297" y="744" class="t-muted" font-size="7.5" font-weight="500">Gate / failure</text>
+          <g data-legend-semantic-kind="security" data-legend-x="177" data-legend-baseline="1426" data-legend-width="99">
+            <rect x="177" y="1418" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
+            <text x="199" y="1426" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
           </g>
-          <g data-legend-semantic-kind="external" data-legend-x="391" data-legend-baseline="744" data-legend-width="104">
-            <rect x="391" y="736" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
-            <text x="413" y="744" class="t-muted" font-size="7.5" font-weight="500">Human / actor</text>
+          <g data-legend-semantic-kind="external" data-legend-x="283" data-legend-baseline="1426" data-legend-width="113">
+            <rect x="283" y="1418" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
+            <text x="305" y="1426" class="t-muted" font-size="7.5" font-weight="500">External system</text>
           </g>
         </g>
-      <text x="16" y="795" style="white-space: pre; font-size: 13px; fill: var(--text);">1. review — Human Review / Merging — approves; land skill merges. A human reviews the PR and moves the issue to Merging; the land skill then squ</text><text x="16" y="814" style="white-space: pre; font-size: 13px; fill: var(--text);">ash-merges when checks are green.</text><text x="16" y="841" style="white-space: pre; font-size: 13px; fill: var(--text);">2. agent — Codex follows WORKFLOW.md — reproduce, plan, implement, PR. All delivery policy is prompt text: workpad comment, status map, validati</text><text x="16" y="860" style="white-space: pre; font-size: 13px; fill: var(--text);">on, PR feedback sweep.</text><text x="16" y="887" style="white-space: pre; font-size: 13px; fill: var(--text);">3. poll — Poll + reconcile — orchestrator tick. Each tick fetches candidate issues and reconciles running ones against current tracker state.</text><text x="16" y="914" style="white-space: pre; font-size: 13px; fill: var(--text);">4. elig — Dispatch eligibility — state, blockers, free slots. Dispatch only when the issue state is active and global and per-state concurrency </text><text x="16" y="933" style="white-space: pre; font-size: 13px; fill: var(--text);">slots are free (max_concurrent_agents default 10).</text><text x="16" y="960" style="white-space: pre; font-size: 13px; fill: var(--text);">5. ws — Per-issue workspace — after_create hook (git clone). Creates the issue directory under workspace.root and runs the after_create hook.</text><text x="16" y="987" style="white-space: pre; font-size: 13px; fill: var(--text);">6. path — Workspace root check — cwd must stay under root. Expanded workspace path must be inside the workspace root; otherwise workspace_outsid</text><text x="16" y="1006" style="white-space: pre; font-size: 13px; fill: var(--text);">e_root.</text><text x="16" y="1033" style="white-space: pre; font-size: 13px; fill: var(--text);">7. app — Codex app-server turn — sandbox + approval policy. Starts a turn with approvalPolicy and sandbox policy from config; approval_policy ne</text><text x="16" y="1052" style="white-space: pre; font-size: 13px; fill: var(--text);">ver means requests are auto-approved by Symphony. Sample config: approval never, workspace-write, network on.</text><text x="16" y="1079" style="white-space: pre; font-size: 13px; fill: var(--text);">8. x_path — Rejected: outside root — run never starts. Returned as an error before the agent launches.</text></svg>
+      <text x="16" y="1533" style="white-space: pre; font-size: 13px; fill: var(--text);">1. review — Human review and merge — A human reviews the PR; approval is the human moving the issue to Merging, after which Codex follows the land</text><text x="16" y="1552" style="white-space: pre; font-size: 13px; fill: var(--text);"> skill (squash-merge when checks are green).</text><text x="16" y="1579" style="white-space: pre; font-size: 13px; fill: var(--text);">2. agent — Codex follows WORKFLOW.md — Delivery policy lives in the prompt: workpad comment, status map, validation, PR feedback sweep. Codex itse</text><text x="16" y="1598" style="white-space: pre; font-size: 13px; fill: var(--text);">lf moves the Linear issue to Human Review through its Linear tools.</text><text x="16" y="1625" style="white-space: pre; font-size: 13px; fill: var(--text);">3. poll — Poll + reconcile — Each poll cycle reconciles running issues against the tracker, then fetches issues in the configured active_states (m</text><text x="16" y="1644" style="white-space: pre; font-size: 13px; fill: var(--text);">aybe_dispatch). Fetch failures are logged and the cycle dispatches nothing.</text><text x="16" y="1671" style="white-space: pre; font-size: 13px; fill: var(--text);">4. elig — Dispatch eligibility — should_dispatch_issue? requires: required fields present, labels routable, state active and not terminal, issue n</text><text x="16" y="1690" style="white-space: pre; font-size: 13px; fill: var(--text);">ot already claimed, running or parked after an operator-input stop, and global plus per-state slots free (max_concurrent_agents default 10). Track</text><text x="16" y="1709" style="white-space: pre; font-size: 13px; fill: var(--text);">er blocked_by is not checked here.</text><text x="16" y="1736" style="white-space: pre; font-size: 13px; fill: var(--text);">5. dispatch — Re-fetch, start worker task — dispatch_issue re-fetches the issue and skips it when it is no longer a candidate, then starts AgentRu</text><text x="16" y="1755" style="white-space: pre; font-size: 13px; fill: var(--text);">nner.run under a Task.Supervisor and records the issue as running.</text><text x="16" y="1782" style="white-space: pre; font-size: 13px; fill: var(--text);">6. path — Workspace path check — create_for_issue validates the per-issue path before creating the directory: outside the root, a symlink escape o</text><text x="16" y="1801" style="white-space: pre; font-size: 13px; fill: var(--text);">r the root itself returns an error. App-server start repeats a cwd check before launching Codex.</text><text x="16" y="1828" style="white-space: pre; font-size: 13px; fill: var(--text);">7. ws — Create workspace + hooks — Creates the directory if missing. after_create (git clone in the sample WORKFLOW.md) runs only for a newly crea</text><text x="16" y="1847" style="white-space: pre; font-size: 13px; fill: var(--text);">ted directory and its failure removes it; before_run runs before every attempt and its failure ends the attempt.</text><text x="16" y="1874" style="white-space: pre; font-size: 13px; fill: var(--text);">8. app — Start Codex app-server — Validates cwd, launches the configured Codex app-server command through bash, then sends thread/start and turn/s</text><text x="16" y="1893" style="white-space: pre; font-size: 13px; fill: var(--text);">tart with cwd, approvalPolicy and sandbox policy from WORKFLOW.md. Only approval_policy 'never' makes Symphony auto-approve Codex approval request</text><text x="16" y="1912" style="white-space: pre; font-size: 13px; fill: var(--text);">s; otherwise the run is flagged approval_required.</text><text x="16" y="1939" style="white-space: pre; font-size: 13px; fill: var(--text);">9. recheck — Re-check issue state — After each completed turn the runner re-fetches the issue. If it is still active and routable it starts anothe</text><text x="16" y="1958" style="white-space: pre; font-size: 13px; fill: var(--text);">r turn (up to agent.max_turns, default 20); otherwise the run ends. Human Review is not in the sample active_states.</text><text x="16" y="1985" style="white-space: pre; font-size: 13px; fill: var(--text);">10. x_path — Rejected: outside root — create_for_issue returns an error, AgentRunner.run raises, and the orchestrator treats the abnormal exit as </text><text x="16" y="2004" style="white-space: pre; font-size: 13px; fill: var(--text);">a failure and schedules a retry. Codex is never launched for this attempt.</text></svg>

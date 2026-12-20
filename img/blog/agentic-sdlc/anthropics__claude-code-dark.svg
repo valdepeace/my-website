@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A48.67%2C%22crossings%22%3A0%2C%22bends%22%3A9%2C%22length%22%3A1346%2C%22stretch%22%3A1.21%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A37.6%2C%22crossings%22%3A0%2C%22bends%22%3A3%2C%22length%22%3A966.5%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A48.6%2C%22crossings%22%3A0%2C%22bends%22%3A9%2C%22length%22%3A1346%2C%22stretch%22%3A1.21%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A48.6%2C%22crossings%22%3A0%2C%22bends%22%3A9%2C%22length%22%3A1346%2C%22stretch%22%3A1.21%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A67.86%2C%22crossings%22%3A0%2C%22bends%22%3A11%2C%22length%22%3A3637%2C%22stretch%22%3A1.84%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A92.67%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A2910%2C%22stretch%22%3A1.53%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A96.67%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A2973%2C%22stretch%22%3A1.74%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A71.19%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A2881%2C%22stretch%22%3A1.72%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A105.64%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A3350%2C%22stretch%22%3A1.83%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A71.12%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A2861%2C%22stretch%22%3A1.73%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A109.62%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A3446%2C%22stretch%22%3A2.32%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A7%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.7142857142857144%2C%22narrowCards%22%3A0%2C%22score%22%3A166.98%2C%22crossings%22%3A0%2C%22bends%22%3A14%2C%22length%22%3A6202%2C%22stretch%22%3A3.35%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1204 1089" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 11.597s; width: 1204px; height: 1089px; min-width: 0px;" width="1204" height="1089" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
+<svg data-layout-choice="%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A57.52%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A4147.9%2C%22stretch%22%3A1.19%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22rejected%22%3A%22workflow%2Fsolver-budget-exhausted%22%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A56.53%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A4140.9%2C%22stretch%22%3A1.19%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.142857142857143%2C%22narrowCards%22%3A0%2C%22score%22%3A56.53%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A4140.9%2C%22stretch%22%3A1.19%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fambiguous-corridor%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fambiguous-corridor%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A3%2C%22minRatio%22%3A2.6666666666666665%2C%22narrowCards%22%3A0%2C%22score%22%3A115.56%2C%22crossings%22%3A0%2C%22bends%22%3A24%2C%22length%22%3A8896.5%2C%22stretch%22%3A1.38%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A3%2C%22minRatio%22%3A2.6666666666666665%2C%22narrowCards%22%3A0%2C%22score%22%3A115.56%2C%22crossings%22%3A0%2C%22bends%22%3A24%2C%22length%22%3A8896.5%2C%22stretch%22%3A1.38%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1130 1333" data-reader-fit="intrinsic-height" data-reader-min-text="7.5" data-reader-primary-text="10" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 15.767s; width: 1130px; height: 1333px; min-width: 0px;" width="1130" height="1333" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -561,132 +561,193 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-ripple { 
   0% { r: 2px; opacity: var(--flow-peak, 0.6); }
-  11.758%, 100% { r: 20px; opacity: 0; }
+  8.649%, 100% { r: 20px; opacity: 0; }
 }
 @keyframes archify-relay-comet-0 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.317% { opacity: var(--flow-peak, 0.9); }
-  6.585% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.093%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.384% { opacity: var(--flow-peak, 0.9); }
+  17.297% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  19.143%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-0 { 
-  0%, 1.975% { opacity: 0; }
-  6.585% { opacity: var(--flow-peak, 0.3); }
-  20.695%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  17.297% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  27.676%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-1 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.881% { opacity: var(--flow-peak, 0.9); }
-  18.371% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  20.879%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.207% { opacity: var(--flow-peak, 0.9); }
+  6.036% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.881%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-1 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  18.371% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  32.481%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  6.036% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  16.415%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.317% { opacity: var(--flow-peak, 0.9); }
-  6.585% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.093%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.375% { opacity: var(--flow-peak, 0.9); }
+  6.876% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  8.721%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.585% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  20.695%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  6.876% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  17.255%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.881% { opacity: var(--flow-peak, 0.9); }
-  11.393% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  13.902%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  0.969% { opacity: var(--flow-peak, 0.9); }
+  4.843% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  6.688%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-3 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  11.393% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  25.503%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  4.843% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  15.222%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-4 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.317% { opacity: var(--flow-peak, 0.9); }
-  6.585% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.093%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.384% { opacity: var(--flow-peak, 0.9); }
+  7.232% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  9.077%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-4 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.585% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  20.695%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  7.232% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  17.61%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-5 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.317% { opacity: var(--flow-peak, 0.9); }
-  6.585% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.093%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  0.969% { opacity: var(--flow-peak, 0.9); }
+  4.843% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  6.688%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-5 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.585% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  20.695%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  4.843% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  15.222%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-6 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.317% { opacity: var(--flow-peak, 0.9); }
-  6.585% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.093%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.384% { opacity: var(--flow-peak, 0.9); }
+  16.645% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  18.49%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-6 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.585% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  20.695%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  16.645% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  27.023%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-7 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.384% { opacity: var(--flow-peak, 0.9); }
+  15.361% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  17.206%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-7 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  15.361% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  25.739%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-8 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.384% { opacity: var(--flow-peak, 0.9); }
+  9.431% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.276%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-8 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  9.431% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  19.81%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-9 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.384% { opacity: var(--flow-peak, 0.9); }
+  17.297% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  19.143%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-9 { 
+  0%, 5.189% { opacity: 0; }
+  17.297% { opacity: var(--flow-peak, 0.3); }
+  27.676%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-10 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.384% { opacity: var(--flow-peak, 0.9); }
+  9.945% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.79%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-10 { 
+  0%, 2.984% { opacity: 0; }
+  9.945% { opacity: var(--flow-peak, 0.3); }
+  20.324%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-11 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.384% { opacity: var(--flow-peak, 0.9); }
+  17.297% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  19.143%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-11 { 
+  0%, 5.189% { opacity: 0; }
+  17.297% { opacity: var(--flow-peak, 0.3); }
+  27.676%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
   0% { filter: var(--ambient-node-base-filter, none); }
-  1.881%, 6.585% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  18.813% { filter: var(--ambient-node-base-filter, none); }
+  1.384%, 4.843% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  13.838% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-1 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  18.371% { filter: var(--ambient-node-base-filter, none); }
-  20.252%, 24.955% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  37.184% { filter: var(--ambient-node-base-filter, none); }
+  17.297% { filter: var(--ambient-node-base-filter, none); }
+  18.681%, 22.141% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  31.135% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-2 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  26.523% { filter: var(--ambient-node-base-filter, none); }
-  28.405%, 33.108% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  45.336% { filter: var(--ambient-node-base-filter, none); }
+  24.487% { filter: var(--ambient-node-base-filter, none); }
+  25.871%, 29.33% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  38.325% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  39.484% { filter: var(--ambient-node-base-filter, none); }
-  41.365%, 46.069% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  58.297% { filter: var(--ambient-node-base-filter, none); }
+  32.516% { filter: var(--ambient-node-base-filter, none); }
+  33.9%, 37.359% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  46.354% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-4 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  47.637% { filter: var(--ambient-node-base-filter, none); }
-  49.518%, 54.221% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  66.45% { filter: var(--ambient-node-base-filter, none); }
+  38.512% { filter: var(--ambient-node-base-filter, none); }
+  39.896%, 43.356% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  52.35% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-5 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  55.789% { filter: var(--ambient-node-base-filter, none); }
-  57.67%, 62.374% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  74.602% { filter: var(--ambient-node-base-filter, none); }
+  49.611% { filter: var(--ambient-node-base-filter, none); }
+  50.995%, 54.454% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  63.449% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-6 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  55.789% { filter: var(--ambient-node-base-filter, none); }
-  57.67%, 62.374% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  74.602% { filter: var(--ambient-node-base-filter, none); }
+  46.898% { filter: var(--ambient-node-base-filter, none); }
+  48.281%, 51.741% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  60.736% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-7 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  63.941% { filter: var(--ambient-node-base-filter, none); }
-  65.823%, 70.526% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  82.755% { filter: var(--ambient-node-base-filter, none); }
+  52.894% { filter: var(--ambient-node-base-filter, none); }
+  54.278%, 57.737% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  66.732% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-8 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  55.027% { filter: var(--ambient-node-base-filter, none); }
+  56.41%, 59.87% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  68.865% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
 :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
@@ -708,7 +769,7 @@ svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask:not(.c-pill) { rx: 7px; str
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
 :root, svg { --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --text-heading: color-mix(in srgb, #94a3b8 70%, #ffffff); --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: #94a3b8; --mask: #0f172a; --sigil-fill-mix: 25%; --sigil-stroke-mix: 95%; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --frontend-card-fill: rgba(8, 51, 68, 0.4); --backend-card-fill: rgba(6, 78, 59, 0.4); --database-card-fill: rgba(76, 29, 149, 0.4); --cloud-card-fill: rgba(120, 53, 15, 0.3); --security-card-fill: rgba(136, 19, 55, 0.4); --messagebus-card-fill: rgba(251, 146, 60, 0.3); --external-card-fill: rgba(30, 41, 59, 0.5); --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; --reader-accent: ; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
-</style><rect x="0" y="0" width="1204" height="1089" fill="#020617"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="1130" height="1333" fill="#020617"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1088,14 +1149,15 @@ opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
         <title id="archify-diagram-title">Claude Code: how one agent turn works</title>
         <desc id="archify-diagram-description">A workflow diagram generated by Archify.
-user · User prompt — terminal / IDE / -p. Interactive or headless (https://code.claude.com/docs/en/headless.md).
-ctx · Context assembly — CLAUDE.md, rules, skills, memory. CLAUDE.md files concatenated root to cwd, nested ones loaded on Read; AGENTS.md read as fallback; skill descriptions and auto memory MEMORY.md added (https://code.claude.com/docs/en/memory.md, https://code.claude.com/docs/en/skills.md). InstructionsLoaded hook fires. The plugin API exposes prompt.context for this step (mods/README.md in the repo).
-model · Model call — plans, picks tools. Agentic loop; subagents (.claude/agents) run their own loop with SubagentStart/Stop hooks (https://code.claude.com/docs/en/sub-agents.md).
-pre · PreToolUse hook — exit 2 or JSON decision. Can deny, allow or modify a tool call; silence leaves normal permission flow (https://code.claude.com/docs/en/hooks.md). Example: examples/hooks/bash_command_validator_example.py.
-perm · Permission rules — allow / ask / deny + mode. Deny at any scope wins; managed locks allowManagedPermissionRulesOnly, disableBypassPermissionsMode (https://code.claude.com/docs/en/permissions.md; examples/settings/settings-strict.json). Auto mode adds a classifier review, which is model-based.
-sandbox · Bash sandbox — optional, Bash only. Off until enabled; macOS, Linux, WSL2; covers Bash/PowerShell/Monitor only; "not a security boundary" (https://code.claude.com/docs/en/sandboxing.md).
-tool · Tool executes — Bash, Edit, Read, MCP. Built-in tools run in the harness process; MCP tools via configured servers (https://code.claude.com/docs/en/mcp.md).
-denied · Denied / blocked — reason returned to model. A deny rule, hook deny or user "No" returns the reason to Claude, which can try another approach (https://code.claude.com/docs/en/hooks.md, https://code.claude.com/docs/en/permissions.md).</desc>
+user · User prompt — Interactive or headless. UserPromptSubmit hooks fire when a prompt is submitted, before Claude processes it (docs: hooks.md, headless.md). The loop source is closed; this diagram follows the public documentation and the files in the repository.
+ctx · Session context — Loaded at launch, not per prompt: CLAUDE.md and CLAUDE.local.md from the working directory upward, concatenated root first; nested ones load when Claude reads a file in that subtree. AGENTS.md is read directly only when no CLAUDE.md exists (default setting claude-md-or-agents-md). Rules, skill descriptions and the MEMORY.md index are added too. An InstructionsLoaded hook fires (docs: memory.md, skills.md, hooks.md).
+model · Model call — The agentic loop. Subagents (.claude/agents) run their own loop and the same configured hooks fire inside them with agent_id set (docs: sub-agents.md, hooks.md).
+pre · PreToolUse hook — Runs before the permission prompt. Exit code 2 (stderr shown to Claude) or a JSON permissionDecision of deny blocks the call, even before allow rules are evaluated. No output means no decision and the normal permission flow runs. A hook allow does not skip deny or ask rules (docs: hooks.md, permissions.md).
+perm · Permission rules — Rules are evaluated deny first, then ask, then allow; the first match decides and a deny at any scope wins. Managed settings can lock the rule set (allowManagedPermissionRulesOnly, disableBypassPermissionsMode). In auto mode a classifier also reviews calls, which is model-based (docs: permissions.md; example settings).
+human · User approves or declines — In manual mode an ask opens a prompt. Yes lets the call proceed. No sends the user's comment to Claude as the reason and Claude continues; No without a comment on a main-conversation prompt stops the turn (docs: permissions.md).
+sandbox · Bash sandbox (opt-in) — Off until enabled. Runs shell commands under OS limits on macOS, Linux and WSL2: writes confined to the start folder, network checked against allowed domains. Read, Edit and Write run in the harness outside the sandbox, as do command hooks and local MCP servers. The docs state it is not a security boundary (docs: sandboxing.md).
+tool · Tool executes — Built-in tools run in the harness process; MCP tools run through configured servers. PostToolUse hooks fire afterwards (docs: hooks.md, mcp.md).
+denied · Denied or blocked — A hook block, a deny rule or a user No returns the reason to Claude, which can try another approach. PermissionDenied fires for auto-mode denials (docs: hooks.md, permissions.md).</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -1152,18 +1214,18 @@ denied · Denied / blocked — reason returned to model. A deny rule, hook deny 
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Swimlanes -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="24" width="1172" height="112" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="46" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="52" width="1086" height="129" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="74" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="166" width="1172" height="112" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="188" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="201" width="1086" height="129" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="223" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="308" width="1172" height="145" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="330" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="350" width="1086" height="162" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="372" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="483" width="1172" height="135" rx="10" class="c-lane" stroke-width="1"/>
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="489" width="1160" height="123" rx="8" class="c-security-group" stroke-width="1"/>
-        <text x="30" y="505" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="532" width="1086" height="152" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="538" width="1074" height="140" rx="8" class="c-security-group" stroke-width="1"/>
+        <text x="30" y="554" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
 
         <!-- Phase headers -->
 
@@ -1172,154 +1234,197 @@ denied · Denied / blocked — reason returned to model. A deny rule, hook deny 
 
 
         <!-- Edge paths -->
-        <path data-edge-from="perm" data-edge-to="denied" data-edge-label="deny" data-edge-key="0" data-edge-id="exit" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="724.2,437;724.2,527" d="M 724.2 437 L 724.2 527" class="a-security" data-animate="edge" style="--step: 7;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="user" data-edge-to="ctx" data-edge-label="assemble context" data-edge-key="1" data-edge-id="step-0" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="295.8,94;279.8,94;279.8,394.5;295.8,394.5" d="M 295.8 94 L 287.48 94 Q 279.8 94 279.8 101.68 L 279.8 390.5 Q 279.8 394.5 283.8 394.5 L 295.8 394.5" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="ctx" data-edge-to="model" data-edge-label="send prompt" data-edge-key="2" data-edge-id="step-1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="355.8,352;355.8,262" d="M 355.8 352 L 355.8 262" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="model" data-edge-to="pre" data-edge-label="request tool" data-edge-key="3" data-edge-id="step-2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="415.8,236;507.79999999999995,236;507.79999999999995,352" d="M 415.8 236 L 495.79999999999995 236 Q 507.79999999999995 236 507.79999999999995 248 L 507.79999999999995 352" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="pre" data-edge-to="perm" data-edge-label="no hook block" data-edge-key="4" data-edge-id="step-3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="567.8,394.5;664.2,394.5" d="M 567.8 394.5 L 664.2 394.5" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="perm" data-edge-to="sandbox" data-edge-label="allow" data-edge-key="5" data-edge-id="step-4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="784.2,394.5;842.2,394.5" d="M 784.2 394.5 L 842.2 394.5" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="sandbox" data-edge-to="tool" data-edge-label="run in scope" data-edge-key="6" data-edge-id="step-5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="962.2,394.5;1053.8,394.5" d="M 962.2 394.5 L 1053.8 394.5" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="user" data-edge-to="ctx" data-edge-label="launch loads instruction files" data-edge-key="0" data-edge-id="e1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="24,130.5;8,130.5;8,528;206,528;206,496" d="M 24 130.5 L 15.68 130.5 Q 8 130.5 8 138.18 L 8 520 Q 8 528 16 528 L 198 528 Q 206 528 206 520 L 206 496" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="ctx" data-edge-to="model" data-edge-label="files and prompt sent" data-edge-key="1" data-edge-id="e2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="300,445;319,445;319,314" d="M 300 445 L 309.88 445 Q 319 445 319 435.88 L 319 314" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="model" data-edge-to="pre" data-edge-label="tool call requested" data-edge-key="2" data-edge-id="e3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="350,314;350,340;446,340;446,394" d="M 350 314 L 350 328 Q 350 340 362 340 L 434 340 Q 446 340 446 352 L 446 394" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="pre" data-edge-to="perm" data-edge-label="no hook block" data-edge-key="3" data-edge-id="e4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="520,445;600.4,445" d="M 520 445 L 600.4 445" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="perm" data-edge-to="sandbox" data-edge-label="allow: shell tools, if sandbox on" data-edge-key="4" data-edge-id="e5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="670.4,394;670.4,378;818.4,378;818.4,394" d="M 670.4 394 L 670.4 385.68 Q 670.4 378 678.0799999999999 378 L 814.4 378 Q 818.4 378 818.4 382 L 818.4 394" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="sandbox" data-edge-to="tool" data-edge-label="run in sandbox" data-edge-key="5" data-edge-id="e6" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="912.4,438;997.5999999999999,438" d="M 912.4 438 L 997.5999999999999 438" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="perm" data-edge-to="tool" data-edge-label="allow: file tools, unsandboxed" data-edge-key="6" data-edge-id="e7" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="694.4,496;694.4,528;1043.6,528;1043.6,496" d="M 694.4 496 L 694.4 516 Q 694.4 528 706.4 528 L 1031.6 528 Q 1043.6 528 1043.6 516 L 1043.6 496" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="perm" data-edge-to="human" data-edge-label="ask" data-edge-key="7" data-edge-id="e8" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="646.4,394;646.4,130.5;760.4,130.5" d="M 646.4 394 L 646.4 142.5 Q 646.4 130.5 658.4 130.5 L 760.4 130.5" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="human" data-edge-to="sandbox" data-edge-label="Yes" data-edge-key="8" data-edge-id="e9" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="842.4,165;842.4,394" d="M 842.4 165 L 842.4 394" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="pre" data-edge-to="denied" data-edge-label="exit 2 or deny" data-edge-key="9" data-edge-id="x1" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="446,496;446,714;842.4,714;842.4,662" d="M 446 496 L 446 702 Q 446 714 458 714 L 830.4 714 Q 842.4 714 842.4 702 L 842.4 662" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="perm" data-edge-to="denied" data-edge-label="deny rule" data-edge-key="10" data-edge-id="x2" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="670.4,496;670.4,626;786.4,626" d="M 670.4 496 L 670.4 614 Q 670.4 626 682.4 626 L 786.4 626" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="human" data-edge-to="denied" data-edge-label="No" data-edge-key="11" data-edge-id="x3" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="924.4,130.5;1114,130.5;1114,619;898.4,619" d="M 924.4 130.5 L 1102 130.5 Q 1114 130.5 1114 142.5 L 1114 607 Q 1114 619 1102 619 L 898.4 619" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
 
         <!-- Nodes -->
-        <g id="node-user" data-node-id="user" data-node-detail="terminal / IDE / -p. Interactive or headless (https://code.claude.com/docs/en/headless.md)." data-node-label="User prompt" tabindex="0" role="button" aria-label="Focus User prompt, Human" aria-pressed="false" data-node-kind="external" data-node-context="Human" data-node-card="" aria-description="terminal / IDE / -p. Interactive or headless (https://code.claude.com/docs/en/headless.md).">
-          <title>User prompt · Human</title>
-          <rect x="295.8" y="68" width="120" height="52" rx="8" class="c-mask"/>
-          <rect x="295.8" y="68" width="120" height="52" rx="8" class="c-external" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(303.4666666666667 88.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-user" data-node-id="user" data-node-detail="Interactive or headless. UserPromptSubmit hooks fire when a prompt is submitted, before Claude processes it (docs: hooks.md, headless.md). The loop source is closed; this diagram follows the public documentation and the files in the repository." data-node-label="User prompt" tabindex="0" role="button" aria-label="Focus User prompt, terminal, IDE, claude -p, Human" aria-pressed="false" data-node-kind="external" data-node-sublabel="terminal, IDE, claude -p" data-node-context="Human" data-node-card="" aria-description="Interactive or headless. UserPromptSubmit hooks fire when a prompt is submitted, before Claude processes it (docs: hooks.md, headless.md). The loop source is closed; this diagram follows the public documentation and the files in the repository.">
+          <title>User prompt · terminal, IDE, claude -p · Human</title>
+          <rect x="24" y="96" width="124" height="69" rx="8" class="c-mask"/>
+          <rect x="24" y="96" width="124" height="69" rx="8" class="c-external" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(33 107.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
-          </g>
-          <text data-node-label="" x="320.8" y="98" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90">User prompt</text>
+          </g></g>
+          <text data-node-label="" x="53" y="117.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="89">User prompt</text>
+          <text x="30" y="142.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="112"><tspan x="30" dy="-8.5">terminal, </tspan><tspan x="30" dy="17">IDE, claude -p</tspan></text>
         </g>
 
-        <g id="node-model" data-node-id="model" data-node-detail="plans, picks tools. Agentic loop; subagents (.claude/agents) run their own loop with SubagentStart/Stop hooks (https://code.claude.com/docs/en/sub-agents.md)." data-node-label="Model call" tabindex="0" role="button" aria-label="Focus Model call, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="plans, picks tools. Agentic loop; subagents (.claude/agents) run their own loop with SubagentStart/Stop hooks (https://code.claude.com/docs/en/sub-agents.md).">
-          <title>Model call · Host harness + LLM (prompt-driven)</title>
-          <rect x="295.8" y="210" width="120" height="52" rx="8" class="c-mask"/>
-          <rect x="295.8" y="210" width="120" height="52" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(303.4666666666667 230.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-human" data-node-id="human" data-node-detail="In manual mode an ask opens a prompt. Yes lets the call proceed. No sends the user's comment to Claude as the reason and Claude continues; No without a comment on a main-conversation prompt stops the turn (docs: permissions.md)." data-node-label="User approves or declines" tabindex="0" role="button" aria-label="Focus User approves or declines, when a rule or mode asks, Human" aria-pressed="false" data-node-kind="external" data-node-sublabel="when a rule or mode asks" data-node-context="Human" data-node-card="" aria-description="In manual mode an ask opens a prompt. Yes lets the call proceed. No sends the user's comment to Claude as the reason and Claude continues; No without a comment on a main-conversation prompt stops the turn (docs: permissions.md).">
+          <title>User approves or declines · when a rule or mode asks · Human</title>
+          <rect x="760.4" y="96" width="164" height="69" rx="8" class="c-mask"/>
+          <rect x="760.4" y="96" width="164" height="69" rx="8" class="c-external" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(769.4 116) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
+            <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
+          </g></g>
+          <text data-node-label="" x="789.4" y="126" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="129"><tspan x="789.4" dy="-8.5">User approves </tspan><tspan x="789.4" dy="17">or declines</tspan></text>
+          <text x="766.4" y="151" class="t-muted" font-size="8" text-anchor="start" data-card-width="152">when a rule or mode asks</text>
+        </g>
+
+        <g id="node-model" data-node-id="model" data-node-detail="The agentic loop. Subagents (.claude/agents) run their own loop and the same configured hooks fire inside them with agent_id set (docs: sub-agents.md, hooks.md)." data-node-label="Model call" tabindex="0" role="button" aria-label="Focus Model call, plans and requests tools, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="plans and requests tools" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="The agentic loop. Subagents (.claude/agents) run their own loop and the same configured hooks fire inside them with agent_id set (docs: sub-agents.md, hooks.md).">
+          <title>Model call · plans and requests tools · Host harness + LLM (prompt-driven)</title>
+          <rect x="264" y="245" width="124" height="69" rx="8" class="c-mask"/>
+          <rect x="264" y="245" width="124" height="69" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(273 256.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
-          </g>
-          <text data-node-label="" x="320.8" y="240" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90">Model call</text>
+          </g></g>
+          <text data-node-label="" x="293" y="266.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="89">Model call</text>
+          <text x="270" y="291.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="112"><tspan x="270" dy="-8.5">plans and </tspan><tspan x="270" dy="17">requests tools</tspan></text>
         </g>
 
-        <g id="node-ctx" data-node-id="ctx" data-node-detail="CLAUDE.md, rules, skills, memory. CLAUDE.md files concatenated root to cwd, nested ones loaded on Read; AGENTS.md read as fallback; skill descriptions and auto memory MEMORY.md added (https://code.claude.com/docs/en/memory.md, https://code.claude.com/docs/en/skills.md). InstructionsLoaded hook fires. The plugin API exposes prompt.context for this step (mods/README.md in the repo)." data-node-label="Context assembly" tabindex="0" role="button" aria-label="Focus Context assembly, Project code (deterministic)" aria-pressed="false" data-node-kind="backend" data-node-tag="extension point" data-node-context="Project code (deterministic)" data-node-card="" aria-description="CLAUDE.md, rules, skills, memory. CLAUDE.md files concatenated root to cwd, nested ones loaded on Read; AGENTS.md read as fallback; skill descriptions and auto memory MEMORY.md added (https://code.claude.com/docs/en/memory.md, https://code.claude.com/docs/en/skills.md). InstructionsLoaded hook fires. The plugin API exposes prompt.context for this step (mods/README.md in the repo).">
-          <title>Context assembly · Project code (deterministic) · extension point</title>
-          <rect x="295.8" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="295.8" y="352" width="120" height="85" rx="8" class="c-backend" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(303.4666666666667 380.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-ctx" data-node-id="ctx" data-node-detail="Loaded at launch, not per prompt: CLAUDE.md and CLAUDE.local.md from the working directory upward, concatenated root first; nested ones load when Claude reads a file in that subtree. AGENTS.md is read directly only when no CLAUDE.md exists (default setting claude-md-or-agents-md). Rules, skill descriptions and the MEMORY.md index are added too. An InstructionsLoaded hook fires (docs: memory.md, skills.md, hooks.md)." data-node-label="Session context" tabindex="0" role="button" aria-label="Focus Session context, CLAUDE.md or AGENTS.md, rules, memory, Project code (deterministic)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="CLAUDE.md or AGENTS.md, rules, memory" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Loaded at launch, not per prompt: CLAUDE.md and CLAUDE.local.md from the working directory upward, concatenated root first; nested ones load when Claude reads a file in that subtree. AGENTS.md is read directly only when no CLAUDE.md exists (default setting claude-md-or-agents-md). Rules, skill descriptions and the MEMORY.md index are added too. An InstructionsLoaded hook fires (docs: memory.md, skills.md, hooks.md).">
+          <title>Session context · CLAUDE.md or AGENTS.md, rules, memory · Project code (deterministic)</title>
+          <rect x="112" y="394" width="188" height="102" rx="8" class="c-mask"/>
+          <rect x="112" y="394" width="188" height="102" rx="8" class="c-backend" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(121 422) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g></g>
-          <text data-node-label="" x="320.8" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="320.8" dy="-8.5">Context </tspan><tspan x="320.8" dy="17">assembly</tspan></text>
-          <text x="300.8" y="415" class="t-backend" font-size="8" text-anchor="start" data-card-width="110">extension point</text>
+          <text data-node-label="" x="141" y="432" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="153">Session context</text>
+          <text x="118" y="457" class="t-muted" font-size="8" text-anchor="start" data-card-width="176"><tspan x="118" dy="-8.5">CLAUDE.md or </tspan><tspan x="118" dy="17">AGENTS.md, rules, memory</tspan></text>
         </g>
 
-        <g id="node-pre" data-node-id="pre" data-node-detail="exit 2 or JSON decision. Can deny, allow or modify a tool call; silence leaves normal permission flow (https://code.claude.com/docs/en/hooks.md). Example: examples/hooks/bash_command_validator_example.py." data-node-label="PreToolUse hook" tabindex="0" role="button" aria-label="Focus PreToolUse hook, Project code (deterministic)" aria-pressed="false" data-node-kind="messagebus" data-node-tag="extension point" data-node-context="Project code (deterministic)" data-node-card="" aria-description="exit 2 or JSON decision. Can deny, allow or modify a tool call; silence leaves normal permission flow (https://code.claude.com/docs/en/hooks.md). Example: examples/hooks/bash_command_validator_example.py.">
-          <title>PreToolUse hook · Project code (deterministic) · extension point</title>
-          <rect x="447.79999999999995" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="447.79999999999995" y="352" width="120" height="85" rx="8" class="c-messagebus" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(455.46666666666664 380.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-pre" data-node-id="pre" data-node-detail="Runs before the permission prompt. Exit code 2 (stderr shown to Claude) or a JSON permissionDecision of deny blocks the call, even before allow rules are evaluated. No output means no decision and the normal permission flow runs. A hook allow does not skip deny or ask rules (docs: hooks.md, permissions.md)." data-node-label="PreToolUse hook" tabindex="0" role="button" aria-label="Focus PreToolUse hook, only if configured, can block, Project code (deterministic)" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="only if configured, can block" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Runs before the permission prompt. Exit code 2 (stderr shown to Claude) or a JSON permissionDecision of deny blocks the call, even before allow rules are evaluated. No output means no decision and the normal permission flow runs. A hook allow does not skip deny or ask rules (docs: hooks.md, permissions.md).">
+          <title>PreToolUse hook · only if configured, can block · Project code (deterministic)</title>
+          <rect x="372" y="394" width="148" height="102" rx="8" class="c-mask"/>
+          <rect x="372" y="394" width="148" height="102" rx="8" class="c-messagebus" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(381 422) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/>
             <circle cx="5" cy="4.5" r="1" class="sigil-fill"/>
             <circle cx="10.5" cy="8" r="1" class="sigil-fill"/>
             <circle cx="7" cy="11.5" r="1" class="sigil-fill"/>
           </g></g>
-          <text data-node-label="" x="472.79999999999995" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="472.79999999999995" dy="-8.5">PreToolUse </tspan><tspan x="472.79999999999995" dy="17">hook</tspan></text>
-          <text x="452.79999999999995" y="415" class="t-messagebus" font-size="8" text-anchor="start" data-card-width="110">extension point</text>
+          <text data-node-label="" x="401" y="432" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="113">PreToolUse hook</text>
+          <text x="378" y="457" class="t-muted" font-size="8" text-anchor="start" data-card-width="136"><tspan x="378" dy="-8.5">only if configured, </tspan><tspan x="378" dy="17">can block</tspan></text>
         </g>
 
-        <g id="node-perm" data-node-id="perm" data-node-detail="allow / ask / deny + mode. Deny at any scope wins; managed locks allowManagedPermissionRulesOnly, disableBypassPermissionsMode (https://code.claude.com/docs/en/permissions.md; examples/settings/settings-strict.json). Auto mode adds a classifier review, which is model-based." data-node-label="Permission rules" tabindex="0" role="button" aria-label="Focus Permission rules, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="allow / ask / deny + mode. Deny at any scope wins; managed locks allowManagedPermissionRulesOnly, disableBypassPermissionsMode (https://code.claude.com/docs/en/permissions.md; examples/settings/settings-strict.json). Auto mode adds a classifier review, which is model-based.">
-          <title>Permission rules · Project code (deterministic) · deterministic</title>
-          <rect x="664.2" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="664.2" y="352" width="120" height="85" rx="8" class="c-security" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(671.8666666666667 380.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-perm" data-node-id="perm" data-node-detail="Rules are evaluated deny first, then ask, then allow; the first match decides and a deny at any scope wins. Managed settings can lock the rule set (allowManagedPermissionRulesOnly, disableBypassPermissionsMode). In auto mode a classifier also reviews calls, which is model-based (docs: permissions.md; example settings)." data-node-label="Permission rules" tabindex="0" role="button" aria-label="Focus Permission rules, deny, ask, allow, then mode, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="deny, ask, allow, then mode" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Rules are evaluated deny first, then ask, then allow; the first match decides and a deny at any scope wins. Managed settings can lock the rule set (allowManagedPermissionRulesOnly, disableBypassPermissionsMode). In auto mode a classifier also reviews calls, which is model-based (docs: permissions.md; example settings).">
+          <title>Permission rules · deny, ask, allow, then mode · Project code (deterministic) · deterministic</title>
+          <rect x="600.4" y="394" width="140" height="102" rx="8" class="c-mask"/>
+          <rect x="600.4" y="394" width="140" height="102" rx="8" class="c-security" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(609.4 414.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g></g>
-          <text data-node-label="" x="689.2" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="689.2" dy="-8.5">Permission </tspan><tspan x="689.2" dy="17">rules</tspan></text>
-          <text x="669.2" y="415" class="t-security" font-size="8" text-anchor="start" data-card-width="110">deterministic</text>
+          <text data-node-label="" x="629.4" y="424.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="105"><tspan x="629.4" dy="-8.5">Permission </tspan><tspan x="629.4" dy="17">rules</tspan></text>
+          <text x="606.4" y="458" class="t-muted" font-size="8" text-anchor="start" data-card-width="128"><tspan x="606.4" dy="-8.5">deny, ask, </tspan><tspan x="606.4" dy="17">allow, then mode</tspan></text>
+          <text x="606.4" y="480" class="t-security" font-size="7" text-anchor="start" data-card-width="128">deterministic</text>
         </g>
 
-        <g id="node-sandbox" data-node-id="sandbox" data-node-detail="optional, Bash only. Off until enabled; macOS, Linux, WSL2; covers Bash/PowerShell/Monitor only; &quot;not a security boundary&quot; (https://code.claude.com/docs/en/sandboxing.md)." data-node-label="Bash sandbox" tabindex="0" role="button" aria-label="Focus Bash sandbox, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="optional, Bash only. Off until enabled; macOS, Linux, WSL2; covers Bash/PowerShell/Monitor only; &quot;not a security boundary&quot; (https://code.claude.com/docs/en/sandboxing.md).">
-          <title>Bash sandbox · Project code (deterministic) · deterministic</title>
-          <rect x="842.2" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="842.2" y="352" width="120" height="85" rx="8" class="c-security" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(849.8666666666667 389.1666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-sandbox" data-node-id="sandbox" data-node-detail="Off until enabled. Runs shell commands under OS limits on macOS, Linux and WSL2: writes confined to the start folder, network checked against allowed domains. Read, Edit and Write run in the harness outside the sandbox, as do command hooks and local MCP servers. The docs state it is not a security boundary (docs: sandboxing.md)." data-node-label="Bash sandbox (opt-in)" tabindex="0" role="button" aria-label="Focus Bash sandbox (opt-in), Bash, PowerShell, Monitor only, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="Bash, PowerShell, Monitor only" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Off until enabled. Runs shell commands under OS limits on macOS, Linux and WSL2: writes confined to the start folder, network checked against allowed domains. Read, Edit and Write run in the harness outside the sandbox, as do command hooks and local MCP servers. The docs state it is not a security boundary (docs: sandboxing.md).">
+          <title>Bash sandbox (opt-in) · Bash, PowerShell, Monitor only · Project code (deterministic) · deterministic</title>
+          <rect x="772.4" y="394" width="140" height="102" rx="8" class="c-mask"/>
+          <rect x="772.4" y="394" width="140" height="102" rx="8" class="c-security" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(781.4 414.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="867.2" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90">Bash sandbox</text>
-          <text x="867.2" y="406.5" class="t-security" font-size="8" text-anchor="start" data-card-width="90">deterministic</text>
+          </g></g>
+          <text data-node-label="" x="801.4" y="424.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="105"><tspan x="801.4" dy="-8.5">Bash sandbox </tspan><tspan x="801.4" dy="17">(opt-in)</tspan></text>
+          <text x="778.4" y="458" class="t-muted" font-size="8" text-anchor="start" data-card-width="128"><tspan x="778.4" dy="-8.5">Bash, PowerShell, </tspan><tspan x="778.4" dy="17">Monitor only</tspan></text>
+          <text x="778.4" y="480" class="t-security" font-size="7" text-anchor="start" data-card-width="128">deterministic</text>
         </g>
 
-        <g id="node-tool" data-node-id="tool" data-node-detail="Bash, Edit, Read, MCP. Built-in tools run in the harness process; MCP tools via configured servers (https://code.claude.com/docs/en/mcp.md)." data-node-label="Tool executes" tabindex="0" role="button" aria-label="Focus Tool executes, Project code (deterministic)" aria-pressed="false" data-node-kind="backend" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Bash, Edit, Read, MCP. Built-in tools run in the harness process; MCP tools via configured servers (https://code.claude.com/docs/en/mcp.md).">
-          <title>Tool executes · Project code (deterministic)</title>
-          <rect x="1053.8" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="1053.8" y="352" width="120" height="85" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(1061.4666666666667 389.1666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-tool" data-node-id="tool" data-node-detail="Built-in tools run in the harness process; MCP tools run through configured servers. PostToolUse hooks fire afterwards (docs: hooks.md, mcp.md)." data-node-label="Tool executes" tabindex="0" role="button" aria-label="Focus Tool executes, Bash, Edit, Read, MCP, Project code (deterministic)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Bash, Edit, Read, MCP" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Built-in tools run in the harness process; MCP tools run through configured servers. PostToolUse hooks fire afterwards (docs: hooks.md, mcp.md).">
+          <title>Tool executes · Bash, Edit, Read, MCP · Project code (deterministic)</title>
+          <rect x="997.5999999999999" y="394" width="92" height="102" rx="8" class="c-mask"/>
+          <rect x="997.5999999999999" y="394" width="92" height="102" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(1006.5999999999999 422) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="1078.8" y="398.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="1078.8" dy="-8.5">Tool </tspan><tspan x="1078.8" dy="17">executes</tspan></text>
+          </g></g>
+          <text data-node-label="" x="1026.6" y="432" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="57"><tspan x="1026.6" dy="-8.5">Tool </tspan><tspan x="1026.6" dy="17">executes</tspan></text>
+          <text x="1003.5999999999999" y="465.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="80"><tspan x="1003.5999999999999" dy="-8.5">Bash, Edit, </tspan><tspan x="1003.5999999999999" dy="17">Read, MCP</tspan></text>
         </g>
 
-        <g id="node-denied" data-node-id="denied" data-node-detail="reason returned to model. A deny rule, hook deny or user &quot;No&quot; returns the reason to Claude, which can try another approach (https://code.claude.com/docs/en/hooks.md, https://code.claude.com/docs/en/permissions.md)." data-node-label="Denied / blocked" tabindex="0" role="button" aria-label="Focus Denied / blocked, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-context="Gates &amp; failures" data-node-card="" aria-description="reason returned to model. A deny rule, hook deny or user &quot;No&quot; returns the reason to Claude, which can try another approach (https://code.claude.com/docs/en/hooks.md, https://code.claude.com/docs/en/permissions.md).">
-          <title>Denied / blocked · Gates &amp; failures</title>
-          <rect x="664.2" y="527" width="120" height="69" rx="8" class="c-mask"/>
-          <rect x="664.2" y="527" width="120" height="69" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(671.8666666666667 556.1666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-denied" data-node-id="denied" data-node-detail="A hook block, a deny rule or a user No returns the reason to Claude, which can try another approach. PermissionDenied fires for auto-mode denials (docs: hooks.md, permissions.md)." data-node-label="Denied or blocked" tabindex="0" role="button" aria-label="Focus Denied or blocked, reason goes back to Claude, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-sublabel="reason goes back to Claude" data-node-context="Gates &amp; failures" data-node-card="" aria-description="A hook block, a deny rule or a user No returns the reason to Claude, which can try another approach. PermissionDenied fires for auto-mode denials (docs: hooks.md, permissions.md).">
+          <title>Denied or blocked · reason goes back to Claude · Gates &amp; failures</title>
+          <rect x="786.4" y="576" width="112" height="86" rx="8" class="c-mask"/>
+          <rect x="786.4" y="576" width="112" height="86" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(795.4 596) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="689.2" y="565.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="689.2" dy="-8.5">Denied / </tspan><tspan x="689.2" dy="17">blocked</tspan></text>
+          </g></g>
+          <text data-node-label="" x="815.4" y="606" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="77"><tspan x="815.4" dy="-8.5">Denied or </tspan><tspan x="815.4" dy="17">blocked</tspan></text>
+          <text x="792.4" y="639.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="100"><tspan x="792.4" dy="-8.5">reason goes </tspan><tspan x="792.4" dy="17">back to Claude</tspan></text>
         </g>
 
         <!-- Edge labels -->
-        <g data-edge-from="perm" data-edge-to="denied" data-edge-label="deny" data-edge-key="0" data-edge-id="exit">
-          <rect x="732.2" y="461" width="30" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
-          <text x="747.2" y="471" class="t-edge-security" font-size="8" text-anchor="middle">deny</text>
+        <g data-edge-from="user" data-edge-to="ctx" data-edge-label="launch loads instruction files" data-edge-key="0" data-edge-id="e1">
+          <rect x="30" y="508" width="154" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="107" y="518" class="t-edge-emphasis" font-size="8" text-anchor="middle">launch loads instruction files</text>
         </g>
-        <g data-edge-from="user" data-edge-to="ctx" data-edge-label="assemble context" data-edge-key="1" data-edge-id="step-0">
-          <rect x="287.8" y="144" width="86.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="331.2" y="154" class="t-edge-emphasis" font-size="8" text-anchor="middle">assemble context</text>
+        <g data-edge-from="ctx" data-edge-to="model" data-edge-label="files and prompt sent" data-edge-key="1" data-edge-id="e2">
+          <rect x="263.6" y="358" width="110.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="319" y="368" class="t-edge-emphasis" font-size="8" text-anchor="middle">files and prompt sent</text>
         </g>
-        <g data-edge-from="ctx" data-edge-to="model" data-edge-label="send prompt" data-edge-key="2" data-edge-id="step-1">
-          <rect x="363.8" y="286" width="62.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="395.2" y="296" class="t-edge-emphasis" font-size="8" text-anchor="middle">send prompt</text>
+        <g data-edge-from="model" data-edge-to="pre" data-edge-label="tool call requested" data-edge-key="2" data-edge-id="e3">
+          <rect x="454" y="358" width="101.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="504.6" y="368" class="t-edge-emphasis" font-size="8" text-anchor="middle">tool call requested</text>
         </g>
-        <g data-edge-from="model" data-edge-to="pre" data-edge-label="request tool" data-edge-key="3" data-edge-id="step-2">
-          <rect x="427.99999999999994" y="216" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="461.79999999999995" y="226" class="t-edge-emphasis" font-size="8" text-anchor="middle">request tool</text>
+        <g data-edge-from="pre" data-edge-to="perm" data-edge-label="no hook block" data-edge-key="3" data-edge-id="e4">
+          <rect x="524" y="425" width="72.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="560.2" y="435" class="t-edge-emphasis" font-size="8" text-anchor="middle">no hook block</text>
         </g>
-        <g data-edge-from="pre" data-edge-to="perm" data-edge-label="no hook block" data-edge-key="4" data-edge-id="step-3">
-          <rect x="579.8" y="374.5" width="72.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="616" y="384.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">no hook block</text>
+        <g data-edge-from="perm" data-edge-to="sandbox" data-edge-label="allow: shell tools, if sandbox on" data-edge-key="4" data-edge-id="e5">
+          <rect x="660.1999999999999" y="358" width="168.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="744.4" y="368" class="t-edge-emphasis" font-size="8" text-anchor="middle">allow: shell tools, if sandbox on</text>
         </g>
-        <g data-edge-from="perm" data-edge-to="sandbox" data-edge-label="allow" data-edge-key="5" data-edge-id="step-4">
-          <rect x="796.2" y="374.5" width="34" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="813.2" y="384.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">allow</text>
+        <g data-edge-from="sandbox" data-edge-to="tool" data-edge-label="run in sandbox" data-edge-key="5" data-edge-id="e6">
+          <rect x="916.4" y="418" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="955" y="428" class="t-edge-emphasis" font-size="8" text-anchor="middle">run in sandbox</text>
         </g>
-        <g data-edge-from="sandbox" data-edge-to="tool" data-edge-label="run in scope" data-edge-key="6" data-edge-id="step-5">
-          <rect x="974.2" y="374.5" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="1008" y="384.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">run in scope</text>
+        <g data-edge-from="perm" data-edge-to="tool" data-edge-label="allow: file tools, unsandboxed" data-edge-key="6" data-edge-id="e7">
+          <rect x="792" y="508" width="154" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="869" y="518" class="t-muted" font-size="8" text-anchor="middle">allow: file tools, unsandboxed</text>
+        </g>
+        <g data-edge-from="perm" data-edge-to="human" data-edge-label="ask" data-edge-key="7" data-edge-id="e8">
+          <rect x="688.4" y="110.5" width="30" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="703.4" y="120.5" class="t-muted" font-size="8" text-anchor="middle">ask</text>
+        </g>
+        <g data-edge-from="human" data-edge-to="sandbox" data-edge-label="Yes" data-edge-key="8" data-edge-id="e9">
+          <rect x="850.4" y="269.5" width="30" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="865.4" y="279.5" class="t-muted" font-size="8" text-anchor="middle">Yes</text>
+        </g>
+        <g data-edge-from="pre" data-edge-to="denied" data-edge-label="exit 2 or deny" data-edge-key="9" data-edge-id="x1">
+          <rect x="605.6" y="694" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="644.2" y="704" class="t-edge-security" font-size="8" text-anchor="middle">exit 2 or deny</text>
+        </g>
+        <g data-edge-from="perm" data-edge-to="denied" data-edge-label="deny rule" data-edge-key="10" data-edge-id="x2">
+          <rect x="701.8" y="606" width="53.199999999999996" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="728.4" y="616" class="t-edge-security" font-size="8" text-anchor="middle">deny rule</text>
+        </g>
+        <g data-edge-from="human" data-edge-to="denied" data-edge-label="No" data-edge-key="11" data-edge-id="x3">
+          <rect x="991.2" y="599" width="30" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="1006.2" y="609" class="t-edge-security" font-size="8" text-anchor="middle">No</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="">
-          <text x="20" y="642" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="662" data-legend-width="67">
-            <rect x="20" y="654" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
-            <text x="42" y="662" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
+          <text x="20" y="744" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="764" data-legend-width="67">
+            <rect x="20" y="756" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
+            <text x="42" y="764" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-x="94" data-legend-baseline="662" data-legend-width="99">
-            <rect x="94" y="654" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
-            <text x="116" y="662" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
+          <g data-legend-semantic-kind="security" data-legend-x="94" data-legend-baseline="764" data-legend-width="99">
+            <rect x="94" y="756" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
+            <text x="116" y="764" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
           </g>
-          <g data-legend-semantic-kind="messagebus" data-legend-x="200" data-legend-baseline="662" data-legend-width="109">
-            <rect x="200" y="654" width="14" height="9" rx="2" class="c-messagebus" stroke-width="1"/>
-            <text x="222" y="662" class="t-muted" font-size="7.5" font-weight="500">Event / action</text>
+          <g data-legend-semantic-kind="messagebus" data-legend-x="200" data-legend-baseline="764" data-legend-width="109">
+            <rect x="200" y="756" width="14" height="9" rx="2" class="c-messagebus" stroke-width="1"/>
+            <text x="222" y="764" class="t-muted" font-size="7.5" font-weight="500">Event / action</text>
           </g>
-          <g data-legend-semantic-kind="external" data-legend-x="316" data-legend-baseline="662" data-legend-width="113">
-            <rect x="316" y="654" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
-            <text x="338" y="662" class="t-muted" font-size="7.5" font-weight="500">External system</text>
+          <g data-legend-semantic-kind="external" data-legend-x="316" data-legend-baseline="764" data-legend-width="113">
+            <rect x="316" y="756" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
+            <text x="338" y="764" class="t-muted" font-size="7.5" font-weight="500">External system</text>
           </g>
         </g>
-      <text x="16" y="713" style="white-space: pre; font-size: 13px; fill: var(--text);">1. user — User prompt — terminal / IDE / -p. Interactive or headless (https://code.claude.com/docs/en/headless.md).</text><text x="16" y="740" style="white-space: pre; font-size: 13px; fill: var(--text);">2. model — Model call — plans, picks tools. Agentic loop; subagents (.claude/agents) run their own loop with SubagentStart/Stop hooks (https://code.c</text><text x="16" y="759" style="white-space: pre; font-size: 13px; fill: var(--text);">laude.com/docs/en/sub-agents.md).</text><text x="16" y="786" style="white-space: pre; font-size: 13px; fill: var(--text);">3. ctx — Context assembly — CLAUDE.md, rules, skills, memory. CLAUDE.md files concatenated root to cwd, nested ones loaded on Read; AGENTS.md read as</text><text x="16" y="805" style="white-space: pre; font-size: 13px; fill: var(--text);"> fallback; skill descriptions and auto memory MEMORY.md added (https://code.claude.com/docs/en/memory.md, https://code.claude.com/docs/en/skills.md).</text><text x="16" y="824" style="white-space: pre; font-size: 13px; fill: var(--text);"> InstructionsLoaded hook fires. The plugin API exposes prompt.context for this step (mods/README.md in the repo).</text><text x="16" y="851" style="white-space: pre; font-size: 13px; fill: var(--text);">4. pre — PreToolUse hook — exit 2 or JSON decision. Can deny, allow or modify a tool call; silence leaves normal permission flow (https://code.claude</text><text x="16" y="870" style="white-space: pre; font-size: 13px; fill: var(--text);">.com/docs/en/hooks.md). Example: examples/hooks/bash_command_validator_example.py.</text><text x="16" y="897" style="white-space: pre; font-size: 13px; fill: var(--text);">5. perm — Permission rules — allow / ask / deny + mode. Deny at any scope wins; managed locks allowManagedPermissionRulesOnly, disableBypassPermissio</text><text x="16" y="916" style="white-space: pre; font-size: 13px; fill: var(--text);">nsMode (https://code.claude.com/docs/en/permissions.md; examples/settings/settings-strict.json). Auto mode adds a classifier review, which is model-b</text><text x="16" y="935" style="white-space: pre; font-size: 13px; fill: var(--text);">ased.</text><text x="16" y="962" style="white-space: pre; font-size: 13px; fill: var(--text);">6. sandbox — Bash sandbox — optional, Bash only. Off until enabled; macOS, Linux, WSL2; covers Bash/PowerShell/Monitor only; "not a security boundary</text><text x="16" y="981" style="white-space: pre; font-size: 13px; fill: var(--text);">" (https://code.claude.com/docs/en/sandboxing.md).</text><text x="16" y="1008" style="white-space: pre; font-size: 13px; fill: var(--text);">7. tool — Tool executes — Bash, Edit, Read, MCP. Built-in tools run in the harness process; MCP tools via configured servers (https://code.claude.com</text><text x="16" y="1027" style="white-space: pre; font-size: 13px; fill: var(--text);">/docs/en/mcp.md).</text><text x="16" y="1054" style="white-space: pre; font-size: 13px; fill: var(--text);">8. denied — Denied / blocked — reason returned to model. A deny rule, hook deny or user "No" returns the reason to Claude, which can try another appr</text><text x="16" y="1073" style="white-space: pre; font-size: 13px; fill: var(--text);">oach (https://code.claude.com/docs/en/hooks.md, https://code.claude.com/docs/en/permissions.md).</text></svg>
+      <text x="16" y="835" style="white-space: pre; font-size: 13px; fill: var(--text);">1. user — User prompt — Interactive or headless. UserPromptSubmit hooks fire when a prompt is submitted, before Claude processes it (docs: </text><text x="16" y="854" style="white-space: pre; font-size: 13px; fill: var(--text);">hooks.md, headless.md). The loop source is closed; this diagram follows the public documentation and the files in the repository.</text><text x="16" y="881" style="white-space: pre; font-size: 13px; fill: var(--text);">2. human — User approves or declines — In manual mode an ask opens a prompt. Yes lets the call proceed. No sends the user's comment to Clau</text><text x="16" y="900" style="white-space: pre; font-size: 13px; fill: var(--text);">de as the reason and Claude continues; No without a comment on a main-conversation prompt stops the turn (docs: permissions.md).</text><text x="16" y="927" style="white-space: pre; font-size: 13px; fill: var(--text);">3. model — Model call — The agentic loop. Subagents (.claude/agents) run their own loop and the same configured hooks fire inside them with</text><text x="16" y="946" style="white-space: pre; font-size: 13px; fill: var(--text);"> agent_id set (docs: sub-agents.md, hooks.md).</text><text x="16" y="973" style="white-space: pre; font-size: 13px; fill: var(--text);">4. ctx — Session context — Loaded at launch, not per prompt: CLAUDE.md and CLAUDE.local.md from the working directory upward, concatenated </text><text x="16" y="992" style="white-space: pre; font-size: 13px; fill: var(--text);">root first; nested ones load when Claude reads a file in that subtree. AGENTS.md is read directly only when no CLAUDE.md exists (default se</text><text x="16" y="1011" style="white-space: pre; font-size: 13px; fill: var(--text);">tting claude-md-or-agents-md). Rules, skill descriptions and the MEMORY.md index are added too. An InstructionsLoaded hook fires (docs: mem</text><text x="16" y="1030" style="white-space: pre; font-size: 13px; fill: var(--text);">ory.md, skills.md, hooks.md).</text><text x="16" y="1057" style="white-space: pre; font-size: 13px; fill: var(--text);">5. pre — PreToolUse hook — Runs before the permission prompt. Exit code 2 (stderr shown to Claude) or a JSON permissionDecision of deny blo</text><text x="16" y="1076" style="white-space: pre; font-size: 13px; fill: var(--text);">cks the call, even before allow rules are evaluated. No output means no decision and the normal permission flow runs. A hook allow does not</text><text x="16" y="1095" style="white-space: pre; font-size: 13px; fill: var(--text);"> skip deny or ask rules (docs: hooks.md, permissions.md).</text><text x="16" y="1122" style="white-space: pre; font-size: 13px; fill: var(--text);">6. perm — Permission rules — Rules are evaluated deny first, then ask, then allow; the first match decides and a deny at any scope wins. Ma</text><text x="16" y="1141" style="white-space: pre; font-size: 13px; fill: var(--text);">naged settings can lock the rule set (allowManagedPermissionRulesOnly, disableBypassPermissionsMode). In auto mode a classifier also review</text><text x="16" y="1160" style="white-space: pre; font-size: 13px; fill: var(--text);">s calls, which is model-based (docs: permissions.md; example settings).</text><text x="16" y="1187" style="white-space: pre; font-size: 13px; fill: var(--text);">7. sandbox — Bash sandbox (opt-in) — Off until enabled. Runs shell commands under OS limits on macOS, Linux and WSL2: writes confined to th</text><text x="16" y="1206" style="white-space: pre; font-size: 13px; fill: var(--text);">e start folder, network checked against allowed domains. Read, Edit and Write run in the harness outside the sandbox, as do command hooks a</text><text x="16" y="1225" style="white-space: pre; font-size: 13px; fill: var(--text);">nd local MCP servers. The docs state it is not a security boundary (docs: sandboxing.md).</text><text x="16" y="1252" style="white-space: pre; font-size: 13px; fill: var(--text);">8. tool — Tool executes — Built-in tools run in the harness process; MCP tools run through configured servers. PostToolUse hooks fire after</text><text x="16" y="1271" style="white-space: pre; font-size: 13px; fill: var(--text);">wards (docs: hooks.md, mcp.md).</text><text x="16" y="1298" style="white-space: pre; font-size: 13px; fill: var(--text);">9. denied — Denied or blocked — A hook block, a deny rule or a user No returns the reason to Claude, which can try another approach. Permis</text><text x="16" y="1317" style="white-space: pre; font-size: 13px; fill: var(--text);">sionDenied fires for auto-mode denials (docs: hooks.md, permissions.md).</text></svg>

@@ -685,9 +685,9 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-node-20 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  65.413% { filter: var(--ambient-node-base-filter, none); }
-  66.584%, 69.511% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 14px var(--arrow-emphasis)); }
-  77.121% { filter: var(--ambient-node-base-filter, none); }
+  67.655% { filter: var(--ambient-node-base-filter, none); }
+  68.826%, 71.753% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 14px var(--arrow-emphasis)); }
+  79.362% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-21 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
@@ -1298,8 +1298,8 @@ opened. The complete license is preserved in
         <line data-timeline-stem="pge" x1="1464.49" y1="1034" x2="1464.49" y2="1018" class="tl-stem tl-stem-external" stroke-width="1"/>
         <line data-timeline-stem="ftd" x1="1521.5" y1="710" x2="1521.5" y2="694" class="tl-stem tl-stem-external" stroke-width="1"/>
         <line data-timeline-stem="asdd" x1="1565.09" y1="710" x2="1565.09" y2="798" class="tl-stem tl-stem-external" stroke-width="1"/>
-        <line data-timeline-stem="oddg" x1="1567.61" y1="710" x2="1567.61" y2="622" class="tl-stem tl-stem-external" stroke-width="1"/>
         <line data-timeline-stem="rddr" x1="1567.61" y1="1034" x2="1567.61" y2="1122" class="tl-stem tl-stem-external" stroke-width="1"/>
+        <line data-timeline-stem="oddg" x1="1611.2" y1="710" x2="1611.2" y2="622" class="tl-stem tl-stem-external" stroke-width="1"/>
         <line data-timeline-stem="to" x1="1639.7" y1="1034" x2="1639.7" y2="1050" class="tl-stem tl-stem-external" stroke-width="1"/>
         <line data-timeline-stem="pdd" x1="1690" y1="1034" x2="1690" y2="946" class="tl-stem tl-stem-external" stroke-width="1"/>
 
@@ -1324,8 +1324,8 @@ opened. The complete license is preserved in
         <circle cx="1464.49" cy="1034" r="7.5" class="tl-halo"/>
         <circle cx="1521.5" cy="710" r="7.5" class="tl-halo"/>
         <circle cx="1565.09" cy="710" r="7.5" class="tl-halo"/>
-        <circle cx="1567.61" cy="710" r="7.5" class="tl-halo"/>
         <circle cx="1567.61" cy="1034" r="7.5" class="tl-halo"/>
+        <circle cx="1611.2" cy="710" r="7.5" class="tl-halo"/>
         <circle cx="1639.7" cy="1034" r="7.5" class="tl-halo"/>
         <circle cx="1690" cy="1034" r="7.5" class="tl-halo"/>
         <circle cx="362" cy="188" r="6.5" class="tl-pin tl-pin-external"/>
@@ -1347,8 +1347,8 @@ opened. The complete license is preserved in
         <circle cx="1464.49" cy="1034" r="6.5" class="tl-pin tl-pin-external"/>
         <circle cx="1521.5" cy="710" r="6.5" class="tl-pin tl-pin-external"/>
         <circle cx="1565.09" cy="710" r="6.5" class="tl-pin tl-pin-external"/>
-        <circle cx="1567.61" cy="710" r="6.5" class="tl-pin tl-pin-external"/>
         <circle cx="1567.61" cy="1034" r="6.5" class="tl-pin tl-pin-external"/>
+        <circle cx="1611.2" cy="710" r="6.5" class="tl-pin tl-pin-external"/>
         <circle cx="1639.7" cy="1034" r="6.5" class="tl-pin tl-pin-external"/>
         <circle cx="1690" cy="1034" r="6.5" class="tl-pin tl-pin-external"/>
 
@@ -1524,23 +1524,23 @@ opened. The complete license is preserved in
           <text data-node-label="" class="t-primary" font-size="12.5" font-weight="650"><tspan x="1480.09" y="837">ASDD (OneHillAI), 2026</tspan></text>
           <circle cx="1565.09" cy="710" r="4.75" class="t-external"/>
         </g>
-        <g id="node-oddg" data-node-id="oddg" data-node-label="ODD (Organic, gentle-ai), 2026" tabindex="0" role="button" aria-label="Focus ODD (Organic, gentle-ai), 2026, Methodologies and paradigms › 07-25 00:00:00 UTC+00:00" aria-pressed="false" data-node-kind="external" data-node-context="Methodologies and paradigms › 07-25 00:00:00 UTC+00:00" data-timeline-at="2026-07-25T00:00:00Z" data-timeline-ms="1784937600000" data-timeline-x="1567.61">
-          <title>ODD (Organic, gentle-ai), 2026 · Methodologies and paradigms › 07-25 00:00:00 UTC+00:00</title>
-          <rect x="1467.61" y="558" width="200" height="64" rx="7" class="c-mask"/>
-          <rect x="1467.61" y="558" width="200" height="64" rx="7" class="c-external tl-card" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-19;" stroke-width="1"/>
-          <line x1="1473.61" y1="565" x2="1473.61" y2="615" class="tl-accent tl-accent-external" stroke-width="3" stroke-linecap="round"/>
-          <text x="1481.61" y="577" class="t-external tl-time" font-size="10.5" font-weight="600">07-25 00:00</text>
-          <text data-node-label="" class="t-primary" font-size="12.5" font-weight="650"><tspan x="1481.61" y="597">ODD (Organic,</tspan><tspan x="1481.61" y="615">gentle-ai), 2026</tspan></text>
-          <circle cx="1567.61" cy="710" r="4.75" class="t-external"/>
-        </g>
         <g id="node-rddr" data-node-id="rddr" data-node-label="RDD (Receipt-Driven), 2026" tabindex="0" role="button" aria-label="Focus RDD (Receipt-Driven), 2026, Patterns and verification › 07-25 00:00:00 UTC+00:00" aria-pressed="false" data-node-kind="external" data-node-context="Patterns and verification › 07-25 00:00:00 UTC+00:00" data-timeline-at="2026-07-25T00:00:00Z" data-timeline-ms="1784937600000" data-timeline-x="1567.61">
           <title>RDD (Receipt-Driven), 2026 · Patterns and verification › 07-25 00:00:00 UTC+00:00</title>
           <rect x="1467.61" y="1122" width="200" height="64" rx="7" class="c-mask"/>
-          <rect x="1467.61" y="1122" width="200" height="64" rx="7" class="c-external tl-card" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-20;" stroke-width="1"/>
+          <rect x="1467.61" y="1122" width="200" height="64" rx="7" class="c-external tl-card" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-19;" stroke-width="1"/>
           <line x1="1473.61" y1="1129" x2="1473.61" y2="1179" class="tl-accent tl-accent-external" stroke-width="3" stroke-linecap="round"/>
           <text x="1481.61" y="1141" class="t-external tl-time" font-size="10.5" font-weight="600">07-25 00:00</text>
           <text data-node-label="" class="t-primary" font-size="12.5" font-weight="650"><tspan x="1481.61" y="1161">RDD (Receipt-Driven),</tspan><tspan x="1481.61" y="1179">2026</tspan></text>
           <circle cx="1567.61" cy="1034" r="4.75" class="t-external"/>
+        </g>
+        <g id="node-oddg" data-node-id="oddg" data-node-label="ODD (Organic, gentle-ai), 2026" tabindex="0" role="button" aria-label="Focus ODD (Organic, gentle-ai), 2026, Methodologies and paradigms › 09-15 00:00:00 UTC+00:00" aria-pressed="false" data-node-kind="external" data-node-context="Methodologies and paradigms › 09-15 00:00:00 UTC+00:00" data-timeline-at="2026-09-15T00:00:00Z" data-timeline-ms="1789430400000" data-timeline-x="1611.2">
+          <title>ODD (Organic, gentle-ai), 2026 · Methodologies and paradigms › 09-15 00:00:00 UTC+00:00</title>
+          <rect x="1511.2" y="558" width="200" height="64" rx="7" class="c-mask"/>
+          <rect x="1511.2" y="558" width="200" height="64" rx="7" class="c-external tl-card" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-20;" stroke-width="1"/>
+          <line x1="1517.2" y1="565" x2="1517.2" y2="615" class="tl-accent tl-accent-external" stroke-width="3" stroke-linecap="round"/>
+          <text x="1525.2" y="577" class="t-external tl-time" font-size="10.5" font-weight="600">09-15 00:00</text>
+          <text data-node-label="" class="t-primary" font-size="12.5" font-weight="650"><tspan x="1525.2" y="597">ODD (Organic,</tspan><tspan x="1525.2" y="615">gentle-ai), 2026</tspan></text>
+          <circle cx="1611.2" cy="710" r="4.75" class="t-external"/>
         </g>
         <g id="node-to" data-node-id="to" data-node-label="Thin Orchestrator, 2026" tabindex="0" role="button" aria-label="Focus Thin Orchestrator, 2026, Patterns and verification › 10-19 00:00:00 UTC+00:00" aria-pressed="false" data-node-kind="external" data-node-context="Patterns and verification › 10-19 00:00:00 UTC+00:00" data-timeline-at="2026-10-19T00:00:00Z" data-timeline-ms="1792368000000" data-timeline-x="1639.7">
           <title>Thin Orchestrator, 2026 · Patterns and verification › 10-19 00:00:00 UTC+00:00</title>
