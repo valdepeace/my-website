@@ -186,6 +186,72 @@
             <category>Open Source</category>
         </item>
         <item>
+            <title><![CDATA[Building a coding agent with a coding agent: Loomcoding, a 9B model on an 8 GB GPU, and what the numbers say]]></title>
+            <link>https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot</link>
+            <guid>https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot</guid>
+            <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A pilot with Loomcoding, its new Gauntlet mode and a local Qwen3.5-9B on an RTX 3060 Ti: what a step limit does to an agent, and why a green test run is not proof.]]></description>
+            <content:encoded><![CDATA[<p>What happens when you let a small model running on your own graphics card implement tasks inside the agent you are building, and you check its work independently instead of trusting what it reports?</p>
+<p>That is the pilot behind this post. It is an in-progress study, so read the numbers as observations, not as a benchmark.</p>
+<p><strong>Research snapshot:</strong> one model · one 8 GB GPU · five agent runs on three tasks plus three Gauntlet runs · one sample per cell · zero benchmark claims.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-setup">The setup<a href="https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot#the-setup" class="hash-link" aria-label="Direct link to The setup" title="Direct link to The setup" translate="no">​</a></h2>
+<p>Loomcoding is a code agent written in Rust with a terminal UI. Its orchestration model is agent → subagents → jobs, and it works against any provider, local ones included.</p>
+<p>Throughout this post, "we" means me and Claude Code, the coding agent I used to build and run the pilot.</p>
+<table><thead><tr><th>Piece</th><th>What we used</th></tr></thead><tbody><tr><td>GPU</td><td>RTX 3060 Ti, 8 GB</td></tr><tr><td>Model</td><td>Qwen3.5-9B, Q4_K_M quantization</td></tr><tr><td>Server</td><td><code>llama-server</code> with two parallel slots (<code>-np 2</code>), flash attention, <code>q8_0</code> KV cache, reasoning effort at maximum, a slot context of about 35k tokens</td></tr><tr><td>Agent</td><td>Loomcoding, headless (<code>--print --yolo</code>), isolated profile, throw-away git worktree</td></tr><tr><td>Verifier</td><td>Claude Code, running the checks itself on the resulting tree</td></tr></tbody></table>
+<p>An earlier, separate round in the same local lab (Claude Code against a 30B mixture-of-experts model, one sample per task) passed three of four small tasks. That is the kind of number this post refuses to over-read.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-gauntlet-briefly">The Gauntlet, briefly<a href="https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot#the-gauntlet-briefly" class="hash-link" aria-label="Direct link to The Gauntlet, briefly" title="Direct link to The Gauntlet, briefly" translate="no">​</a></h2>
+<p>Before the pilot we built a minimal <strong>Gauntlet</strong> mode into Loomcoding. The idea comes from a method for tasks with a real, inspectable quality bar: a <strong>builder</strong> agent writes, and an <strong>independent critic</strong> with a clean context judges the result.</p>
+<p>Three design rules carry most of the value:</p>
+<ul>
+<li class="">The critic is read-only and <strong>blind</strong>: it sees two candidates in random order and is not told which one is the quality bar.</li>
+<li class="">A first "no gap" verdict is re-checked with the order swapped. If the two verdicts contradict each other, the result is inconclusive, not approved.</li>
+<li class="">Only an explicit human "accept" completes the run. A malformed verdict never counts as approval.</li>
+</ul>
+<p>We got one thing wrong on the way. The first design had the critic answer "gap" or "no gap", but a blind critic does not know which candidate is the bar, so the answer could not mean anything. It now answers which candidate it prefers, and the coordinator, which knows the order, translates that into a gap or no gap.</p>
+<p>The mode is covered by unit tests, an end-to-end test with a simulated provider, and a rendering test of how its phases look in the terminal. It was then exercised with the local model; see "The Gauntlet against the 9B" below.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-problem-the-pilot-exposed">The problem the pilot exposed<a href="https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot#the-problem-the-pilot-exposed" class="hash-link" aria-label="Direct link to The problem the pilot exposed" title="Direct link to The problem the pilot exposed" translate="no">​</a></h2>
+<p>Reading the code before running anything, two things stood out about the step limit (30 model rounds by default):</p>
+<ul>
+<li class="">The main agent stops at the limit <strong>without a warning</strong> and without a way to continue.</li>
+<li class="">A subagent that reaches it returns an error, its job is marked <strong>failed</strong>, and everything it had done is lost.</li>
+</ul>
+<p>An agent that explores spends one step per read round, so it can run out before it writes anything. We wrote a proposal to count progress instead of rounds, to leave a hand-off report at the limit, to cap parallelism per provider, and to add an emergency stop. The pilot below is how we measure it.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="results">Results<a href="https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot#results" class="hash-link" aria-label="Direct link to Results" title="Direct link to Results" translate="no">​</a></h2>
+<table><thead><tr><th>Run</th><th>Outcome</th><th>Model rounds</th><th>Read calls</th><th><code>bash</code> calls</th><th>Wall time</th><th>Input tokens</th><th>Last request</th></tr></thead><tbody><tr><td>Task 1, a config section</td><td>Passed, one lint nit fixed by hand</td><td>14 of 30</td><td>5</td><td>5</td><td>251 s</td><td>176,196</td><td>18,942</td></tr><tr><td>Task 2, first attempt</td><td><strong>Failed</strong></td><td><strong>30 of 30</strong></td><td>4</td><td>18</td><td>421 s</td><td>547,274</td><td>31,439</td></tr><tr><td>Task 2, second attempt</td><td>Passed after fixes</td><td>20 of 30</td><td>2</td><td>11</td><td>608 s</td><td>252,109</td><td>23,079</td></tr><tr><td>Task 3, the agent loop itself, attempt 1</td><td><strong>Failed</strong>, step limit</td><td>30 of 30</td><td>19</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td></tr><tr><td>Task 3, attempt 2, limit raised to 60</td><td><strong>Failed</strong>, step limit</td><td>60 of 60</td><td>49</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td></tr></tbody></table>
+<p>The first request of every run was 4,914 tokens, which is the real size of the base prompt. The growth after that comes from tool output piling up in the history.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-we-saw">What we saw<a href="https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot#what-we-saw" class="hash-link" aria-label="Direct link to What we saw" title="Direct link to What we saw" translate="no">​</a></h2>
+<p><strong>1. The step limit is not hypothetical.</strong> In the failed attempt the agent used all 30 rounds and was cut while a <code>bash</code> call was pending. What spent them was less exploration than a mess it made itself: it rewrote a whole file, <strong>deleted the seven existing tests</strong> in it, left three stray files behind, and spent its last eleven rounds running commands to repair it.</p>
+<p><strong>2. A sharper task changed the outcome.</strong> The second attempt added explicit editing rules to the task: only small edits, never rewrite an existing file, never delete tests, no helper scripts. The agent then added about 76 lines and deleted none. With one sample per cell, this is a hint, not a result.</p>
+<p><strong>3. The model never wrote a final message.</strong> All three runs that finished (Task 1 and both Task 2 attempts) ended with an empty final answer, although every task demanded a written summary of the commands run. The headless mode printed nothing three times. A hand-off report cannot depend on the model volunteering one.</p>
+<p><strong>4. Green tests were not enough.</strong> In the passing attempts the agent's tests passed. Review found that two of them did not test what the task asked: a round mixing a read and a write was never exercised. A quick mutation (changing one <code>all</code> to <code>any</code> in the implementation) did not fail the agent's tests and did fail the strengthened ones. Lint and format checks also disagreed with the agent's own runs, because the repository contract and a stricter flag differ.</p>
+<p><strong>5. The context came close to the ceiling.</strong> The last request of the failed run was 31,439 tokens in a slot of about 35k. In our isolated profile the model catalog was empty, so Loomcoding did not know the context window and could not compact the history. That is a limit of this setup, and it overstates what a configured install would suffer.</p>
+<p><strong>6. A bonus finding in the repository itself.</strong> While verifying, a test that was already in the main branch failed about one run in three, because several tests change environment variables at the same time. It had nothing to do with the pilot, and it would have kept being blamed on whoever touched the code next.</p>
+<p><strong>7. More budget did not fix exploration.</strong> Task 3 touches the agent loop, a file of more than 600 lines. The model kept reading and never converged: 19 of 30 rounds were reads, and with the limit doubled to 60 it made 49 reads and still ran out. This is exactly the failure the proposal targets, and it shows that a bigger step budget alone only postpones it; the agent also needs a way to notice it is stuck and to hand over what it has.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-gauntlet-against-the-9b">The Gauntlet against the 9B<a href="https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot#the-gauntlet-against-the-9b" class="hash-link" aria-label="Direct link to The Gauntlet against the 9B" title="Direct link to The Gauntlet against the 9B" translate="no">​</a></h2>
+<p>Headless mode cannot complete a Gauntlet (the final acceptance needs a person), so we drove it from an ignored integration test that acts as a deterministic parent and never accepts. The task: implement a small provider wrapper whose skeleton and five failing tests already existed, with the real implementation as a hidden quality bar.</p>
+<ul>
+<li class=""><strong>The builder copied the bar.</strong> In one run the bar was a file the builder could read, and the candidate came out byte-for-byte identical to it. That is a flaw in our method, not in the model: for code the bar must not be readable by the builder.</li>
+<li class=""><strong>The critic never delivered a verdict.</strong> In three runs it either ran out of steps (28 <code>grep</code> calls in one) or ended without any final text (three reads, then "produced no final response"). With a strict profile (two reads, no <code>grep</code>, JSON required) it still ended empty.</li>
+<li class=""><strong>Empty finals are systematic.</strong> In these runs the last message reported output tokens but carried no text part. A direct request to the same server without tools did return content, so the cause sits in the tools-plus-reasoning path and is not yet pinned down.</li>
+</ul>
+<p>So the answer to "does a blind critic help a 9B builder" is, for now, that we could not get a verdict out of a 9B critic, which is a result about the critic, not about the idea.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-this-does-not-show">What this does not show<a href="https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot#what-this-does-not-show" class="hash-link" aria-label="Direct link to What this does not show" title="Direct link to What this does not show" translate="no">​</a></h2>
+<ul>
+<li class="">Three runs on two tasks, one sample per cell. There is no success rate here.</li>
+<li class="">One model on one GPU. Larger models, other quantizations and other providers may behave very differently.</li>
+<li class="">The tasks were written by us, with the test and the acceptance criteria already in them.</li>
+<li class="">The verifier is also a language model. We reduced that risk by running real commands and a mutation, not by asking it for an opinion.</li>
+<li class="">The Gauntlet ran three times against one model with no completed verdict, so nothing here says whether a blind critic helps a builder in general.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-changes-and-what-comes-next">What changes, and what comes next<a href="https://valdepeace.com/blog/2026/11/04/loomcoding-gauntlet-local-qwen-pilot#what-changes-and-what-comes-next" class="hash-link" aria-label="Direct link to What changes, and what comes next" title="Direct link to What changes, and what comes next" translate="no">​</a></h2>
+<p>The pilot supports the proposal but does not prove it. The plan is ten small tasks, each with its test first. Two are done and verified; the third failed twice with the 9B. The proposal gains three amendments from the evidence: a guard for stuck exploration, a forced final answer or hand-off report (the critic needs it too), and a quality bar the builder cannot read.</p>
+<p>If you want to reproduce the method rather than the numbers: one goal per task file, tests written first, a throw-away worktree with an isolated profile, and verification you run yourself.</p>]]></content:encoded>
+            <category>AI Agents</category>
+            <category>Architecture</category>
+            <category>Open Source</category>
+        </item>
+        <item>
             <title><![CDATA[Inside AI coding agents: a first look at delegation]]></title>
             <link>https://valdepeace.com/blog/2026/10/25/ai-coding-agents-anatomy</link>
             <guid>https://valdepeace.com/blog/2026/10/25/ai-coding-agents-anatomy</guid>
@@ -321,6 +387,85 @@
             <category>AI Agents</category>
             <category>Architecture</category>
             <category>Open Source</category>
+        </item>
+        <item>
+            <title><![CDATA[Picking the model per message: what I measured before proposing it to Crush]]></title>
+            <link>https://valdepeace.com/blog/2026/09/28/crush-model-router</link>
+            <guid>https://valdepeace.com/blog/2026/09/28/crush-model-router</guid>
+            <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A pre-call router that fixes reasoning effort and model per message in Crush, the three decision engines I benchmarked on 300 real programming prompts, and why the confidence floor matters more than the model choice.]]></description>
+            <content:encoded><![CDATA[<p>Crush runs every turn with one model and one reasoning effort, configured once for the session. A "thanks!" and a broken concurrency bug cost the same and get the same effort. I built a router that asks a fast decision endpoint, once per user message, how much reasoning the turn needs and optionally which model should handle it. Before proposing it upstream I measured the idea on 300 real prompts, and the measurement changed what I was willing to claim.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-the-router-does">What the router does<a href="https://valdepeace.com/blog/2026/09/28/crush-model-router#what-the-router-does" class="hash-link" aria-label="Direct link to What the router does" title="Direct link to What the router does" translate="no">​</a></h2>
+<p>The router is a second, cheaper model call that runs <em>before</em> the agent turn. It does not answer the user: it returns a typed decision, built from the same two questions every time:</p>
+<ul>
+<li class=""><code>reasoning_effort</code>: a score over <code>low</code>, <code>medium</code>, <code>high</code>.</li>
+<li class=""><code>model_choice</code>: a choice over a pool of model ids you configure, each one described by capability.</li>
+</ul>
+<p>That shape is the "System One" contract: a <code>state</code> (the user message) plus typed questions with closed options, answered with <code>Choice</code>, <code>Score</code> and a confidence per answer. Six backends speak it today, so the feature is not tied to one vendor: OpenRouter's own Decisions API, OpenCode Zen, TypeSafe, Vercel AI Gateway, Cloudflare Workers AI, and any self-hosted server implementing <code>POST /v1/systemone</code>.</p>
+<!-- -->
+<p>Everything around the decision is designed to fail open. The router is off by default; a timeout, an HTTP error, an unusable answer or a low-confidence answer never blocks the turn and never changes behaviour. Reasoning effort and model choice are gated independently, because a classifier can be reasonable about effort and still be guessing about model ids it has never seen. The model gate defaults to a floor of <code>1 / len(model_pool)</code>, which is chance level: below that, the choice is treated as noise and the current model stays.</p>
+<p>It is configured from <code>crushrc</code> with <code>option router ...</code>, has a settings dialog in the TUI, and shows the applied decision plus a running estimate of the cost saved in the sidebar. Sub-agent routing is opt-in and off by default.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="why-a-benchmark-and-not-just-the-feature">Why a benchmark, and not just the feature<a href="https://valdepeace.com/blog/2026/09/28/crush-model-router#why-a-benchmark-and-not-just-the-feature" class="hash-link" aria-label="Direct link to Why a benchmark, and not just the feature" title="Direct link to Why a benchmark, and not just the feature" translate="no">​</a></h2>
+<p>The interesting risk is not whether a decision endpoint answers, it is whether the answer means anything. So I built a TypeScript harness that asks the same questions to three decision engines over the same 300 programming prompts from <a href="https://huggingface.co/datasets/allenai/WildChat-1M" target="_blank" rel="noopener noreferrer" class="">WildChat-1M</a>, filtered to English or Spanish, non-toxic and non-redacted, with a closed pool of 16 models:</p>
+<ul>
+<li class=""><strong>Jev</strong> (<code>~typesafe/jev-latest</code>) through OpenRouter's Decisions API.</li>
+<li class=""><strong>Kev 4B</strong> through OpenRouter.</li>
+<li class=""><strong>Laya</strong>, self-hosted, through the same <code>POST /v1/systemone</code> contract.</li>
+</ul>
+<p>The questions are byte-for-byte the ones the production router builds. Nothing executes the recommended model: the run measures decisions, latency and reliability, not the quality of the answer that would have followed.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-the-numbers-say">What the numbers say<a href="https://valdepeace.com/blog/2026/09/28/crush-model-router#what-the-numbers-say" class="hash-link" aria-label="Direct link to What the numbers say" title="Direct link to What the numbers say" translate="no">​</a></h2>
+<table><thead><tr><th>Engine</th><th>Valid</th><th>Most chosen models</th><th><code>model_choice</code> confidence below 0.5</th><th>Latency (mean)</th></tr></thead><tbody><tr><td>Jev</td><td>300/300</td><td>Claude Sonnet 5 (51%), GPT-6 Sol (34%)</td><td>126/300 (42%)</td><td>280 ms</td></tr><tr><td>Kev 4B</td><td>296/300</td><td>Claude Opus 5.5 (61%), Sonnet 5 (27%)</td><td>296/300</td><td>465 ms</td></tr><tr><td>Laya</td><td>298/300</td><td>Gemini 3.1 Pro (83%)</td><td>296/298</td><td>4,967 ms</td></tr></tbody></table>
+<p>Two results decided the design of the feature.</p>
+<p><strong>Every engine collapses on two or three models, and they do not collapse on the same ones.</strong> On the same prompt and the same 16 candidates, model agreement between Jev and Laya was 4 out of 298 (1.3%). In a narrower pool of nine models, one per provider and price tier, it rose to 14%. Reasoning effort agreed 48.7% of the time on the wide pool and 52% on the tiers, better than the 33% you would get from three levels at random, but far from a rule you can lean on.</p>
+<p><strong>The reported confidence does not support the model decision.</strong> On the 16-model pool, Jev's mean <code>model_choice</code> confidence was 0.52, Kev's 0.11 and Laya's 0.16. Measured against the chance-level floor the router uses by default, Laya had <em>zero</em> decisions above it in the separate nine-model tier pool. With the automatic floor, a router backed by Laya would never switch models, which is the honest outcome: the signal was not there.</p>
+<p>The same measurement motivated the other gate. Jev reached the default <code>confidence-threshold</code> of 0.7 on effort in 19% of prompts, Laya in none. So the effort answer is applied but flagged as low confidence most of the time, while the model answer is the one that has to prove itself before it is allowed to change anything. In practice, this feature is mostly an effort router today, and its model switching is conservative by construction.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-this-does-not-prove">What this does not prove<a href="https://valdepeace.com/blog/2026/09/28/crush-model-router#what-this-does-not-prove" class="hash-link" aria-label="Direct link to What this does not prove" title="Direct link to What this does not prove" translate="no">​</a></h2>
+<p>I want to be precise about the limits, because the numbers look more impressive than they are.</p>
+<ul>
+<li class="">There is no ground truth. No label says which model <em>should</em> have answered each prompt, so agreement between engines is not accuracy, and neither is confidence.</li>
+<li class="">No outcome was measured. I did not run the chosen models, so there is no evidence yet about answer quality, tool success or real cost per task.</li>
+<li class="">The comparison between the earlier smaller-pool run and the 16-model run is confounded: both the size and the model ids changed, and a classifier's confidence depends on how familiar those ids are.</li>
+<li class="">Laya's ~5 seconds per decision rule it out as a pre-call router on this machine. Jev's ~280 ms is the number that makes the latency acceptable at all.</li>
+<li class="">The joint analysis across the three engines by shared prompt id is still pending, and Kev's retries are not reconciled in the published report.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="where-it-stands">Where it stands<a href="https://valdepeace.com/blog/2026/09/28/crush-model-router#where-it-stands" class="hash-link" aria-label="Direct link to Where it stands" title="Direct link to Where it stands" translate="no">​</a></h2>
+<p>The work lives in a fork of <a href="https://github.com/charmbracelet/crush" target="_blank" rel="noopener noreferrer" class="">Crush</a> as <a href="https://github.com/charmbracelet/crush/pull/3969" target="_blank" rel="noopener noreferrer" class="">pull request #3969</a>, with a <a href="https://github.com/charmbracelet/crush/discussions/3968" target="_blank" rel="noopener noreferrer" class="">discussion</a> open for the design questions I cannot answer alone, starting with whether a pre-call HTTP decision is acceptable for a CLI that cares about latency, or whether it needs a cheap local heuristic in front of it. The CLA is signed and there is no maintainer review yet.</p>
+<p>The harness, the raw JSONL of every run and the reports are public at <strong><a href="https://valdepeace.github.io/jev-labs/" target="_blank" rel="noopener noreferrer" class="">valdepeace.github.io/jev-labs</a></strong>, with the code in <a href="https://github.com/valdepeace/jev-labs" target="_blank" rel="noopener noreferrer" class="">valdepeace/jev-labs</a>. Every figure in this post can be recomputed from the versioned runs. The next step I would defend is not enabling model switching, it is running the router in shadow mode with a receipt per turn and measuring the outcome it was supposed to improve.</p>]]></content:encoded>
+            <category>AI Agents</category>
+            <category>Open Source</category>
+            <category>Architecture</category>
+        </item>
+        <item>
+            <title><![CDATA[A small experiment with WebMCP and Chrome's local AI]]></title>
+            <link>https://valdepeace.com/blog/2026/09/10/webmcp-local-ai-poc</link>
+            <guid>https://valdepeace.com/blog/2026/09/10/webmcp-local-ai-poc</guid>
+            <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A Vite PoC that combines Chrome's Prompt API with WebMCP tools to expose local incident summarization and classification.]]></description>
+            <content:encoded><![CDATA[<p>I wanted to test a narrow idea: can a browser application expose useful capabilities to an agent without adding a backend or an inference service? The result is a small <a href="https://github.com/valdepeace/poc-webmpc-model" target="_blank" rel="noopener noreferrer" class="">WebMCP + local AI PoC</a> that manages sample incidents, summarizes them and suggests a classification.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-experiment">The experiment<a href="https://valdepeace.com/blog/2026/09/10/webmcp-local-ai-poc#the-experiment" class="hash-link" aria-label="Direct link to The experiment" title="Direct link to The experiment" translate="no">​</a></h2>
+<p>The application runs entirely in the browser. Its interface displays incidents and lets a user request a summary or classification. The same business logic is also registered as three WebMCP tools:</p>
+<ul>
+<li class=""><code>listar_incidencias</code></li>
+<li class=""><code>resumir_incidencia</code></li>
+<li class=""><code>clasificar_incidencia</code></li>
+</ul>
+<p>(Like the sample data, the tool names are in Spanish.)</p>
+<p>The model work is performed through Chrome's <a href="https://developer.chrome.com/docs/ai/prompt-api" target="_blank" rel="noopener noreferrer" class="">Prompt API</a>, using the <code>LanguageModel</code> interface and the on-device model that Chrome currently documents as Gemini Nano. WebMCP does a different job: <code>document.modelContext</code> describes and exposes functions that an external compatible agent or inspector can discover and invoke. Registering a tool does not make the local model an autonomous agent; the consumer still decides which tool to call and when.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-logic-path-two-callers">One logic path, two callers<a href="https://valdepeace.com/blog/2026/09/10/webmcp-local-ai-poc#one-logic-path-two-callers" class="hash-link" aria-label="Direct link to One logic path, two callers" title="Direct link to One logic path, two callers" translate="no">​</a></h2>
+<p>The important design choice is keeping the UI and WebMCP on the same implementation:</p>
+<!-- -->
+<p>That makes the PoC useful as a small integration test rather than a second, unrelated demo. Clicking a button exercises the UI path; calling <code>document.modelContext.executeTool(...)</code> exercises the WebMCP path. Both eventually use the same prompt and output validation.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-is-deliberately-out-of-scope">What is deliberately out of scope<a href="https://valdepeace.com/blog/2026/09/10/webmcp-local-ai-poc#what-is-deliberately-out-of-scope" class="hash-link" aria-label="Direct link to What is deliberately out of scope" title="Direct link to What is deliberately out of scope" translate="no">​</a></h2>
+<p>There is no backend, authentication, persistence, API key, cloud-model fallback or autonomous planning loop. Incidents stay in memory in the tab. The application can guarantee that its own summarization and classification happen through the browser's local Prompt API, but it cannot control what an external WebMCP consumer does with the returned text.</p>
+<p>The classification result is constrained to JSON and validated again in application code. User-provided incident text is treated as untrusted data, rendered with <code>textContent</code>, and surrounded by explicit prompt boundaries. Those are useful mitigations, not a claim that prompt injection is solved.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-i-checked">What I checked<a href="https://valdepeace.com/blog/2026/09/10/webmcp-local-ai-poc#what-i-checked" class="hash-link" aria-label="Direct link to What I checked" title="Direct link to What I checked" translate="no">​</a></h2>
+<p>The repository README records the verification performed on Windows 11 with Node 24 and Chrome 152: the production build succeeded, the UI invoked the local model, structured classification returned valid data, unsafe HTML remained text, and the tools were discovered and called through <code>document.modelContext</code> in DevTools.</p>
+<p>The WebMCP Tool Inspector extension and a first-time multi-gigabyte model download remain manual follow-ups. The browser APIs are experimental, so the requirements and flags should be checked again before treating this as a production recipe.</p>
+<p>The complete source, setup commands and limitations are in the <a href="https://github.com/valdepeace/poc-webmpc-model" target="_blank" rel="noopener noreferrer" class="">GitHub repository</a>.</p>]]></content:encoded>
+            <category>AI Agents</category>
+            <category>WebMCP</category>
+            <category>JavaScript</category>
+            <category>Proof of Concept</category>
         </item>
         <item>
             <title><![CDATA[Agent architecture: from exchanging messages to delegating work]]></title>
