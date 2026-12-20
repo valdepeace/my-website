@@ -86,3 +86,18 @@ open-source:
   label: Open Source
   permalink: /open-source
   description: Proyectos y contribuciones open source
+
+webmcp:
+  label: WebMCP
+  permalink: /webmcp
+  description: WebMCP y herramientas expuestas por páginas web a agentes IA
+
+javascript:
+  label: JavaScript
+  permalink: /javascript
+  description: JavaScript y la plataforma web
+
+proof-of-concept:
+  label: Prueba de concepto
+  permalink: /proof-of-concept
+  description: Experimentos pequeños y pruebas de concepto

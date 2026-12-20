@@ -79,7 +79,7 @@ Soy un desarrollador apasionado por la tecnología y la creación de soluciones 
 - **10 estrellas** en proyecto tachograph-structure
 - **Múltiples contribuciones** a proyectos open source
 
-## 📫 Contacto
+## 📫 Contacto {#contact}
 
 ¿Quieres colaborar en un proyecto o simplemente charlar sobre tecnología?
 
