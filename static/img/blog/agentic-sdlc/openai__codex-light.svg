@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.4285714285714284%2C%22narrowCards%22%3A0%2C%22score%22%3A41.64%2C%22crossings%22%3A0%2C%22bends%22%3A6%2C%22length%22%3A1286.6%2C%22stretch%22%3A1.16%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22rejected%22%3A%22composition%2Fambiguous-corridor%22%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.4285714285714284%2C%22narrowCards%22%3A0%2C%22score%22%3A41.59%2C%22crossings%22%3A0%2C%22bends%22%3A6%2C%22length%22%3A1286.6%2C%22stretch%22%3A1.16%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A2.4285714285714284%2C%22narrowCards%22%3A0%2C%22score%22%3A41.59%2C%22crossings%22%3A0%2C%22bends%22%3A6%2C%22length%22%3A1286.6%2C%22stretch%22%3A1.16%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3%2C%22narrowCards%22%3A0%2C%22score%22%3A71.19%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A2980%2C%22stretch%22%3A1.5%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3%2C%22narrowCards%22%3A0%2C%22score%22%3A69.85%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A2980%2C%22stretch%22%3A1.5%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3%2C%22narrowCards%22%3A0%2C%22score%22%3A111.13%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A3994%2C%22stretch%22%3A1.98%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3%2C%22narrowCards%22%3A0%2C%22score%22%3A71.19%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A2980%2C%22stretch%22%3A1.5%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3%2C%22narrowCards%22%3A0%2C%22score%22%3A111.03%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A3773%2C%22stretch%22%3A2.19%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A8%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3%2C%22narrowCards%22%3A0%2C%22score%22%3A166.04%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A6677%2C%22stretch%22%3A3.2%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1214 1002" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 14.200s; width: 1214px; height: 1002px; min-width: 0px;" width="1214" height="1002" xmlns="http://www.w3.org/2000/svg" data-theme="light"><style>
+<svg data-layout-choice="%7B%22strategy%22%3A%22stepped-rail%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22composition%2Fambiguous-corridor%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fambiguous-corridor%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A115.21%2C%22crossings%22%3A0%2C%22bends%22%3A24%2C%22length%22%3A8656.5%2C%22stretch%22%3A1.39%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A115.21%2C%22crossings%22%3A0%2C%22bends%22%3A24%2C%22length%22%3A8656.5%2C%22stretch%22%3A1.39%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A118.03%2C%22crossings%22%3A0%2C%22bends%22%3A24%2C%22length%22%3A8873%2C%22stretch%22%3A1.88%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A12%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.357142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A104.21%2C%22crossings%22%3A0%2C%22bends%22%3A24%2C%22length%22%3A11057%2C%22stretch%22%3A2.21%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1235 1944" data-reader-fit="width-first" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 20.545s; width: 1235px; height: 1944px; min-width: 0px;" width="1235" height="1944" xmlns="http://www.w3.org/2000/svg" data-theme="light"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -561,149 +561,199 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-ripple { 
   0% { r: 2px; opacity: var(--flow-peak, 0.6); }
-  9.603%, 100% { r: 20px; opacity: 0; }
+  6.637%, 100% { r: 20px; opacity: 0; }
 }
 @keyframes archify-relay-comet-0 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.076% { opacity: var(--flow-peak, 0.9); }
-  5.378% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  7.426%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-0 { 
-  0%, 1.613% { opacity: 0; }
-  5.378% { opacity: var(--flow-peak, 0.3); }
-  16.901%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  10.794% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-1 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.536% { opacity: var(--flow-peak, 0.9); }
-  18.291% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  20.34%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-1 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  18.291% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  29.815%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.794% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.536% { opacity: var(--flow-peak, 0.9); }
-  15.34% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  17.389%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  15.34% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  26.864%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.794% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.536% { opacity: var(--flow-peak, 0.9); }
-  7.726% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.775%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-3 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.726% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  19.25%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.794% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-4 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.076% { opacity: var(--flow-peak, 0.9); }
-  5.378% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  7.426%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-4 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  5.378% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  16.901%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.794% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-5 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.076% { opacity: var(--flow-peak, 0.9); }
-  5.378% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  7.426%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-5 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  5.378% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  16.901%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.794% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-6 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.076% { opacity: var(--flow-peak, 0.9); }
-  5.378% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  7.426%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.562% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.978%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-6 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  5.378% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  16.901%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.562% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.527%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-7 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.076% { opacity: var(--flow-peak, 0.9); }
-  5.378% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  7.426%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-7 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  5.378% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  16.901%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.794% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-8 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-8 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  10.794% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-9 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-9 { 
+  0%, 3.238% { opacity: 0; }
+  10.794% { opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-10 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-10 { 
+  0%, 3.238% { opacity: 0; }
+  10.794% { opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-11 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.062% { opacity: var(--flow-peak, 0.9); }
+  10.794% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.21%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-11 { 
+  0%, 3.238% { opacity: 0; }
+  10.794% { opacity: var(--flow-peak, 0.3); }
+  18.759%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
   0% { filter: var(--ambient-node-base-filter, none); }
-  1.536%, 5.378% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  15.365% { filter: var(--ambient-node-base-filter, none); }
+  1.062%, 3.717% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  10.619% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-1 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  18.291% { filter: var(--ambient-node-base-filter, none); }
-  19.828%, 23.669% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  33.656% { filter: var(--ambient-node-base-filter, none); }
+  10.794% { filter: var(--ambient-node-base-filter, none); }
+  11.856%, 14.511% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  21.414% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-2 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  34.912% { filter: var(--ambient-node-base-filter, none); }
-  36.448%, 40.29% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  50.277% { filter: var(--ambient-node-base-filter, none); }
+  22.308% { filter: var(--ambient-node-base-filter, none); }
+  23.37%, 26.025% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  32.928% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  43.918% { filter: var(--ambient-node-base-filter, none); }
-  45.455%, 49.296% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  59.283% { filter: var(--ambient-node-base-filter, none); }
+  33.822% { filter: var(--ambient-node-base-filter, none); }
+  34.884%, 37.539% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  44.442% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-4 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  50.577% { filter: var(--ambient-node-base-filter, none); }
-  52.113%, 55.954% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  65.941% { filter: var(--ambient-node-base-filter, none); }
+  45.336% { filter: var(--ambient-node-base-filter, none); }
+  46.398%, 49.053% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  55.956% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-5 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  57.235% { filter: var(--ambient-node-base-filter, none); }
-  58.771%, 62.612% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  72.599% { filter: var(--ambient-node-base-filter, none); }
+  45.336% { filter: var(--ambient-node-base-filter, none); }
+  46.398%, 49.053% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  55.956% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-6 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  57.235% { filter: var(--ambient-node-base-filter, none); }
-  58.771%, 62.612% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  72.599% { filter: var(--ambient-node-base-filter, none); }
+  56.85% { filter: var(--ambient-node-base-filter, none); }
+  57.912%, 60.567% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  67.47% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-7 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  63.893% { filter: var(--ambient-node-base-filter, none); }
-  65.429%, 69.27% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  79.258% { filter: var(--ambient-node-base-filter, none); }
+  56.85% { filter: var(--ambient-node-base-filter, none); }
+  57.912%, 60.567% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  67.47% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-8 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  70.551% { filter: var(--ambient-node-base-filter, none); }
-  72.087%, 75.928% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  85.916% { filter: var(--ambient-node-base-filter, none); }
+  68.364% { filter: var(--ambient-node-base-filter, none); }
+  69.426%, 72.081% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  78.984% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-9 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  79.646% { filter: var(--ambient-node-base-filter, none); }
+  80.708%, 83.363% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  90.265% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
 :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
@@ -725,7 +775,7 @@ svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask:not(.c-pill) { rx: 7px; str
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
 :root, svg { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --text-heading: color-mix(in srgb, #5b6474 70%, #111827); --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: #5b6474; --mask: #ffffff; --sigil-fill-mix: 11%; --sigil-stroke-mix: 88%; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --frontend-card-fill: color-mix(in srgb, #0891b2 6%, #ffffff); --backend-card-fill: color-mix(in srgb, #059669 6%, #ffffff); --database-card-fill: color-mix(in srgb, #7c3aed 5%, #ffffff); --cloud-card-fill: color-mix(in srgb, #d97706 5%, #ffffff); --security-card-fill: color-mix(in srgb, #e11d48 5%, #ffffff); --messagebus-card-fill: color-mix(in srgb, #ea580c 6%, #ffffff); --external-card-fill: color-mix(in srgb, #64748b 6%, #ffffff); --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
-</style><rect x="0" y="0" width="1214" height="1002" fill="#f4f5f7"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="1235" height="1944" fill="#f4f5f7"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1105,15 +1155,16 @@ opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
         <title id="archify-diagram-title">Codex: how one agent turn works</title>
         <desc id="archify-diagram-description">A workflow diagram generated by Archify.
-user · User prompt — TUI / exec / app-server. Interactive TUI, non-interactive exec (ThreadEvent JSONL), or app-server clients.
-ctx · Context assembly — AGENTS.md, skills, memory. AGENTS.md from project root to cwd concatenated, byte-budgeted, skipped for untrusted projects; SKILL.md from .agents/skills.
-model · Model call — sampling request. run_turn loop calls run_sampling_request against the model API.
-pre · PreToolUse hook — may deny / amend. Also PermissionRequest, PostToolUse, PreCompact, PostCompact, Stop, SubagentStart/Stop.
-perm · Exec-policy + approval policy — Starlark rules, ask-for-approval. prefix_rule allow/prompt/forbidden from $CODEX_HOME/rules; policies untrusted, on-request, granular, never.
-sandbox · OS sandbox — Seatbelt / bwrap+seccomp / Win. Modes read-only, workspace-write, danger-full-access; network proxy.
-tool · Tool executes — orchestrator + retry. Orchestrator coordinates approval, sandbox selection and retry after sandbox denial.
-post · PostToolUse hook — then compaction check. Auto-compaction runs inline when near the context window.
-denied · Rejected / sandbox denial — returned to model or escalated. never policy returns failures to the model; sandbox denial can prompt for escalation then retry.</desc>
+user · User prompt — Interactive TUI, non-interactive codex exec (ThreadEvent JSONL events) or app-server clients.
+ctx · Context assembly — AGENTS.md files from the project root down to the working directory are concatenated within a byte budget; discovery returns nothing for an untrusted project. Skills are SKILL.md files found by the skills extension loader.
+model · Model call — run_turn loops: a sampling request goes to the model; each requested tool call is executed and its output goes back in the next sampling request. A turn ends when the model answers without a tool call. Codex itself owns this loop.
+pre · PreToolUse hook — Runs in the tool dispatcher before the handler and before any approval. A hook can block the call (the reason is returned to the model) or rewrite the tool input. Handlers are command or MCP-tool hooks declared in config; other events include PermissionRequest and PostToolUse.
+perm · Exec policy + approval policy — The orchestrator derives an approval requirement from the Starlark exec-policy rules and the approval policy (untrusted, on-request, granular, never). Skip proceeds, NeedsApproval and NeedsHumanApproval request approval, Forbidden rejects the call.
+human · Approval — The PermissionRequest hook runs first (a hook denial always wins). Otherwise the user decides, or automatic review where the session uses it. Declined, timed out or denied results come back as a rejection.
+sandbox · OS sandbox — The sandbox manager picks the platform backend (macOS Seatbelt, Linux seccomp, Windows restricted token) for the first attempt when the permission profile requires one. Modes: read-only, workspace-write, danger-full-access.
+tool · Tool runs — The first attempt runs under the selected sandbox. On a sandbox denial the orchestrator may request approval again and retry without the sandbox; under never or on-request policy it returns the denial instead.
+post · PostToolUse hook — After a tool succeeds, configured PostToolUse hooks run; their additional context is recorded for the next sampling request.
+denied · Rejected or blocked — A PreToolUse block responds to the model with the hook's reason. A Forbidden requirement, a declined approval or a sandbox denial that is not escalated returns ToolError::Rejected or the sandbox output to the model.</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -1170,18 +1221,18 @@ denied · Rejected / sandbox denial — returned to model or escalated. never po
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Swimlanes -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="24" width="1182" height="112" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="46" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="40" y="52" width="1179" height="276" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="54" y="74" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="166" width="1182" height="112" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="188" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="40" y="348" width="1179" height="140" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="54" y="370" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="308" width="1182" height="145" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="330" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="40" y="508" width="1179" height="712" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="54" y="530" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="483" width="1182" height="135" rx="10" class="c-lane" stroke-width="1"/>
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="489" width="1170" height="123" rx="8" class="c-security-group" stroke-width="1"/>
-        <text x="30" y="505" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="40" y="1240" width="1179" height="142" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="46" y="1246" width="1167" height="130" rx="8" class="c-security-group" stroke-width="1"/>
+        <text x="54" y="1262" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
 
         <!-- Phase headers -->
 
@@ -1190,173 +1241,211 @@ denied · Rejected / sandbox denial — returned to model or escalated. never po
 
 
         <!-- Edge paths -->
-        <path data-edge-from="perm" data-edge-to="denied" data-edge-label="forbidden" data-edge-key="0" data-edge-id="exit" data-edge-authored-index="7" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="534.4,437;534.4,527" d="M 534.4 437 L 534.4 527" class="a-security" data-animate="edge" style="--step: 8;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="user" data-edge-to="ctx" data-edge-label="continue" data-edge-key="1" data-edge-id="step-0" data-edge-authored-index="0" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="30,94;8,94;8,394.5;94,394.5" d="M 30 94 L 18.56 94 Q 8 94 8 104.56 L 8 382.5 Q 8 394.5 20 394.5 L 94 394.5" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="ctx" data-edge-to="model" data-edge-label="context + tools" data-edge-key="2" data-edge-id="step-1" data-edge-authored-index="1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="94,378.5;25,378.5;25,236;158,236" d="M 94 378.5 L 37 378.5 Q 25 378.5 25 366.5 L 25 248 Q 25 236 37 236 L 158 236" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="model" data-edge-to="pre" data-edge-label="tool call" data-edge-key="3" data-edge-id="step-2" data-edge-authored-index="2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="218,262;218,293;306,293;306,352" d="M 218 262 L 218 281 Q 218 293 230 293 L 294 293 Q 306 293 306 305 L 306 352" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="pre" data-edge-to="perm" data-edge-label="no block" data-edge-key="4" data-edge-id="step-3" data-edge-authored-index="3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="366,394.5;438.4,394.5" d="M 366 394.5 L 438.4 394.5" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="perm" data-edge-to="sandbox" data-edge-label="allow" data-edge-key="5" data-edge-id="step-4" data-edge-authored-index="4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="630.4,394.5;688.4,394.5" d="M 630.4 394.5 L 688.4 394.5" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="sandbox" data-edge-to="tool" data-edge-label="confined" data-edge-key="6" data-edge-id="step-5" data-edge-authored-index="5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="808.4,394.5;880.8,394.5" d="M 808.4 394.5 L 880.8 394.5" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="tool" data-edge-to="post" data-edge-label="result" data-edge-key="7" data-edge-id="step-6" data-edge-authored-index="6" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1000.8,394.5;1063.6,394.5" d="M 1000.8 394.5 L 1063.6 394.5" class="a-emphasis" data-animate="edge" style="--step: 6;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="user" data-edge-to="ctx" data-edge-label="turn loads instructions" data-edge-key="0" data-edge-id="e1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="511,136;336,136;336,592;539,592" d="M 511 136 L 348 136 Q 336 136 336 148 L 336 580 Q 336 592 348 592 L 539 592" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="ctx" data-edge-to="model" data-edge-label="instructions in the request" data-edge-key="1" data-edge-id="e2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="819,592;1129,592;1129,447;847,447" d="M 819 592 L 1117 592 Q 1129 592 1129 580 L 1129 459 Q 1129 447 1117 447 L 847 447" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="model" data-edge-to="pre" data-edge-label="tool call" data-edge-key="2" data-edge-id="e3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="847,420;1145,420;1145,702;875,702" d="M 847 420 L 1133 420 Q 1145 420 1145 432 L 1145 690 Q 1145 702 1133 702 L 875 702" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="pre" data-edge-to="perm" data-edge-label="not blocked" data-edge-key="3" data-edge-id="e4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="595,717;336,717;336,804;623,804" d="M 595 717 L 348 717 Q 336 717 336 729 L 336 792 Q 336 804 348 804 L 623 804" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="perm" data-edge-to="sandbox" data-edge-label="skip or approved" data-edge-key="4" data-edge-id="e5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="903,834;1129,834;1129,929;931,929" d="M 903 834 L 1117 834 Q 1129 834 1129 846 L 1129 917 Q 1129 929 1117 929 L 931 929" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="sandbox" data-edge-to="tool" data-edge-label="run under sandbox" data-edge-key="5" data-edge-id="e6" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="651,941;336,941;336,1056;679,1056" d="M 651 941 L 348 941 Q 336 941 336 953 L 336 1044 Q 336 1056 348 1056 L 679 1056" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="tool" data-edge-to="post" data-edge-label="result" data-edge-key="6" data-edge-id="e7" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="959,1056;1129,1056;1129,1164;987,1164" d="M 959 1056 L 1117 1056 Q 1129 1056 1129 1068 L 1129 1152 Q 1129 1164 1117 1164 L 987 1164" class="a-emphasis" data-animate="edge" style="--step: 6;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="perm" data-edge-to="human" data-edge-label="needs approval" data-edge-key="7" data-edge-id="e8" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="903,804;1161,804;1161,288;889,288" d="M 903 804 L 1149 804 Q 1161 804 1161 792 L 1161 300 Q 1161 288 1149 288 L 889 288" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="human" data-edge-to="sandbox" data-edge-label="approved" data-edge-key="8" data-edge-id="e9" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="889,261;1177,261;1177,953;931,953" d="M 889 261 L 1165 261 Q 1177 261 1177 273 L 1177 941 Q 1177 953 1165 953 L 931 953" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="pre" data-edge-to="denied" data-edge-label="hook blocks" data-edge-key="9" data-edge-id="x1" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="595,687;304,687;304,1336;609,1336" d="M 595 687 L 316 687 Q 304 687 304 699 L 304 1324 Q 304 1336 316 1336 L 609 1336" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="perm" data-edge-to="denied" data-edge-label="forbidden" data-edge-key="10" data-edge-id="x2" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="623,831;320,831;320,1312;609,1312" d="M 623 831 L 332 831 Q 320 831 320 843 L 320 1300 Q 320 1312 332 1312 L 609 1312" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="human" data-edge-to="denied" data-edge-label="declined" data-edge-key="11" data-edge-id="x3" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="889,231;1193,231;1193,1324;889,1324" d="M 889 231 L 1181 231 Q 1193 231 1193 243 L 1193 1312 Q 1193 1324 1181 1324 L 889 1324" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
 
         <!-- Nodes -->
-        <g id="node-user" data-node-id="user" data-node-detail="TUI / exec / app-server. Interactive TUI, non-interactive exec (ThreadEvent JSONL), or app-server clients." data-node-label="User prompt" tabindex="0" role="button" aria-label="Focus User prompt, Human" aria-pressed="false" data-node-kind="external" data-node-context="Human" data-node-card="" aria-description="TUI / exec / app-server. Interactive TUI, non-interactive exec (ThreadEvent JSONL), or app-server clients.">
-          <title>User prompt · Human</title>
-          <rect x="30" y="68" width="120" height="52" rx="8" class="c-mask"/>
-          <rect x="30" y="68" width="120" height="52" rx="8" class="c-external" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(37.666666666666664 88.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-user" data-node-id="user" data-node-detail="Interactive TUI, non-interactive codex exec (ThreadEvent JSONL events) or app-server clients." data-node-label="User prompt" tabindex="0" role="button" aria-label="Focus User prompt, TUI, exec JSONL, app-server, Human" aria-pressed="false" data-node-kind="external" data-node-sublabel="TUI, exec JSONL, app-server" data-node-context="Human" data-node-card="" aria-description="Interactive TUI, non-interactive codex exec (ThreadEvent JSONL events) or app-server clients.">
+          <title>User prompt · TUI, exec JSONL, app-server · Human</title>
+          <rect x="511" y="100" width="280" height="72" rx="8" class="c-mask"/>
+          <rect x="511" y="100" width="280" height="72" rx="8" class="c-external" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(520 130) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" x="55" y="98" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90">User prompt</text>
+          <text data-node-label="" x="540" y="136.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">User prompt</text>
+          <text x="540" y="151.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">TUI, exec JSONL, app-server</text>
         </g>
 
-        <g id="node-model" data-node-id="model" data-node-detail="sampling request. run_turn loop calls run_sampling_request against the model API." data-node-label="Model call" tabindex="0" role="button" aria-label="Focus Model call, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="sampling request. run_turn loop calls run_sampling_request against the model API.">
-          <title>Model call · Host harness + LLM (prompt-driven)</title>
-          <rect x="158" y="210" width="120" height="52" rx="8" class="c-mask"/>
-          <rect x="158" y="210" width="120" height="52" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(165.66666666666666 230.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-human" data-node-id="human" data-node-detail="The PermissionRequest hook runs first (a hook denial always wins). Otherwise the user decides, or automatic review where the session uses it. Declined, timed out or denied results come back as a rejection." data-node-label="Approval" tabindex="0" role="button" aria-label="Focus Approval, user, hook or automatic review, Human" aria-pressed="false" data-node-kind="external" data-node-sublabel="user, hook or automatic review" data-node-context="Human" data-node-card="" aria-description="The PermissionRequest hook runs first (a hook denial always wins). Otherwise the user decides, or automatic review where the session uses it. Declined, timed out or denied results come back as a rejection.">
+          <title>Approval · user, hook or automatic review · Human</title>
+          <rect x="609" y="208" width="280" height="100" rx="8" class="c-mask"/>
+          <rect x="609" y="208" width="280" height="100" rx="8" class="c-external" data-animate="node" style="--step: 9; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(618 252) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
+            <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
+          </g>
+          <text data-node-label="" x="638" y="258.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">Approval</text>
+          <text x="638" y="273.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">user, hook or automatic review</text>
+        </g>
+
+        <g id="node-model" data-node-id="model" data-node-detail="run_turn loops: a sampling request goes to the model; each requested tool call is executed and its output goes back in the next sampling request. A turn ends when the model answers without a tool call. Codex itself owns this loop." data-node-label="Model call" tabindex="0" role="button" aria-label="Focus Model call, run_turn loop, sampling request, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="run_turn loop, sampling request" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="run_turn loops: a sampling request goes to the model; each requested tool call is executed and its output goes back in the next sampling request. A turn ends when the model answers without a tool call. Codex itself owns this loop.">
+          <title>Model call · run_turn loop, sampling request · Host harness + LLM (prompt-driven)</title>
+          <rect x="567" y="396" width="280" height="72" rx="8" class="c-mask"/>
+          <rect x="567" y="396" width="280" height="72" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(576 426) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
           </g>
-          <text data-node-label="" x="183" y="240" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90">Model call</text>
+          <text data-node-label="" x="596" y="432.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">Model call</text>
+          <text x="596" y="447.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">run_turn loop, sampling request</text>
         </g>
 
-        <g id="node-ctx" data-node-id="ctx" data-node-detail="AGENTS.md, skills, memory. AGENTS.md from project root to cwd concatenated, byte-budgeted, skipped for untrusted projects; SKILL.md from .agents/skills." data-node-label="Context assembly" tabindex="0" role="button" aria-label="Focus Context assembly, Project code (deterministic)" aria-pressed="false" data-node-kind="backend" data-node-tag="extension point" data-node-context="Project code (deterministic)" data-node-card="" aria-description="AGENTS.md, skills, memory. AGENTS.md from project root to cwd concatenated, byte-budgeted, skipped for untrusted projects; SKILL.md from .agents/skills.">
-          <title>Context assembly · Project code (deterministic) · extension point</title>
-          <rect x="94" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="94" y="352" width="120" height="85" rx="8" class="c-backend" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(101.66666666666667 380.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-ctx" data-node-id="ctx" data-node-detail="AGENTS.md files from the project root down to the working directory are concatenated within a byte budget; discovery returns nothing for an untrusted project. Skills are SKILL.md files found by the skills extension loader." data-node-label="Context assembly" tabindex="0" role="button" aria-label="Focus Context assembly, AGENTS.md and skills, Project code (deterministic)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="AGENTS.md and skills" data-node-context="Project code (deterministic)" data-node-card="" aria-description="AGENTS.md files from the project root down to the working directory are concatenated within a byte budget; discovery returns nothing for an untrusted project. Skills are SKILL.md files found by the skills extension loader.">
+          <title>Context assembly · AGENTS.md and skills · Project code (deterministic)</title>
+          <rect x="539" y="556" width="280" height="72" rx="8" class="c-mask"/>
+          <rect x="539" y="556" width="280" height="72" rx="8" class="c-backend" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(548 586) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g></g>
-          <text data-node-label="" x="119" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="119" dy="-8.5">Context </tspan><tspan x="119" dy="17">assembly</tspan></text>
-          <text x="99" y="415" class="t-backend" font-size="8" text-anchor="start" data-card-width="110">extension point</text>
+          </g>
+          <text data-node-label="" x="568" y="592.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">Context assembly</text>
+          <text x="568" y="607.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">AGENTS.md and skills</text>
         </g>
 
-        <g id="node-pre" data-node-id="pre" data-node-detail="may deny / amend. Also PermissionRequest, PostToolUse, PreCompact, PostCompact, Stop, SubagentStart/Stop." data-node-label="PreToolUse hook" tabindex="0" role="button" aria-label="Focus PreToolUse hook, Project code (deterministic)" aria-pressed="false" data-node-kind="messagebus" data-node-tag="extension point" data-node-context="Project code (deterministic)" data-node-card="" aria-description="may deny / amend. Also PermissionRequest, PostToolUse, PreCompact, PostCompact, Stop, SubagentStart/Stop.">
-          <title>PreToolUse hook · Project code (deterministic) · extension point</title>
-          <rect x="246" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="246" y="352" width="120" height="85" rx="8" class="c-messagebus" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(253.66666666666666 380.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-pre" data-node-id="pre" data-node-detail="Runs in the tool dispatcher before the handler and before any approval. A hook can block the call (the reason is returned to the model) or rewrite the tool input. Handlers are command or MCP-tool hooks declared in config; other events include PermissionRequest and PostToolUse." data-node-label="PreToolUse hook" tabindex="0" role="button" aria-label="Focus PreToolUse hook, only if configured, can block, Project code (deterministic)" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="only if configured, can block" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Runs in the tool dispatcher before the handler and before any approval. A hook can block the call (the reason is returned to the model) or rewrite the tool input. Handlers are command or MCP-tool hooks declared in config; other events include PermissionRequest and PostToolUse.">
+          <title>PreToolUse hook · only if configured, can block · Project code (deterministic)</title>
+          <rect x="595" y="664" width="280" height="76" rx="8" class="c-mask"/>
+          <rect x="595" y="664" width="280" height="76" rx="8" class="c-messagebus" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(604 696) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/>
             <circle cx="5" cy="4.5" r="1" class="sigil-fill"/>
             <circle cx="10.5" cy="8" r="1" class="sigil-fill"/>
             <circle cx="7" cy="11.5" r="1" class="sigil-fill"/>
-          </g></g>
-          <text data-node-label="" x="271" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="271" dy="-8.5">PreToolUse </tspan><tspan x="271" dy="17">hook</tspan></text>
-          <text x="251" y="415" class="t-messagebus" font-size="8" text-anchor="start" data-card-width="110">extension point</text>
+          </g>
+          <text data-node-label="" x="624" y="702.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">PreToolUse hook</text>
+          <text x="624" y="717.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">only if configured, can block</text>
         </g>
 
-        <g id="node-perm" data-node-id="perm" data-node-detail="Starlark rules, ask-for-approval. prefix_rule allow/prompt/forbidden from $CODEX_HOME/rules; policies untrusted, on-request, granular, never." data-node-label="Exec-policy + approval policy" tabindex="0" role="button" aria-label="Focus Exec-policy + approval policy, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Starlark rules, ask-for-approval. prefix_rule allow/prompt/forbidden from $CODEX_HOME/rules; policies untrusted, on-request, granular, never.">
-          <title>Exec-policy + approval policy · Project code (deterministic) · deterministic</title>
-          <rect x="438.4" y="352" width="192" height="85" rx="8" class="c-mask"/>
-          <rect x="438.4" y="352" width="192" height="85" rx="8" class="c-security" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(446.06666666666666 380.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
-            <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g></g>
-          <text data-node-label="" x="463.4" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162"><tspan x="463.4" dy="-8.5">Exec-policy + </tspan><tspan x="463.4" dy="17">approval policy</tspan></text>
-          <text x="443.4" y="415" class="t-security" font-size="8" text-anchor="start" data-card-width="182">deterministic</text>
-        </g>
-
-        <g id="node-sandbox" data-node-id="sandbox" data-node-detail="Seatbelt / bwrap+seccomp / Win. Modes read-only, workspace-write, danger-full-access; network proxy." data-node-label="OS sandbox" tabindex="0" role="button" aria-label="Focus OS sandbox, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="Seatbelt / bwrap+seccomp / Win. Modes read-only, workspace-write, danger-full-access; network proxy.">
-          <title>OS sandbox · Project code (deterministic) · deterministic</title>
-          <rect x="688.4" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="688.4" y="352" width="120" height="85" rx="8" class="c-security" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(696.0666666666666 389.1666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-perm" data-node-id="perm" data-node-detail="The orchestrator derives an approval requirement from the Starlark exec-policy rules and the approval policy (untrusted, on-request, granular, never). Skip proceeds, NeedsApproval and NeedsHumanApproval request approval, Forbidden rejects the call." data-node-label="Exec policy + approval policy" tabindex="0" role="button" aria-label="Focus Exec policy + approval policy, Skip, ask or forbid, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="Skip, ask or forbid" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="The orchestrator derives an approval requirement from the Starlark exec-policy rules and the approval policy (untrusted, on-request, granular, never). Skip proceeds, NeedsApproval and NeedsHumanApproval request approval, Forbidden rejects the call.">
+          <title>Exec policy + approval policy · Skip, ask or forbid · Project code (deterministic) · deterministic</title>
+          <rect x="623" y="776" width="280" height="86" rx="8" class="c-mask"/>
+          <rect x="623" y="776" width="280" height="86" rx="8" class="c-security" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(632 813) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="713.4" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90">OS sandbox</text>
-          <text x="713.4" y="406.5" class="t-security" font-size="8" text-anchor="start" data-card-width="90">deterministic</text>
+          <text data-node-label="" x="652" y="812" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">Exec policy + approval policy</text>
+          <text x="652" y="827" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">Skip, ask or forbid</text>
+          <text x="652" y="842" class="t-security" font-size="8" text-anchor="start" data-card-width="245">deterministic</text>
         </g>
 
-        <g id="node-tool" data-node-id="tool" data-node-detail="orchestrator + retry. Orchestrator coordinates approval, sandbox selection and retry after sandbox denial." data-node-label="Tool executes" tabindex="0" role="button" aria-label="Focus Tool executes, Project code (deterministic)" aria-pressed="false" data-node-kind="backend" data-node-context="Project code (deterministic)" data-node-card="" aria-description="orchestrator + retry. Orchestrator coordinates approval, sandbox selection and retry after sandbox denial.">
-          <title>Tool executes · Project code (deterministic)</title>
-          <rect x="880.8" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="880.8" y="352" width="120" height="85" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(888.4666666666666 389.1666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-sandbox" data-node-id="sandbox" data-node-detail="The sandbox manager picks the platform backend (macOS Seatbelt, Linux seccomp, Windows restricted token) for the first attempt when the permission profile requires one. Modes: read-only, workspace-write, danger-full-access." data-node-label="OS sandbox" tabindex="0" role="button" aria-label="Focus OS sandbox, Seatbelt, seccomp, Windows token, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="Seatbelt, seccomp, Windows token" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="The sandbox manager picks the platform backend (macOS Seatbelt, Linux seccomp, Windows restricted token) for the first attempt when the permission profile requires one. Modes: read-only, workspace-write, danger-full-access.">
+          <title>OS sandbox · Seatbelt, seccomp, Windows token · Project code (deterministic) · deterministic</title>
+          <rect x="651" y="898" width="280" height="86" rx="8" class="c-mask"/>
+          <rect x="651" y="898" width="280" height="86" rx="8" class="c-security" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(660 935) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" x="680" y="934" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">OS sandbox</text>
+          <text x="680" y="949" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">Seatbelt, seccomp, Windows token</text>
+          <text x="680" y="964" class="t-security" font-size="8" text-anchor="start" data-card-width="245">deterministic</text>
+        </g>
+
+        <g id="node-tool" data-node-id="tool" data-node-detail="The first attempt runs under the selected sandbox. On a sandbox denial the orchestrator may request approval again and retry without the sandbox; under never or on-request policy it returns the denial instead." data-node-label="Tool runs" tabindex="0" role="button" aria-label="Focus Tool runs, retry unsandboxed after denial, Project code (deterministic)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="retry unsandboxed after denial" data-node-context="Project code (deterministic)" data-node-card="" aria-description="The first attempt runs under the selected sandbox. On a sandbox denial the orchestrator may request approval again and retry without the sandbox; under never or on-request policy it returns the denial instead.">
+          <title>Tool runs · retry unsandboxed after denial · Project code (deterministic)</title>
+          <rect x="679" y="1020" width="280" height="72" rx="8" class="c-mask"/>
+          <rect x="679" y="1020" width="280" height="72" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(688 1050) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" x="905.8" y="398.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="905.8" dy="-8.5">Tool </tspan><tspan x="905.8" dy="17">executes</tspan></text>
+          <text data-node-label="" x="708" y="1056.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">Tool runs</text>
+          <text x="708" y="1071.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">retry unsandboxed after denial</text>
         </g>
 
-        <g id="node-post" data-node-id="post" data-node-detail="then compaction check. Auto-compaction runs inline when near the context window." data-node-label="PostToolUse hook" tabindex="0" role="button" aria-label="Focus PostToolUse hook, Project code (deterministic)" aria-pressed="false" data-node-kind="messagebus" data-node-tag="extension point" data-node-context="Project code (deterministic)" data-node-card="" aria-description="then compaction check. Auto-compaction runs inline when near the context window.">
-          <title>PostToolUse hook · Project code (deterministic) · extension point</title>
-          <rect x="1063.6" y="352" width="120" height="85" rx="8" class="c-mask"/>
-          <rect x="1063.6" y="352" width="120" height="85" rx="8" class="c-messagebus" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
-          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(1071.2666666666667 380.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-post" data-node-id="post" data-node-detail="After a tool succeeds, configured PostToolUse hooks run; their additional context is recorded for the next sampling request." data-node-label="PostToolUse hook" tabindex="0" role="button" aria-label="Focus PostToolUse hook, output and hook feedback to model, Project code (deterministic)" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="output and hook feedback to model" data-node-context="Project code (deterministic)" data-node-card="" aria-description="After a tool succeeds, configured PostToolUse hooks run; their additional context is recorded for the next sampling request.">
+          <title>PostToolUse hook · output and hook feedback to model · Project code (deterministic)</title>
+          <rect x="707" y="1128" width="280" height="72" rx="8" class="c-mask"/>
+          <rect x="707" y="1128" width="280" height="72" rx="8" class="c-messagebus" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-9;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(716 1158) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/>
             <circle cx="5" cy="4.5" r="1" class="sigil-fill"/>
             <circle cx="10.5" cy="8" r="1" class="sigil-fill"/>
             <circle cx="7" cy="11.5" r="1" class="sigil-fill"/>
-          </g></g>
-          <text data-node-label="" x="1088.6" y="390" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="90"><tspan x="1088.6" dy="-8.5">PostToolUse </tspan><tspan x="1088.6" dy="17">hook</tspan></text>
-          <text x="1068.6" y="415" class="t-messagebus" font-size="8" text-anchor="start" data-card-width="110">extension point</text>
+          </g>
+          <text data-node-label="" x="736" y="1164.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">PostToolUse hook</text>
+          <text x="736" y="1179.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">output and hook feedback to model</text>
         </g>
 
-        <g id="node-denied" data-node-id="denied" data-node-detail="returned to model or escalated. never policy returns failures to the model; sandbox denial can prompt for escalation then retry." data-node-label="Rejected / sandbox denial" tabindex="0" role="button" aria-label="Focus Rejected / sandbox denial, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-context="Gates &amp; failures" data-node-card="" aria-description="returned to model or escalated. never policy returns failures to the model; sandbox denial can prompt for escalation then retry.">
-          <title>Rejected / sandbox denial · Gates &amp; failures</title>
-          <rect x="438.4" y="527" width="192" height="69" rx="8" class="c-mask"/>
-          <rect x="438.4" y="527" width="192" height="69" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(446.06666666666666 556.1666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-denied" data-node-id="denied" data-node-detail="A PreToolUse block responds to the model with the hook's reason. A Forbidden requirement, a declined approval or a sandbox denial that is not escalated returns ToolError::Rejected or the sandbox output to the model." data-node-label="Rejected or blocked" tabindex="0" role="button" aria-label="Focus Rejected or blocked, reason goes back to the model, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-sublabel="reason goes back to the model" data-node-context="Gates &amp; failures" data-node-card="" aria-description="A PreToolUse block responds to the model with the hook's reason. A Forbidden requirement, a declined approval or a sandbox denial that is not escalated returns ToolError::Rejected or the sandbox output to the model.">
+          <title>Rejected or blocked · reason goes back to the model · Gates &amp; failures</title>
+          <rect x="609" y="1288" width="280" height="72" rx="8" class="c-mask"/>
+          <rect x="609" y="1288" width="280" height="72" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(618 1318) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="463.4" y="565.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162"><tspan x="463.4" dy="-8.5">Rejected / </tspan><tspan x="463.4" dy="17">sandbox denial</tspan></text>
+          <text data-node-label="" x="638" y="1324.5" class="t-primary" font-size="11" font-weight="600" text-anchor="start" data-card-width="245">Rejected or blocked</text>
+          <text x="638" y="1339.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="245">reason goes back to the model</text>
         </g>
 
         <!-- Edge labels -->
-        <g data-edge-from="perm" data-edge-to="denied" data-edge-label="forbidden" data-edge-key="0" data-edge-id="exit" data-edge-authored-index="7">
-          <rect x="542.4" y="461" width="53.199999999999996" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
-          <text x="569" y="471" class="t-edge-security" font-size="8" text-anchor="middle">forbidden</text>
+        <g data-edge-from="user" data-edge-to="ctx" data-edge-label="turn loads instructions" data-edge-key="0" data-edge-id="e1">
+          <rect x="362" y="129" width="129" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="426.5" y="139" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="426.5" dy="0">turn loads instructions</tspan></text>
         </g>
-        <g data-edge-from="user" data-edge-to="ctx" data-edge-label="continue" data-edge-key="1" data-edge-id="step-0" data-edge-authored-index="0">
-          <rect x="16.000000000000004" y="144" width="48.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="40.2" y="154" class="t-edge-emphasis" font-size="8" text-anchor="middle">continue</text>
+        <g data-edge-from="ctx" data-edge-to="model" data-edge-label="instructions in the request" data-edge-key="1" data-edge-id="e2">
+          <rect x="839" y="579.5" width="96" height="25" rx="12.5" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
+          <text x="887" y="595" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="887" dy="-5.5">instructions </tspan><tspan x="887" dy="11">in the request</tspan></text>
         </g>
-        <g data-edge-from="ctx" data-edge-to="model" data-edge-label="context + tools" data-edge-key="2" data-edge-id="step-1" data-edge-authored-index="1">
-          <rect x="50.5" y="216" width="82" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="91.5" y="226" class="t-edge-emphasis" font-size="8" text-anchor="middle">context + tools</text>
+        <g data-edge-from="model" data-edge-to="pre" data-edge-label="tool call" data-edge-key="2" data-edge-id="e3">
+          <rect x="867" y="413" width="62" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="898" y="423" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="898" dy="0">tool call</tspan></text>
         </g>
-        <g data-edge-from="model" data-edge-to="pre" data-edge-label="tool call" data-edge-key="3" data-edge-id="step-2" data-edge-authored-index="2">
-          <rect x="235.4" y="286" width="53.199999999999996" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="262" y="296" class="t-edge-emphasis" font-size="8" text-anchor="middle">tool call</text>
+        <g data-edge-from="pre" data-edge-to="perm" data-edge-label="not blocked" data-edge-key="3" data-edge-id="e4">
+          <rect x="504" y="710" width="71" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="539.5" y="720" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="539.5" dy="0">not blocked</tspan></text>
         </g>
-        <g data-edge-from="pre" data-edge-to="perm" data-edge-label="no block" data-edge-key="4" data-edge-id="step-3" data-edge-authored-index="3">
-          <rect x="378" y="374.5" width="48.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="402.2" y="384.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">no block</text>
+        <g data-edge-from="perm" data-edge-to="sandbox" data-edge-label="skip or approved" data-edge-key="4" data-edge-id="e5">
+          <rect x="923" y="827" width="95" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="970.5" y="837" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="970.5" dy="0">skip or approved</tspan></text>
         </g>
-        <g data-edge-from="perm" data-edge-to="sandbox" data-edge-label="allow" data-edge-key="5" data-edge-id="step-4" data-edge-authored-index="4">
-          <rect x="642.4" y="374.5" width="34" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="659.4" y="384.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">allow</text>
+        <g data-edge-from="sandbox" data-edge-to="tool" data-edge-label="run under sandbox" data-edge-key="5" data-edge-id="e6">
+          <rect x="531" y="934" width="100" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="581" y="944" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="581" dy="0">run under sandbox</tspan></text>
         </g>
-        <g data-edge-from="sandbox" data-edge-to="tool" data-edge-label="confined" data-edge-key="6" data-edge-id="step-5" data-edge-authored-index="5">
-          <rect x="820.3999999999999" y="374.5" width="48.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="844.5999999999999" y="384.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">confined</text>
+        <g data-edge-from="tool" data-edge-to="post" data-edge-label="result" data-edge-key="6" data-edge-id="e7">
+          <rect x="979" y="1049" width="47" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="1002.5" y="1059" class="t-edge-emphasis" font-size="8" text-anchor="middle"><tspan x="1002.5" dy="0">result</tspan></text>
         </g>
-        <g data-edge-from="tool" data-edge-to="post" data-edge-label="result" data-edge-key="7" data-edge-id="step-6" data-edge-authored-index="6">
-          <rect x="1012.7999999999998" y="374.5" width="38.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="1032.1999999999998" y="384.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">result</text>
+        <g data-edge-from="perm" data-edge-to="human" data-edge-label="needs approval" data-edge-key="7" data-edge-id="e8">
+          <rect x="923" y="797" width="86" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="966" y="807" class="t-muted" font-size="8" text-anchor="middle"><tspan x="966" dy="0">needs approval</tspan></text>
+        </g>
+        <g data-edge-from="human" data-edge-to="sandbox" data-edge-label="approved" data-edge-key="8" data-edge-id="e9">
+          <rect x="909" y="254" width="57" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="937.5" y="264" class="t-muted" font-size="8" text-anchor="middle"><tspan x="937.5" dy="0">approved</tspan></text>
+        </g>
+        <g data-edge-from="pre" data-edge-to="denied" data-edge-label="hook blocks" data-edge-key="9" data-edge-id="x1">
+          <rect x="504" y="680" width="71" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="539.5" y="690" class="t-edge-security" font-size="8" text-anchor="middle"><tspan x="539.5" dy="0">hook blocks</tspan></text>
+        </g>
+        <g data-edge-from="perm" data-edge-to="denied" data-edge-label="forbidden" data-edge-key="10" data-edge-id="x2">
+          <rect x="541" y="824" width="62" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="572" y="834" class="t-edge-security" font-size="8" text-anchor="middle"><tspan x="572" dy="0">forbidden</tspan></text>
+        </g>
+        <g data-edge-from="human" data-edge-to="denied" data-edge-label="declined" data-edge-key="11" data-edge-id="x3">
+          <rect x="909" y="224" width="57" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="937.5" y="234" class="t-edge-security" font-size="8" text-anchor="middle"><tspan x="937.5" dy="0">declined</tspan></text>
         </g>
 
         <!-- Legend -->
         <g data-legend="">
-          <text x="20" y="642" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="662" data-legend-width="67">
-            <rect x="20" y="654" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
-            <text x="42" y="662" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
+          <text x="20" y="1406" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="1426" data-legend-width="67">
+            <rect x="20" y="1418" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
+            <text x="42" y="1426" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-x="94" data-legend-baseline="662" data-legend-width="99">
-            <rect x="94" y="654" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
-            <text x="116" y="662" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
+          <g data-legend-semantic-kind="security" data-legend-x="94" data-legend-baseline="1426" data-legend-width="99">
+            <rect x="94" y="1418" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
+            <text x="116" y="1426" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
           </g>
-          <g data-legend-semantic-kind="messagebus" data-legend-x="200" data-legend-baseline="662" data-legend-width="109">
-            <rect x="200" y="654" width="14" height="9" rx="2" class="c-messagebus" stroke-width="1"/>
-            <text x="222" y="662" class="t-muted" font-size="7.5" font-weight="500">Event / action</text>
+          <g data-legend-semantic-kind="messagebus" data-legend-x="200" data-legend-baseline="1426" data-legend-width="109">
+            <rect x="200" y="1418" width="14" height="9" rx="2" class="c-messagebus" stroke-width="1"/>
+            <text x="222" y="1426" class="t-muted" font-size="7.5" font-weight="500">Event / action</text>
           </g>
-          <g data-legend-semantic-kind="external" data-legend-x="316" data-legend-baseline="662" data-legend-width="113">
-            <rect x="316" y="654" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
-            <text x="338" y="662" class="t-muted" font-size="7.5" font-weight="500">External system</text>
+          <g data-legend-semantic-kind="external" data-legend-x="316" data-legend-baseline="1426" data-legend-width="113">
+            <rect x="316" y="1418" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
+            <text x="338" y="1426" class="t-muted" font-size="7.5" font-weight="500">External system</text>
           </g>
         </g>
-      <text x="16" y="713" style="white-space: pre; font-size: 13px; fill: var(--text);">1. user — User prompt — TUI / exec / app-server. Interactive TUI, non-interactive exec (ThreadEvent JSONL), or app-server clients.</text><text x="16" y="740" style="white-space: pre; font-size: 13px; fill: var(--text);">2. model — Model call — sampling request. run_turn loop calls run_sampling_request against the model API.</text><text x="16" y="767" style="white-space: pre; font-size: 13px; fill: var(--text);">3. ctx — Context assembly — AGENTS.md, skills, memory. AGENTS.md from project root to cwd concatenated, byte-budgeted, skipped for untrusted projects;</text><text x="16" y="786" style="white-space: pre; font-size: 13px; fill: var(--text);"> SKILL.md from .agents/skills.</text><text x="16" y="813" style="white-space: pre; font-size: 13px; fill: var(--text);">4. pre — PreToolUse hook — may deny / amend. Also PermissionRequest, PostToolUse, PreCompact, PostCompact, Stop, SubagentStart/Stop.</text><text x="16" y="840" style="white-space: pre; font-size: 13px; fill: var(--text);">5. perm — Exec-policy + approval policy — Starlark rules, ask-for-approval. prefix_rule allow/prompt/forbidden from $CODEX_HOME/rules; policies untrus</text><text x="16" y="859" style="white-space: pre; font-size: 13px; fill: var(--text);">ted, on-request, granular, never.</text><text x="16" y="886" style="white-space: pre; font-size: 13px; fill: var(--text);">6. sandbox — OS sandbox — Seatbelt / bwrap+seccomp / Win. Modes read-only, workspace-write, danger-full-access; network proxy.</text><text x="16" y="913" style="white-space: pre; font-size: 13px; fill: var(--text);">7. tool — Tool executes — orchestrator + retry. Orchestrator coordinates approval, sandbox selection and retry after sandbox denial.</text><text x="16" y="940" style="white-space: pre; font-size: 13px; fill: var(--text);">8. post — PostToolUse hook — then compaction check. Auto-compaction runs inline when near the context window.</text><text x="16" y="967" style="white-space: pre; font-size: 13px; fill: var(--text);">9. denied — Rejected / sandbox denial — returned to model or escalated. never policy returns failures to the model; sandbox denial can prompt for esca</text><text x="16" y="986" style="white-space: pre; font-size: 13px; fill: var(--text);">lation then retry.</text></svg>
+      <text x="16" y="1533" style="white-space: pre; font-size: 13px; fill: var(--text);">1. user — User prompt — Interactive TUI, non-interactive codex exec (ThreadEvent JSONL events) or app-server clients.</text><text x="16" y="1560" style="white-space: pre; font-size: 13px; fill: var(--text);">2. human — Approval — The PermissionRequest hook runs first (a hook denial always wins). Otherwise the user decides, or automatic review where the sessio</text><text x="16" y="1579" style="white-space: pre; font-size: 13px; fill: var(--text);">n uses it. Declined, timed out or denied results come back as a rejection.</text><text x="16" y="1606" style="white-space: pre; font-size: 13px; fill: var(--text);">3. model — Model call — run_turn loops: a sampling request goes to the model; each requested tool call is executed and its output goes back in the next s</text><text x="16" y="1625" style="white-space: pre; font-size: 13px; fill: var(--text);">ampling request. A turn ends when the model answers without a tool call. Codex itself owns this loop.</text><text x="16" y="1652" style="white-space: pre; font-size: 13px; fill: var(--text);">4. ctx — Context assembly — AGENTS.md files from the project root down to the working directory are concatenated within a byte budget; discovery returns </text><text x="16" y="1671" style="white-space: pre; font-size: 13px; fill: var(--text);">nothing for an untrusted project. Skills are SKILL.md files found by the skills extension loader.</text><text x="16" y="1698" style="white-space: pre; font-size: 13px; fill: var(--text);">5. pre — PreToolUse hook — Runs in the tool dispatcher before the handler and before any approval. A hook can block the call (the reason is returned to t</text><text x="16" y="1717" style="white-space: pre; font-size: 13px; fill: var(--text);">he model) or rewrite the tool input. Handlers are command or MCP-tool hooks declared in config; other events include PermissionRequest and PostToolUse.</text><text x="16" y="1744" style="white-space: pre; font-size: 13px; fill: var(--text);">6. perm — Exec policy + approval policy — The orchestrator derives an approval requirement from the Starlark exec-policy rules and the approval policy (u</text><text x="16" y="1763" style="white-space: pre; font-size: 13px; fill: var(--text);">ntrusted, on-request, granular, never). Skip proceeds, NeedsApproval and NeedsHumanApproval request approval, Forbidden rejects the call.</text><text x="16" y="1790" style="white-space: pre; font-size: 13px; fill: var(--text);">7. sandbox — OS sandbox — The sandbox manager picks the platform backend (macOS Seatbelt, Linux seccomp, Windows restricted token) for the first attempt </text><text x="16" y="1809" style="white-space: pre; font-size: 13px; fill: var(--text);">when the permission profile requires one. Modes: read-only, workspace-write, danger-full-access.</text><text x="16" y="1836" style="white-space: pre; font-size: 13px; fill: var(--text);">8. tool — Tool runs — The first attempt runs under the selected sandbox. On a sandbox denial the orchestrator may request approval again and retry withou</text><text x="16" y="1855" style="white-space: pre; font-size: 13px; fill: var(--text);">t the sandbox; under never or on-request policy it returns the denial instead.</text><text x="16" y="1882" style="white-space: pre; font-size: 13px; fill: var(--text);">9. post — PostToolUse hook — After a tool succeeds, configured PostToolUse hooks run; their additional context is recorded for the next sampling request.</text><text x="16" y="1909" style="white-space: pre; font-size: 13px; fill: var(--text);">10. denied — Rejected or blocked — A PreToolUse block responds to the model with the hook's reason. A Forbidden requirement, a declined approval or a san</text><text x="16" y="1928" style="white-space: pre; font-size: 13px; fill: var(--text);">dbox denial that is not escalated returns ToolError::Rejected or the sandbox output to the model.</text></svg>

@@ -32,12 +32,12 @@ These are responsibilities. One product can cover several of them. Symphony disp
 
 | Host | Instructions and skills | Intercept a call | Execution and state |
 |---|---|---|---|
-| Claude Code | Instruction files and skills, with AGENTS.md support through documented compatibility surfaces | Command hooks and other handlers | Permission rules, optional shell sandbox, session transcripts |
+| Claude Code | CLAUDE.md files and skills; AGENTS.md is read when there is no CLAUDE.md | Command hooks and other handlers | Permission rules, optional shell sandbox, session transcripts |
 | Codex | AGENTS.md, overrides and skills | Executable and MCP hook handlers | Command approval policy, OS sandbox and persisted rollouts |
 | OpenCode | Instruction discovery and skills | In-process plugin hooks and managed permission policy | Client/server sessions and SQLite state |
 | Pi | Project context and skills | TypeScript extensions, including tool call events that can block execution | JSONL session tree and trust controls for project resources |
 
-The most portable starting point is a repository instruction file and a skill. A shell-command hook is a different contract from an in-process extension. For example, rsc-harness can install blocking Claude hooks for some review rules. Carrying the corresponding prompt to another host preserves the written rule. Equivalent enforcement requires an adapter that can interrupt the action.
+The most portable starting point is a repository instruction file and a skill. A shell-command hook is a different contract from an in-process extension. For example, rsc-harness can install blocking Claude hooks for some branch and review rules. Carrying the corresponding prompt to another host preserves the written rule. Equivalent enforcement requires an adapter that can interrupt the action.
 
 ## Project inventory
 
@@ -78,7 +78,7 @@ R = repository evidence, including templates and scripts. D = external documenta
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Superpowers | P | R | P | R | P | R | R | R |
 | OpenCode | — | — | P | — | — | P | R | P |
-| Claude Code | — | — | P | — | — | P | R | P |
+| Claude Code | — | — | P | — | — | P | D | P |
 | Spec Kit | P | R | R | R | P | R | R | P |
 | Codex CLI | — | — | P | — | — | P | R | P |
 | Pi | — | — | — | — | — | P | R | P |
@@ -87,7 +87,7 @@ R = repository evidence, including templates and scripts. D = external documenta
 | OpenSpec | P | R | P | R | R | R | P | P |
 | BMAD Method | R | R | R | R | R | R | R | P |
 | Task Master | P | P | R | P | — | R | P | P |
-| Symphony | P | — | D | P | — | D | R | D |
+| Symphony | P | — | P | P | — | R | R | R |
 | SWE-agent | — | — | P | — | — | — | R | P |
 | gentle-ai | — | P | P | P | — | P | P | P |
 | AI-DLC Workflows | R | R | R | R | R | R | R | R |
@@ -111,9 +111,9 @@ R = repository evidence, including templates and scripts. D = external documenta
 | Archify | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | OpenHands Canvas | P | P | P | P | P | P | P | — |
 | OpenSpec | P | — | P | — | — | — | R | P |
-| BMAD Method | R | — | P | — | — | — | P | R |
+| BMAD Method | R | P | P | P | — | — | P | R |
 | Task Master | P | — | P | — | P | — | P | P |
-| Symphony | D | P | P | — | R | P | P | D |
+| Symphony | R | P | P | — | R | P | P | P |
 | SWE-agent | P | P | — | — | P | — | — | P |
 | gentle-ai | R | P | P | — | P | — | P | P |
 | AI-DLC Workflows | R | P | R | R | R | R | P | R |
@@ -130,27 +130,27 @@ R = repository evidence, including templates and scripts. D = external documenta
 
 ## The controls I could trace
 
-**Code can enforce a narrow contract.** OpenSpec can check and apply structured deltas. Spec Kit has both generated prompts and a separate workflow engine with review steps. PDD Kit tracks evidence and trust around formal claims. OneHill's intake gate can stop a PR before the review workflow starts. Task Master validates structured output and supports TDD phase checks in its autopilot path. These controls have a trigger and an observable outcome.
+**Code can enforce a narrow contract.** OpenSpec checks structured deltas in code, and its archive CLI can apply them; its agent skill merges them itself and then validates. Spec Kit has both generated prompts and a separate workflow engine with review steps. PDD Kit tracks evidence and trust around formal claims. OneHill's intake gate can keep a PR away from the model review: the review job runs only when intake passed. Task Master checks AI-generated tasks against a schema and rejects dependency cycles; its autopilot adds RED/GREEN phase guards, although they rely on test counts the agent reports. These controls have a trigger and an observable outcome.
 
-**The model still does the interpretive work.** A required checklist in a skill shapes behaviour. It gains an enforcement point when a hook, workflow engine, CI job or other caller checks the artefact and blocks the next action. With AI-DLC, the engine decides the next directive. The host agent still interprets requirements and writes the actual content. gentle-ai similarly puts task sizing in ODD instructions and the review transaction in Go.
+**The model still does the interpretive work.** A required checklist in a skill shapes behaviour. It gains an enforcement point when a hook, workflow engine, CI job or other caller checks the artefact and blocks the next action. With AI-DLC, the engine decides the next directive. The host agent still interprets requirements and writes the actual content. gentle-ai similarly leaves ODD, task sizing included, in the instructions and puts the risk assessment and the review transaction in Go. On Pi, gentle-shell also checks subagent launches in code.
 
 **An accepted transition answers a bounded question.** A passing delta validator says a change conforms to the rules it checks. A successful proof applies to the stated property and assumptions. A recorded approval says somebody or something was authorised to approve. Production behaviour needs evidence from the environment, too.
 
 ## How the projects work
 
-Each schematic follows one route. Open the interactive viewer to inspect node details, the gate and its source when the code is public. The figures use the same language as the cited code (English). The descriptions and captions are available in both languages.
+Each schematic follows one main route, with its gates and failure paths. Open the interactive viewer to inspect node details, the gate and its source when the code is public. The figures use the same language as the cited code (English). The descriptions and captions are available in both languages.
 
 ### Superpowers {#obra-superpowers}
 
-A SessionStart bootstrap loads a design-first workflow with planner, implementer and review roles.
+A SessionStart hook injects a skill-use rule; skills then drive a design-first flow with planning, implementer and review roles.
 
-[Repository at `522986d`](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) · [`hooks/hooks.json:3`](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/hooks/hooks.json#L3) · [`hooks/session-start:139`](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/hooks/session-start#L139)
+[Repository at `522986d`](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) · [`skills/brainstorming/SKILL.md:306`](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md#L306) · [`skills/subagent-driven-development/SKILL.md:260`](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md#L260)
 
 <details>
 <summary>See how it works</summary>
 
 <ThemedImage
-  alt={"A SessionStart bootstrap loads a design-first workflow with planner, implementer and review roles."}
+  alt={"A SessionStart hook injects a skill-use rule; skills then drive a design-first flow with planning, implementer and review roles."}
   sources={{light: '/img/blog/agentic-sdlc/obra__superpowers-light.svg', dark: '/img/blog/agentic-sdlc/obra__superpowers-dark.svg'}}
   loading="lazy"
 />
@@ -163,7 +163,7 @@ A SessionStart bootstrap loads a design-first workflow with planner, implementer
 
 A server session discovers context and routes model tool calls through permissions and plugin hooks.
 
-[Repository at `bea60a0`](https://github.com/anomalyco/opencode/tree/bea60a0482d7a60968aba25d439bf92b5adc5eb3) · [`packages/core/src/instruction-discovery.ts:129`](https://github.com/anomalyco/opencode/blob/bea60a0482d7a60968aba25d439bf92b5adc5eb3/packages/core/src/instruction-discovery.ts#L129) · [`packages/core/src/config/plugin/skill.ts:286`](https://github.com/anomalyco/opencode/blob/bea60a0482d7a60968aba25d439bf92b5adc5eb3/packages/core/src/config/plugin/skill.ts#L286)
+[Repository at `bea60a0`](https://github.com/anomalyco/opencode/tree/bea60a0482d7a60968aba25d439bf92b5adc5eb3) · [`packages/core/src/permission.ts:254`](https://github.com/anomalyco/opencode/blob/bea60a0482d7a60968aba25d439bf92b5adc5eb3/packages/core/src/permission.ts#L254) · [`packages/core/src/tool/plugin/shell.ts:503`](https://github.com/anomalyco/opencode/blob/bea60a0482d7a60968aba25d439bf92b5adc5eb3/packages/core/src/tool/plugin/shell.ts#L503)
 
 <details>
 <summary>See how it works</summary>
@@ -182,7 +182,7 @@ A server session discovers context and routes model tool calls through permissio
 
 The documented lifecycle exposes hook decisions, permissions and tool execution. The loop source is closed.
 
-[Repository at `2e0468c`](https://github.com/anthropics/claude-code/tree/2e0468c387578a14e6f5facb759beb661cccb7cb) · [Workflow documentation](https://code.claude.com/docs/en/hooks)
+[Repository at `2e0468c`](https://github.com/anthropics/claude-code/tree/2e0468c387578a14e6f5facb759beb661cccb7cb) · [`examples/settings/settings-strict.json:3`](https://github.com/anthropics/claude-code/blob/2e0468c387578a14e6f5facb759beb661cccb7cb/examples/settings/settings-strict.json#L3) · [`examples/settings/settings-bash-sandbox.json:4`](https://github.com/anthropics/claude-code/blob/2e0468c387578a14e6f5facb759beb661cccb7cb/examples/settings/settings-bash-sandbox.json#L4) · [Workflow documentation](https://code.claude.com/docs/en/hooks)
 
 <details>
 <summary>See how it works</summary>
@@ -201,7 +201,7 @@ The documented lifecycle exposes hook decisions, permissions and tool execution.
 
 Generated skills organise specs and tasks, while a separate runner can persist workflow state and enforce review steps.
 
-[Repository at `ef49c03`](https://github.com/github/spec-kit/tree/ef49c03881f773da55019f50bc41156a6334ec43) · [`templates/commands/implement.md:149`](https://github.com/github/spec-kit/blob/ef49c03881f773da55019f50bc41156a6334ec43/templates/commands/implement.md#L149) · [`scripts/bash/check-prerequisites.sh:139`](https://github.com/github/spec-kit/blob/ef49c03881f773da55019f50bc41156a6334ec43/scripts/bash/check-prerequisites.sh#L139)
+[Repository at `ef49c03`](https://github.com/github/spec-kit/tree/ef49c03881f773da55019f50bc41156a6334ec43) · [`templates/commands/implement.md:4`](https://github.com/github/spec-kit/blob/ef49c03881f773da55019f50bc41156a6334ec43/templates/commands/implement.md#L4) · [`scripts/bash/check-prerequisites.sh:139`](https://github.com/github/spec-kit/blob/ef49c03881f773da55019f50bc41156a6334ec43/scripts/bash/check-prerequisites.sh#L139)
 
 <details>
 <summary>See how it works</summary>
@@ -220,7 +220,7 @@ Generated skills organise specs and tasks, while a separate runner can persist w
 
 The turn loop routes tool calls through hook decisions, command policy and sandboxing.
 
-[Repository at `ad29dc1`](https://github.com/openai/codex/tree/ad29dc197acc3e38c27f01969b6826214825e188) · [`codex-rs/core/src/agents_md.rs:74`](https://github.com/openai/codex/blob/ad29dc197acc3e38c27f01969b6826214825e188/codex-rs/core/src/agents_md.rs#L74) · [`codex-rs/ext/skills/src/loader/mod.rs:22`](https://github.com/openai/codex/blob/ad29dc197acc3e38c27f01969b6826214825e188/codex-rs/ext/skills/src/loader/mod.rs#L22)
+[Repository at `ad29dc1`](https://github.com/openai/codex/tree/ad29dc197acc3e38c27f01969b6826214825e188) · [`codex-rs/core/src/exec_policy.rs:423`](https://github.com/openai/codex/blob/ad29dc197acc3e38c27f01969b6826214825e188/codex-rs/core/src/exec_policy.rs#L423) · [`codex-rs/core/src/tools/orchestrator.rs:186`](https://github.com/openai/codex/blob/ad29dc197acc3e38c27f01969b6826214825e188/codex-rs/core/src/tools/orchestrator.rs#L186)
 
 <details>
 <summary>See how it works</summary>
@@ -239,7 +239,7 @@ The turn loop routes tool calls through hook decisions, command policy and sandb
 
 Extensions can intercept a tool call. Sessions are persisted as a JSONL tree.
 
-[Repository at `6ee9ee0`](https://github.com/earendil-works/pi/tree/6ee9ee033da79cef055c6503102a4eede4e85c08) · [`packages/coding-agent/src/core/resource-loader.ts:215`](https://github.com/earendil-works/pi/blob/6ee9ee033da79cef055c6503102a4eede4e85c08/packages/coding-agent/src/core/resource-loader.ts#L215) · [`packages/coding-agent/src/core/skills.ts:195`](https://github.com/earendil-works/pi/blob/6ee9ee033da79cef055c6503102a4eede4e85c08/packages/coding-agent/src/core/skills.ts#L195)
+[Repository at `6ee9ee0`](https://github.com/earendil-works/pi/tree/6ee9ee033da79cef055c6503102a4eede4e85c08) · [`packages/coding-agent/src/core/agent-session.ts:774`](https://github.com/earendil-works/pi/blob/6ee9ee033da79cef055c6503102a4eede4e85c08/packages/coding-agent/src/core/agent-session.ts#L774) · [`packages/agent/src/agent-loop.ts:737`](https://github.com/earendil-works/pi/blob/6ee9ee033da79cef055c6503102a4eede4e85c08/packages/agent/src/agent-loop.ts#L737)
 
 <details>
 <summary>See how it works</summary>
@@ -256,15 +256,15 @@ Extensions can intercept a tool call. Sessions are persisted as a JSONL tree.
 
 ### Archify {#tt-a1i-archify}
 
-Finalization validates the candidate, delivers HTML, checks provenance and opens it in a real browser.
+Finalization renders the candidate with validation, strictly checks the HTML and its provenance, inspects it in headless Chrome, and stops at the first failing gate.
 
-[Repository at `fdca69d`](https://github.com/tt-a1i/archify/tree/fdca69ddb12499a0f1c9264f1857a8410bf3df49) · [`archify/bin/finalize.mjs:26`](https://github.com/tt-a1i/archify/blob/fdca69ddb12499a0f1c9264f1857a8410bf3df49/archify/bin/finalize.mjs#L26)
+[Repository at `fdca69d`](https://github.com/tt-a1i/archify/tree/fdca69ddb12499a0f1c9264f1857a8410bf3df49) · [`archify/bin/finalize.mjs:1313`](https://github.com/tt-a1i/archify/blob/fdca69ddb12499a0f1c9264f1857a8410bf3df49/archify/bin/finalize.mjs#L1313) · [`archify/bin/finalize.mjs:575`](https://github.com/tt-a1i/archify/blob/fdca69ddb12499a0f1c9264f1857a8410bf3df49/archify/bin/finalize.mjs#L575)
 
 <details>
 <summary>See how it works</summary>
 
 <ThemedImage
-  alt={"Finalization validates the candidate, delivers HTML, checks provenance and opens it in a real browser."}
+  alt={"Finalization renders the candidate with validation, strictly checks the HTML and its provenance, inspects it in headless Chrome, and stops at the first failing gate."}
   sources={{light: '/img/blog/agentic-sdlc/tt-a1i__archify-light.svg', dark: '/img/blog/agentic-sdlc/tt-a1i__archify-dark.svg'}}
   loading="lazy"
 />
@@ -277,7 +277,7 @@ Finalization validates the candidate, delivers HTML, checks provenance and opens
 
 Canvas checks Agent Server compatibility and streams conversation state from the separate runtime.
 
-[Repository at `d706732`](https://github.com/OpenHands/OpenHands/tree/d7067329bae6315f348279ade363e9a1a4d3d25d) · [`src/api/agent-server-compatibility.ts:276`](https://github.com/OpenHands/OpenHands/blob/d7067329bae6315f348279ade363e9a1a4d3d25d/src/api/agent-server-compatibility.ts#L276) · [`src/api/agent-server-adapter.ts:1384`](https://github.com/OpenHands/OpenHands/blob/d7067329bae6315f348279ade363e9a1a4d3d25d/src/api/agent-server-adapter.ts#L1384)
+[Repository at `d706732`](https://github.com/OpenHands/OpenHands/tree/d7067329bae6315f348279ade363e9a1a4d3d25d) · [`src/api/agent-server-compatibility.ts:276`](https://github.com/OpenHands/OpenHands/blob/d7067329bae6315f348279ade363e9a1a4d3d25d/src/api/agent-server-compatibility.ts#L276) · [`src/api/option-service/option-service.api.ts:6`](https://github.com/OpenHands/OpenHands/blob/d7067329bae6315f348279ade363e9a1a4d3d25d/src/api/option-service/option-service.api.ts#L6)
 
 <details>
 <summary>See how it works</summary>
@@ -294,15 +294,15 @@ Canvas checks Agent Server compatibility and streams conversation state from the
 
 ### OpenSpec {#fission-ai-openspec}
 
-A change keeps its spec deltas separate until the archive operation validates and applies them.
+A change keeps its spec deltas separate until archive merges them into the live specs. The agent skill merges and then validates; a CLI command can do both in code.
 
-[Repository at `b63cc4f`](https://github.com/Fission-AI/OpenSpec/tree/b63cc4fb9a9c57b3685d2189113107eefca8ffcb) · [`src/core/archive.ts:66`](https://github.com/Fission-AI/OpenSpec/blob/b63cc4fb9a9c57b3685d2189113107eefca8ffcb/src/core/archive.ts#L66) · [`schemas/spec-driven/schema.yaml:50`](https://github.com/Fission-AI/OpenSpec/blob/b63cc4fb9a9c57b3685d2189113107eefca8ffcb/schemas/spec-driven/schema.yaml#L50)
+[Repository at `b63cc4f`](https://github.com/Fission-AI/OpenSpec/tree/b63cc4fb9a9c57b3685d2189113107eefca8ffcb) · [`src/core/archive.ts:1557`](https://github.com/Fission-AI/OpenSpec/blob/b63cc4fb9a9c57b3685d2189113107eefca8ffcb/src/core/archive.ts#L1557) · [`skills/openspec-sync-specs/SKILL.md:183`](https://github.com/Fission-AI/OpenSpec/blob/b63cc4fb9a9c57b3685d2189113107eefca8ffcb/skills/openspec-sync-specs/SKILL.md#L183)
 
 <details>
 <summary>See how it works</summary>
 
 <ThemedImage
-  alt={"A change keeps its spec deltas separate until the archive operation validates and applies them."}
+  alt={"A change keeps its spec deltas separate until archive merges them into the live specs. The agent skill merges and then validates; a CLI command can do both in code."}
   sources={{light: '/img/blog/agentic-sdlc/Fission-AI__OpenSpec-light.svg', dark: '/img/blog/agentic-sdlc/Fission-AI__OpenSpec-dark.svg'}}
   loading="lazy"
 />
@@ -315,7 +315,7 @@ A change keeps its spec deltas separate until the archive operation validates an
 
 Persona skills carry plans through tickets, implementation and review. Helper scripts handle structured ticket operations.
 
-[Repository at `466d382`](https://github.com/bmad-code-org/BMAD-METHOD/tree/466d3822ba28eeff215d08a52500b2aa4df06cf3) · [`skills/method/bmod-method/scripts/tickets.py:2011`](https://github.com/bmad-code-org/BMAD-METHOD/blob/466d3822ba28eeff215d08a52500b2aa4df06cf3/skills/method/bmod-method/scripts/tickets.py#L2011) · [`skills/method/bmad-build/workflow.md:12`](https://github.com/bmad-code-org/BMAD-METHOD/blob/466d3822ba28eeff215d08a52500b2aa4df06cf3/skills/method/bmad-build/workflow.md#L12)
+[Repository at `466d382`](https://github.com/bmad-code-org/BMAD-METHOD/tree/466d3822ba28eeff215d08a52500b2aa4df06cf3) · [`skills/method/bmad-build/workflow.md:12`](https://github.com/bmad-code-org/BMAD-METHOD/blob/466d3822ba28eeff215d08a52500b2aa4df06cf3/skills/method/bmad-build/workflow.md#L12) · [`skills/method/bmad-build/step-02-plan.md:43`](https://github.com/bmad-code-org/BMAD-METHOD/blob/466d3822ba28eeff215d08a52500b2aa4df06cf3/skills/method/bmad-build/step-02-plan.md#L43)
 
 <details>
 <summary>See how it works</summary>
@@ -332,15 +332,15 @@ Persona skills carry plans through tickets, implementation and review. Helper sc
 
 ### Task Master {#eyaltoledano-claude-task-master}
 
-A PRD becomes a validated task graph for the host, with optional autopilot phase checks.
+A PRD becomes a schema-checked task graph for the host, with optional autopilot phase checks on agent-reported test results.
 
-[Repository at `c0c98d3`](https://github.com/eyaltoledano/claude-task-master/tree/c0c98d367c55296bfe69e65680625b6db437af02) · [`scripts/modules/task-manager/parse-prd/parse-prd-non-streaming.js:38`](https://github.com/eyaltoledano/claude-task-master/blob/c0c98d367c55296bfe69e65680625b6db437af02/scripts/modules/task-manager/parse-prd/parse-prd-non-streaming.js#L38) · [`src/schemas/base-schemas.js:47`](https://github.com/eyaltoledano/claude-task-master/blob/c0c98d367c55296bfe69e65680625b6db437af02/src/schemas/base-schemas.js#L47)
+[Repository at `c0c98d3`](https://github.com/eyaltoledano/claude-task-master/tree/c0c98d367c55296bfe69e65680625b6db437af02) · [`scripts/modules/task-manager/parse-prd/parse-prd-config.js:28`](https://github.com/eyaltoledano/claude-task-master/blob/c0c98d367c55296bfe69e65680625b6db437af02/scripts/modules/task-manager/parse-prd/parse-prd-config.js#L28) · [`scripts/modules/task-manager/parse-prd/parse-prd-non-streaming.js:38`](https://github.com/eyaltoledano/claude-task-master/blob/c0c98d367c55296bfe69e65680625b6db437af02/scripts/modules/task-manager/parse-prd/parse-prd-non-streaming.js#L38)
 
 <details>
 <summary>See how it works</summary>
 
 <ThemedImage
-  alt={"A PRD becomes a validated task graph for the host, with optional autopilot phase checks."}
+  alt={"A PRD becomes a schema-checked task graph for the host, with optional autopilot phase checks on agent-reported test results."}
   sources={{light: '/img/blog/agentic-sdlc/eyaltoledano__claude-task-master-light.svg', dark: '/img/blog/agentic-sdlc/eyaltoledano__claude-task-master-dark.svg'}}
   loading="lazy"
 />
@@ -353,7 +353,7 @@ A PRD becomes a validated task graph for the host, with optional autopilot phase
 
 It polls the tracker, prepares a scoped workspace and starts a Codex run. A separate review owns acceptance.
 
-[Repository at `be10a1b`](https://github.com/openai/symphony/tree/be10a1b79df723d6d7612b5651c8522704dafb2e) · [`elixir/lib/symphony_elixir/orchestrator.ex:1646`](https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/elixir/lib/symphony_elixir/orchestrator.ex#L1646) · [`elixir/lib/symphony_elixir/config/schema.ex:152`](https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/elixir/lib/symphony_elixir/config/schema.ex#L152)
+[Repository at `be10a1b`](https://github.com/openai/symphony/tree/be10a1b79df723d6d7612b5651c8522704dafb2e) · [`elixir/lib/symphony_elixir/orchestrator.ex:816`](https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/elixir/lib/symphony_elixir/orchestrator.ex#L816) · [`elixir/lib/symphony_elixir/workspace.ex:483`](https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/elixir/lib/symphony_elixir/workspace.ex#L483)
 
 <details>
 <summary>See how it works</summary>
@@ -372,7 +372,7 @@ It polls the tracker, prepares a scoped workspace and starts a Codex run. A sepa
 
 The batch runner records trajectories and patches from model actions executed in an isolated environment.
 
-[Repository at `3ea751c`](https://github.com/SWE-agent/SWE-agent/tree/3ea751c087f32b16e039a2233dd6eefecef325d5) · [`sweagent/agent/agents.py:946`](https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/sweagent/agent/agents.py#L946) · [`sweagent/run/run_batch.py:256`](https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/sweagent/run/run_batch.py#L256)
+[Repository at `3ea751c`](https://github.com/SWE-agent/SWE-agent/tree/3ea751c087f32b16e039a2233dd6eefecef325d5) · [`sweagent/agent/agents.py:946`](https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/sweagent/agent/agents.py#L946) · [`sweagent/tools/tools.py:353`](https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/sweagent/tools/tools.py#L353)
 
 <details>
 <summary>See how it works</summary>
@@ -389,15 +389,15 @@ The batch runner records trajectories and patches from model actions executed in
 
 ### gentle-ai {#gentleman-programming-gentle-ai}
 
-Agent adapters install ODD instructions and other components. The Go review transaction captures RDD receipts.
+Adapters install ODD as prompt instructions. After each work-unit commit the agent asks Go to rate its risk; the RDD review runs only when it is due, and delivery stays human.
 
-[Repository at `ea03701`](https://github.com/Gentleman-Programming/gentle-ai/tree/ea03701d1b352667ffb129846b79c7a2354f8f34) · [`internal/assets/generic/orchestrator.md:57`](https://github.com/Gentleman-Programming/gentle-ai/blob/ea03701d1b352667ffb129846b79c7a2354f8f34/internal/assets/generic/orchestrator.md#L57) · [`docs/review-integration.md:215`](https://github.com/Gentleman-Programming/gentle-ai/blob/ea03701d1b352667ffb129846b79c7a2354f8f34/docs/review-integration.md#L215)
+[Repository at `ea03701`](https://github.com/Gentleman-Programming/gentle-ai/tree/ea03701d1b352667ffb129846b79c7a2354f8f34) · [`internal/components/agentguidance/routing.go:106`](https://github.com/Gentleman-Programming/gentle-ai/blob/ea03701d1b352667ffb129846b79c7a2354f8f34/internal/components/agentguidance/routing.go#L106) · [`internal/cli/review_assess.go:146`](https://github.com/Gentleman-Programming/gentle-ai/blob/ea03701d1b352667ffb129846b79c7a2354f8f34/internal/cli/review_assess.go#L146)
 
 <details>
 <summary>See how it works</summary>
 
 <ThemedImage
-  alt={"Agent adapters install ODD instructions and other components. The Go review transaction captures RDD receipts."}
+  alt={"Adapters install ODD as prompt instructions. After each work-unit commit the agent asks Go to rate its risk; the RDD review runs only when it is due, and delivery stays human."}
   sources={{light: '/img/blog/agentic-sdlc/Gentleman-Programming__gentle-ai-light.svg', dark: '/img/blog/agentic-sdlc/Gentleman-Programming__gentle-ai-dark.svg'}}
   loading="lazy"
 />
@@ -410,7 +410,7 @@ Agent adapters install ODD instructions and other components. The Go review tran
 
 One deterministic directive at a time drives a host conductor. Hooks and state checks protect selected transitions.
 
-[Repository at `0966587`](https://github.com/awslabs/aidlc-workflows/tree/096658721dc82f423ee9c0eab922740d46925e95) · [`core/tools/aidlc-orchestrate.ts:2881`](https://github.com/awslabs/aidlc-workflows/blob/096658721dc82f423ee9c0eab922740d46925e95/core/tools/aidlc-orchestrate.ts#L2881) · [`core/hooks/aidlc-plan-approval-guard.ts:2694`](https://github.com/awslabs/aidlc-workflows/blob/096658721dc82f423ee9c0eab922740d46925e95/core/hooks/aidlc-plan-approval-guard.ts#L2694)
+[Repository at `0966587`](https://github.com/awslabs/aidlc-workflows/tree/096658721dc82f423ee9c0eab922740d46925e95) · [`core/tools/aidlc-orchestrate.ts:30134`](https://github.com/awslabs/aidlc-workflows/blob/096658721dc82f423ee9c0eab922740d46925e95/core/tools/aidlc-orchestrate.ts#L30134) · [`core/hooks/aidlc-plan-approval-guard.ts:3632`](https://github.com/awslabs/aidlc-workflows/blob/096658721dc82f423ee9c0eab922740d46925e95/core/hooks/aidlc-plan-approval-guard.ts#L3632)
 
 <details>
 <summary>See how it works</summary>
@@ -429,7 +429,7 @@ One deterministic directive at a time drives a host conductor. Hooks and state c
 
 The installer resolves profile inheritance. Prompt commands discover and index standards for shaping specs.
 
-[Repository at `e892e61`](https://github.com/buildermethods/agent-os/tree/e892e61d322759165e7d9173e92c1010406c9f4d) · [`scripts/common-functions.sh:149`](https://github.com/buildermethods/agent-os/blob/e892e61d322759165e7d9173e92c1010406c9f4d/scripts/common-functions.sh#L149) · [`scripts/project-install.sh:134`](https://github.com/buildermethods/agent-os/blob/e892e61d322759165e7d9173e92c1010406c9f4d/scripts/project-install.sh#L134)
+[Repository at `e892e61`](https://github.com/buildermethods/agent-os/tree/e892e61d322759165e7d9173e92c1010406c9f4d) · [`scripts/project-install.sh:112`](https://github.com/buildermethods/agent-os/blob/e892e61d322759165e7d9173e92c1010406c9f4d/scripts/project-install.sh#L112) · [`scripts/common-functions.sh:120`](https://github.com/buildermethods/agent-os/blob/e892e61d322759165e7d9173e92c1010406c9f4d/scripts/common-functions.sh#L120)
 
 <details>
 <summary>See how it works</summary>
@@ -446,7 +446,7 @@ The installer resolves profile inheritance. Prompt commands discover and index s
 
 ### Kiro {#kirodotdev-kiro}
 
-The documented requirements-first workflow moves from acceptance criteria through design and tasks.
+In Kiro's documented requirements-first flow you approve requirements, then design, before the tasks are run.
 
 [Repository at `efac9e3`](https://github.com/kirodotdev/Kiro/tree/efac9e3a1e15f48b347d83bf6e8d1488e6808520) · [Workflow documentation](https://kiro.dev/docs/specs/)
 
@@ -454,7 +454,7 @@ The documented requirements-first workflow moves from acceptance criteria throug
 <summary>See how it works</summary>
 
 <ThemedImage
-  alt={"The documented requirements-first workflow moves from acceptance criteria through design and tasks."}
+  alt={"In Kiro's documented requirements-first flow you approve requirements, then design, before the tasks are run."}
   sources={{light: '/img/blog/agentic-sdlc/kirodotdev__Kiro-light.svg', dark: '/img/blog/agentic-sdlc/kirodotdev__Kiro-dark.svg'}}
   loading="lazy"
 />
@@ -465,15 +465,15 @@ The documented requirements-first workflow moves from acceptance criteria throug
 
 ### gentle-shell {#gentleman-programming-gentle-shell}
 
-The launcher starts Pi and injects extensions, with tool call guards and child processes for delegated work.
+The launcher starts Pi with its extensions. ODD arrives as prompt text, but code admits each delegated writer or verifier and guards every tool call.
 
-[Repository at `09ae5d1`](https://github.com/Gentleman-Programming/gentle-shell/tree/09ae5d118ab9fe01fe09fa3e7aac5b09ef268c5c) · [`extensions/gentle-ai.ts:14164`](https://github.com/Gentleman-Programming/gentle-shell/blob/09ae5d118ab9fe01fe09fa3e7aac5b09ef268c5c/extensions/gentle-ai.ts#L14164) · [`extensions/child-safety.ts:8`](https://github.com/Gentleman-Programming/gentle-shell/blob/09ae5d118ab9fe01fe09fa3e7aac5b09ef268c5c/extensions/child-safety.ts#L8)
+[Repository at `09ae5d1`](https://github.com/Gentleman-Programming/gentle-shell/tree/09ae5d118ab9fe01fe09fa3e7aac5b09ef268c5c) · [`lib/bounded-writer-admission.ts:272`](https://github.com/Gentleman-Programming/gentle-shell/blob/09ae5d118ab9fe01fe09fa3e7aac5b09ef268c5c/lib/bounded-writer-admission.ts#L272) · [`extensions/gentle-ai.ts:1685`](https://github.com/Gentleman-Programming/gentle-shell/blob/09ae5d118ab9fe01fe09fa3e7aac5b09ef268c5c/extensions/gentle-ai.ts#L1685)
 
 <details>
 <summary>See how it works</summary>
 
 <ThemedImage
-  alt={"The launcher starts Pi and injects extensions, with tool call guards and child processes for delegated work."}
+  alt={"The launcher starts Pi with its extensions. ODD arrives as prompt text, but code admits each delegated writer or verifier and guards every tool call."}
   sources={{light: '/img/blog/agentic-sdlc/Gentleman-Programming__gentle-shell-light.svg', dark: '/img/blog/agentic-sdlc/Gentleman-Programming__gentle-shell-dark.svg'}}
   loading="lazy"
 />
@@ -484,15 +484,15 @@ The launcher starts Pi and injects extensions, with tool call guards and child p
 
 ### OpenHands SDK {#openhands-software-agent-sdk}
 
-The conversation loop delegates a step to the agent and pauses on a required tool confirmation.
+The conversation loop delegates each step to the agent; a confirmation policy, when configured, can pause the run before a tool executes.
 
-[Repository at `63e73d8`](https://github.com/OpenHands/software-agent-sdk/tree/63e73d8d4e7512a898eae1ade6e19fb66251e717) · [`openhands-sdk/openhands/sdk/agent/agent.py:1418`](https://github.com/OpenHands/software-agent-sdk/blob/63e73d8d4e7512a898eae1ade6e19fb66251e717/openhands-sdk/openhands/sdk/agent/agent.py#L1418) · [`openhands-sdk/openhands/sdk/conversation/impl/local_conversation.py:2956`](https://github.com/OpenHands/software-agent-sdk/blob/63e73d8d4e7512a898eae1ade6e19fb66251e717/openhands-sdk/openhands/sdk/conversation/impl/local_conversation.py#L2956)
+[Repository at `63e73d8`](https://github.com/OpenHands/software-agent-sdk/tree/63e73d8d4e7512a898eae1ade6e19fb66251e717) · [`openhands-sdk/openhands/sdk/agent/response_dispatch.py:203`](https://github.com/OpenHands/software-agent-sdk/blob/63e73d8d4e7512a898eae1ade6e19fb66251e717/openhands-sdk/openhands/sdk/agent/response_dispatch.py#L203) · [`openhands-sdk/openhands/sdk/agent/agent.py:1416`](https://github.com/OpenHands/software-agent-sdk/blob/63e73d8d4e7512a898eae1ade6e19fb66251e717/openhands-sdk/openhands/sdk/agent/agent.py#L1416)
 
 <details>
 <summary>See how it works</summary>
 
 <ThemedImage
-  alt={"The conversation loop delegates a step to the agent and pauses on a required tool confirmation."}
+  alt={"The conversation loop delegates each step to the agent; a confirmation policy, when configured, can pause the run before a tool executes."}
   sources={{light: '/img/blog/agentic-sdlc/OpenHands__software-agent-sdk-light.svg', dark: '/img/blog/agentic-sdlc/OpenHands__software-agent-sdk-dark.svg'}}
   loading="lazy"
 />
@@ -505,7 +505,7 @@ The conversation loop delegates a step to the agent and pauses on a required too
 
 Onboarding applies an approved plan to a host. Workflow lanes change the planning and review depth.
 
-[Repository at `6e6b4c1`](https://github.com/ericrisco/rsc-harness/tree/6e6b4c193053dcb6b933a66c8b86327e55c3ffcc) · [`scripts/rsc.js:307`](https://github.com/ericrisco/rsc-harness/blob/6e6b4c193053dcb6b933a66c8b86327e55c3ffcc/scripts/rsc.js#L307) · [`scripts/lib/onboarding-apply.js:1`](https://github.com/ericrisco/rsc-harness/blob/6e6b4c193053dcb6b933a66c8b86327e55c3ffcc/scripts/lib/onboarding-apply.js#L1)
+[Repository at `6e6b4c1`](https://github.com/ericrisco/rsc-harness/tree/6e6b4c193053dcb6b933a66c8b86327e55c3ffcc) · [`scripts/rsc.js:306`](https://github.com/ericrisco/rsc-harness/blob/6e6b4c193053dcb6b933a66c8b86327e55c3ffcc/scripts/rsc.js#L306) · [`scripts/lib/onboarding.js:387`](https://github.com/ericrisco/rsc-harness/blob/6e6b4c193053dcb6b933a66c8b86327e55c3ffcc/scripts/lib/onboarding.js#L387)
 
 <details>
 <summary>See how it works</summary>
@@ -524,7 +524,7 @@ Onboarding applies an approved plan to a host. Workflow lanes change the plannin
 
 It routes a plan to proof backends and records evidence, including explicit trust assumptions.
 
-[Repository at `6692088`](https://github.com/githubnext/pdd-kit/tree/669208890009047e686b40896cb8097e1527f22c) · [`packages/core/src/plans/plan-shape.ts:1383`](https://github.com/githubnext/pdd-kit/blob/669208890009047e686b40896cb8097e1527f22c/packages/core/src/plans/plan-shape.ts#L1383) · [`packages/core/docs/proof-backends.md:1`](https://github.com/githubnext/pdd-kit/blob/669208890009047e686b40896cb8097e1527f22c/packages/core/docs/proof-backends.md#L1)
+[Repository at `6692088`](https://github.com/githubnext/pdd-kit/tree/669208890009047e686b40896cb8097e1527f22c) · [`packages/core/src/progress/evidence.ts:20`](https://github.com/githubnext/pdd-kit/blob/669208890009047e686b40896cb8097e1527f22c/packages/core/src/progress/evidence.ts#L20) · [`packages/core/docs/proof-backends.md:9`](https://github.com/githubnext/pdd-kit/blob/669208890009047e686b40896cb8097e1527f22c/packages/core/docs/proof-backends.md#L9)
 
 <details>
 <summary>See how it works</summary>
@@ -543,7 +543,7 @@ It routes a plan to proof backends and records evidence, including explicit trus
 
 Steering and skills lead from requirements to linked tests. Scripts can check spec links.
 
-[Repository at `b8fdff7`](https://github.com/tesslio/spec-driven-development-tile/tree/b8fdff700a5df98386d82d29f1ef3dc783092daf) · [`scripts/check-spec-links.sh:1`](https://github.com/tesslio/spec-driven-development-tile/blob/b8fdff700a5df98386d82d29f1ef3dc783092daf/scripts/check-spec-links.sh#L1) · [`skills/requirement-gathering/SKILL.md:56`](https://github.com/tesslio/spec-driven-development-tile/blob/b8fdff700a5df98386d82d29f1ef3dc783092daf/skills/requirement-gathering/SKILL.md#L56)
+[Repository at `b8fdff7`](https://github.com/tesslio/spec-driven-development-tile/tree/b8fdff700a5df98386d82d29f1ef3dc783092daf) · [`scripts/check-spec-links.sh:56`](https://github.com/tesslio/spec-driven-development-tile/blob/b8fdff700a5df98386d82d29f1ef3dc783092daf/scripts/check-spec-links.sh#L56) · [`skills/spec-verification/SKILL.md:35`](https://github.com/tesslio/spec-driven-development-tile/blob/b8fdff700a5df98386d82d29f1ef3dc783092daf/skills/spec-verification/SKILL.md#L35)
 
 <details>
 <summary>See how it works</summary>
@@ -562,7 +562,7 @@ Steering and skills lead from requirements to linked tests. Scripts can check sp
 
 A deterministic PR intake gate controls entry to model review. A separate policy limits what publication can do.
 
-[Repository at `5508b78`](https://github.com/OneHillAI/ASDD/tree/5508b78a2176af10a7f1abbafa40eff706b2cfc1) · [`.github/asdd/intake-check.sh:238`](https://github.com/OneHillAI/ASDD/blob/5508b78a2176af10a7f1abbafa40eff706b2cfc1/.github/asdd/intake-check.sh#L238) · [`.github/workflows/pr-review-publish.yml:61`](https://github.com/OneHillAI/ASDD/blob/5508b78a2176af10a7f1abbafa40eff706b2cfc1/.github/workflows/pr-review-publish.yml#L61)
+[Repository at `5508b78`](https://github.com/OneHillAI/ASDD/tree/5508b78a2176af10a7f1abbafa40eff706b2cfc1) · [`.github/asdd/intake-check.sh:233`](https://github.com/OneHillAI/ASDD/blob/5508b78a2176af10a7f1abbafa40eff706b2cfc1/.github/asdd/intake-check.sh#L233) · [`.github/workflows/pr-review.yml:47`](https://github.com/OneHillAI/ASDD/blob/5508b78a2176af10a7f1abbafa40eff706b2cfc1/.github/workflows/pr-review.yml#L47)
 
 <details>
 <summary>See how it works</summary>

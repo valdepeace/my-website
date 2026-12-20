@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A56.21%2C%22crossings%22%3A0%2C%22bends%22%3A7%2C%22length%22%3A1602%2C%22stretch%22%3A1.27%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A45.9%2C%22crossings%22%3A0%2C%22bends%22%3A5%2C%22length%22%3A1150%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A56.69%2C%22crossings%22%3A0%2C%22bends%22%3A7%2C%22length%22%3A1602%2C%22stretch%22%3A1.27%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A4.828571428571428%2C%22narrowCards%22%3A0%2C%22score%22%3A56.69%2C%22crossings%22%3A0%2C%22bends%22%3A7%2C%22length%22%3A1602%2C%22stretch%22%3A1.27%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22workflow%2Fvertical-stack-clearance%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A5.428571428571429%2C%22narrowCards%22%3A0%2C%22score%22%3A85.65%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A2714%2C%22stretch%22%3A1.6%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A5.428571428571429%2C%22narrowCards%22%3A0%2C%22score%22%3A85.65%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A2714%2C%22stretch%22%3A1.6%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A5.428571428571429%2C%22narrowCards%22%3A0%2C%22score%22%3A99.94%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A2954%2C%22stretch%22%3A1.32%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0.16666666666666666%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A5.428571428571429%2C%22narrowCards%22%3A0%2C%22score%22%3A85.03%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A2714%2C%22stretch%22%3A1.6%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22reversals%22%3A1%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A5.428571428571429%2C%22narrowCards%22%3A0%2C%22score%22%3A106.18%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A3107%2C%22stretch%22%3A1.87%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A5.428571428571429%2C%22narrowCards%22%3A0%2C%22score%22%3A127.19%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A4043%2C%22stretch%22%3A2%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A5%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A5.428571428571429%2C%22narrowCards%22%3A0%2C%22score%22%3A124.68%2C%22crossings%22%3A0%2C%22bends%22%3A10%2C%22length%22%3A2820%2C%22stretch%22%3A1.57%7D%5D%7D" viewBox="0 0 672 700" data-reader-fit="width-first" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 11.709s; width: 672px; height: 700px; min-width: 0px;" width="672" height="700" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
+<svg data-layout-choice="%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22ranked-lanes%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A10%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.457142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A55.13%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A3838%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22aligned-handoffs%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A10%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.457142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A66.49%2C%22crossings%22%3A0%2C%22bends%22%3A20%2C%22length%22%3A4589%2C%22stretch%22%3A1.23%7D%2C%7B%22strategy%22%3A%22stepped-ranks-48%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A10%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.457142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A54.62%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A3830%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22stepped-ranks-24%22%2C%22reversals%22%3A0%2C%22startLag%22%3A0%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A0%2C%22labels%22%3A10%2C%22strips%22%3A0%2C%22maxLines%22%3A1%2C%22minRatio%22%3A3.457142857142857%2C%22narrowCards%22%3A0%2C%22score%22%3A54.62%2C%22crossings%22%3A0%2C%22bends%22%3A16%2C%22length%22%3A3830%2C%22stretch%22%3A1.03%7D%2C%7B%22strategy%22%3A%22lanes-3%22%2C%22rejected%22%3A%22workflow%2Fsublabel-readability%22%7D%2C%7B%22strategy%22%3A%22lanes-4%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-bands%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-columns%22%2C%22rejected%22%3A%22composition%2Fambiguous-corridor%22%7D%2C%7B%22strategy%22%3A%22lane-serpentine%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-balanced%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-directions%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-staggered%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22lane-compact%22%2C%22reversals%22%3A2%2C%22startLag%22%3A0.1111111111111111%2C%22laneErrors%22%3A0%2C%22handoffs%22%3A1%2C%22labels%22%3A10%2C%22strips%22%3A0%2C%22maxLines%22%3A2%2C%22minRatio%22%3A3.84%2C%22narrowCards%22%3A0%2C%22score%22%3A127.42%2C%22crossings%22%3A0%2C%22bends%22%3A20%2C%22length%22%3A6951.5%2C%22stretch%22%3A1.25%2C%22rejected%22%3A%22composition%2Freading-order%22%7D%2C%7B%22strategy%22%3A%22single-column-rescue%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22stepped-rail%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%2C%7B%22strategy%22%3A%22split-lanes%22%2C%22rejected%22%3A%22composition%2Fproper-crossing%22%7D%5D%7D" viewBox="0 0 1216 1307" data-reader-fit="intrinsic-height" data-reader-min-text="8.5" data-reader-primary-text="12" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 16.100s; width: 1216px; height: 1307px; min-width: 0px;" width="1216" height="1307" xmlns="http://www.w3.org/2000/svg" data-theme="dark"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -561,98 +561,171 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-ripple { 
   0% { r: 2px; opacity: var(--flow-peak, 0.6); }
-  11.646%, 100% { r: 20px; opacity: 0; }
+  8.47%, 100% { r: 20px; opacity: 0; }
 }
 @keyframes archify-relay-comet-0 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.863% { opacity: var(--flow-peak, 0.9); }
-  13.753% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  16.238%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.355% { opacity: var(--flow-peak, 0.9); }
+  16.94% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  18.747%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-0 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  13.753% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  27.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  16.94% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  27.104%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-1 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.863% { opacity: var(--flow-peak, 0.9); }
-  20.298% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  22.783%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.355% { opacity: var(--flow-peak, 0.9); }
+  16.94% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  18.747%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-1 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  20.298% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  34.273%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0%, 5.082% { opacity: 0; }
+  16.94% { opacity: var(--flow-peak, 0.3); }
+  27.104%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.304% { opacity: var(--flow-peak, 0.9); }
-  6.522% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.006%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.355% { opacity: var(--flow-peak, 0.9); }
+  16.94% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  18.747%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.522% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  20.497%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  16.94% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  27.104%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.304% { opacity: var(--flow-peak, 0.9); }
-  6.522% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.006%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.132% { opacity: var(--flow-peak, 0.9); }
+  5.662% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.469%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-3 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  6.522% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  20.497%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  5.662% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  15.826%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-4 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.863% { opacity: var(--flow-peak, 0.9); }
-  19.055% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  21.539%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.331% { opacity: var(--flow-peak, 0.9); }
+  6.653% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  8.46%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-4 { 
-  0%, 5.716% { opacity: 0; }
-  19.055% { opacity: var(--flow-peak, 0.3); }
-  33.03%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  6.653% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  16.817%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-5 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.049% { opacity: var(--flow-peak, 0.9); }
+  5.243% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.05%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-5 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  5.243% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  15.407%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-6 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.355% { opacity: var(--flow-peak, 0.9); }
+  11.797% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  13.604%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-6 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  11.797% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  21.961%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-7 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.355% { opacity: var(--flow-peak, 0.9); }
+  16.94% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  18.747%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-7 { 
+  0%, 5.082% { opacity: 0; }
+  16.94% { opacity: var(--flow-peak, 0.3); }
+  27.104%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-8 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.331% { opacity: var(--flow-peak, 0.9); }
+  6.653% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  8.46%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-8 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  6.653% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  16.817%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+}
+@keyframes archify-relay-comet-9 { 
+  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  1.355% { opacity: var(--flow-peak, 0.9); }
+  16.94% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  18.747%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+}
+@keyframes archify-relay-wake-9 { 
+  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
+  16.94% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  27.104%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
   0% { filter: var(--ambient-node-base-filter, none); }
-  1.863%, 6.522% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  18.633% { filter: var(--ambient-node-base-filter, none); }
+  1.355%, 4.743% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  13.552% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-1 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  13.753% { filter: var(--ambient-node-base-filter, none); }
-  15.617%, 20.275% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  32.387% { filter: var(--ambient-node-base-filter, none); }
+  16.94% { filter: var(--ambient-node-base-filter, none); }
+  18.295%, 21.683% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  30.492% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-2 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  35.604% { filter: var(--ambient-node-base-filter, none); }
-  37.467%, 42.126% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  54.237% { filter: var(--ambient-node-base-filter, none); }
+  35.009% { filter: var(--ambient-node-base-filter, none); }
+  36.365%, 39.753% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  48.561% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  43.679% { filter: var(--ambient-node-base-filter, none); }
-  45.542%, 50.2% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  62.312% { filter: var(--ambient-node-base-filter, none); }
+  41.801% { filter: var(--ambient-node-base-filter, none); }
+  43.156%, 46.544% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  55.353% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-4 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  51.753% { filter: var(--ambient-node-base-filter, none); }
-  53.616%, 58.275% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  70.386% { filter: var(--ambient-node-base-filter, none); }
+  42.792% { filter: var(--ambient-node-base-filter, none); }
+  44.147%, 47.535% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  56.344% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-5 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  64.286% { filter: var(--ambient-node-base-filter, none); }
-  66.149%, 70.808% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  82.919% { filter: var(--ambient-node-base-filter, none); }
+  49.583% { filter: var(--ambient-node-base-filter, none); }
+  50.939%, 54.327% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  63.135% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-6 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  60.861% { filter: var(--ambient-node-base-filter, none); }
+  62.216%, 65.604% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  74.413% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-7 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  60.861% { filter: var(--ambient-node-base-filter, none); }
+  62.216%, 65.604% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  74.413% { filter: var(--ambient-node-base-filter, none); }
+}
+@keyframes archify-relay-node-8 { 
+  0%, 100% { filter: var(--ambient-node-base-filter, none); }
+  55.956% { filter: var(--ambient-node-base-filter, none); }
+  57.311%, 60.699% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  69.508% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
 :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
@@ -674,7 +747,7 @@ svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask:not(.c-pill) { rx: 7px; str
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
 :root, svg { --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --text-heading: color-mix(in srgb, #94a3b8 70%, #ffffff); --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: #94a3b8; --mask: #0f172a; --sigil-fill-mix: 25%; --sigil-stroke-mix: 95%; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --frontend-card-fill: rgba(8, 51, 68, 0.4); --backend-card-fill: rgba(6, 78, 59, 0.4); --database-card-fill: rgba(76, 29, 149, 0.4); --cloud-card-fill: rgba(120, 53, 15, 0.3); --security-card-fill: rgba(136, 19, 55, 0.4); --messagebus-card-fill: rgba(251, 146, 60, 0.3); --external-card-fill: rgba(30, 41, 59, 0.5); --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; --reader-accent: ; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
-</style><rect x="0" y="0" width="672" height="700" fill="#020617"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="1216" height="1307" fill="#020617"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1053,7 +1126,16 @@ License. It is embedded in the analysis page and runs only when Atlas 3D is
 opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
         <title id="archify-diagram-title">OpenSpec: from proposal to archive</title>
-        <desc id="archify-diagram-description">A workflow diagram generated by Archify.</desc>
+        <desc id="archify-diagram-description">A workflow diagram generated by Archify.
+propose · Draft proposal and deltas — The spec-driven schema tells the agent to write proposal, then specs as delta operations (ADDED, MODIFIED, REMOVED, RENAMED), then design and tasks.
+changes · changes/&lt;name&gt;/ — The change folder holds the delta specs and the tasks.md checklist. The deltas stay here, apart from the live specs, until an archive merges them.
+apply · Implement tasks — The apply skill reads openspec instructions apply (a blocked state pauses it), implements pending tasks and marks each - [ ] as - [x] in the tracked file.
+choice · Choose sync or cancel — The archive skill asks Sync now, Archive without syncing or Cancel, and also asks to confirm when artifacts or tasks are incomplete. Cancel stops before anything is archived.
+sync · Agent merges deltas — On Sync, the skill runs the openspec-sync-specs workflow, or merges inline if that skill is missing: the agent applies ADDED, MODIFIED, REMOVED and RENAMED blocks into openspec/specs. The merge is agent-driven, not code.
+vspecs · openspec validate --specs — The sync skill tells the agent to run openspec validate --specs and not to claim success on failure; the archive skill then verifies each main spec and stops before moving if any differs. The validator is CLI code, but nothing in code forces the agent to run it or blocks the mv.
+archived · Live specs + archive/ — Main specs under openspec/specs are updated and the change folder is moved to archive/YYYY-MM-DD-&lt;name&gt;.
+cli · openspec archive (CLI) — The CLI validates the delta specs, confirms when tasks are incomplete unless --yes, rebuilds and validates each merged spec, writes it and moves the change. --no-validate skips the check after a confirmation. The skill path does not call this command, and the CLI help says its spec merge is in maintenance mode.
+fail · Archive stops — CLI: validation errors print Validation failed, set exit code 1 and return before any spec is written. Skill: a failed validate or a mismatched main spec stops the archive with the change folder left in place.</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -1110,18 +1192,21 @@ opened. The complete license is preserved in
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Swimlanes -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="24" width="640" height="128" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="46" class="t-heading" font-size="10" font-weight="600">01 / Host harness and agent</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="16" y="24" width="1184" height="128" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="46" class="t-heading" font-size="10" font-weight="600">01 / Human</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="182" width="640" height="128" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="204" class="t-heading" font-size="10" font-weight="600">02 / Project code</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="16" y="182" width="1184" height="128" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="204" class="t-heading" font-size="10" font-weight="600">02 / Host harness + LLM (prompt-driven)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="340" width="640" height="128" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="30" y="362" class="t-heading" font-size="10" font-weight="600">03 / Artifacts and state</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="16" y="340" width="1184" height="128" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="362" class="t-heading" font-size="10" font-weight="600">03 / Project code (deterministic)</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="498" width="640" height="134" rx="10" class="c-lane" stroke-width="1"/>
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-3-exception" x="22" y="504" width="628" height="122" rx="8" class="c-security-group" stroke-width="1"/>
-        <text x="30" y="520" class="t-security" font-size="10" font-weight="600">EX / Gates and failures</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="16" y="498" width="1184" height="128" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="30" y="520" class="t-heading" font-size="10" font-weight="600">04 / Artifacts &amp; state</text>
+
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-4" x="16" y="656" width="1184" height="134" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-4-exception" x="22" y="662" width="1172" height="122" rx="8" class="c-security-group" stroke-width="1"/>
+        <text x="30" y="678" class="t-security" font-size="10" font-weight="600">EX / Gates &amp; failures</text>
 
         <!-- Phase headers -->
 
@@ -1130,114 +1215,184 @@ opened. The complete license is preserved in
 
 
         <!-- Edge paths -->
-        <path data-edge-from="node-0" data-edge-to="node-1" data-edge-label="record changes" data-edge-key="0" data-edge-id="edge-1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="186.8,136;186.8,384" d="M 186.8 136 L 186.8 384" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="node-1" data-edge-to="node-2" data-edge-label="apply the plan" data-edge-key="1" data-edge-id="edge-2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="222.8,384;222.8,368;292.8,368;292.8,102;314.8,102" d="M 222.8 384 L 222.8 375.68 Q 222.8 368 230.48000000000002 368 L 284.8 368 Q 292.8 368 292.8 360 L 292.8 107.5 Q 292.8 102 298.3 102 L 314.8 102" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="node-2" data-edge-to="node-3" data-edge-label="check deltas" data-edge-key="2" data-edge-id="edge-3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="410.8,136;410.8,226" d="M 410.8 136 L 410.8 226" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="node-3" data-edge-to="node-4" data-edge-label="merge and move" data-edge-key="3" data-edge-id="edge-4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="410.8,294;410.8,384" d="M 410.8 294 L 410.8 384" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="node-3" data-edge-to="node-5" data-edge-label="invalid delta" data-edge-key="4" data-edge-id="edge-5" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="506.8,260;522.8,260;522.8,576;506.8,576" d="M 506.8 260 L 515.12 260 Q 522.8 260 522.8 267.67999999999995 L 522.8 572 Q 522.8 576 518.8 576 L 506.8 576" class="a-security" data-animate="edge" style="--step: 9;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="propose" data-edge-to="changes" data-edge-label="write deltas and tasks" data-edge-key="0" data-edge-id="e1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="246,260;262,260;262,404;366,404;366,576;350,576" d="M 246 260 L 254.32 260 Q 262 260 262 267.68 L 262 396 Q 262 404 270 404 L 358 404 Q 366 404 366 412 L 366 572 Q 366 576 362 576 L 350 576" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="cli" data-edge-to="fail" data-edge-label="delta errors, exit 1" data-edge-key="1" data-edge-id="e10" data-edge-authored-index="9" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="491,452;491,741;976,741" d="M 491 452 L 491 729 Q 491 741 503 741 L 976 741" class="a-security" data-animate="edge" style="--step: 8;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="changes" data-edge-to="apply" data-edge-label="work through tasks.md" data-edge-key="2" data-edge-id="e2" data-edge-authored-index="1" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="258,610;258,642;378,642;378,294" d="M 258 610 L 258 630 Q 258 642 270 642 L 366 642 Q 378 642 378 630 L 378 294" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="apply" data-edge-to="choice" data-edge-label="all tasks done" data-edge-key="3" data-edge-id="e3" data-edge-authored-index="2" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="470,260;490,260;490,136" d="M 470 260 L 480.4 260 Q 490 260 490 250.4 L 490 136" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="choice" data-edge-to="sync" data-edge-label="Sync now" data-edge-key="4" data-edge-id="e4" data-edge-authored-index="3" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="534,136;534,167;618,167;618,226" d="M 534 136 L 534 155 Q 534 167 546 167 L 606 167 Q 618 167 618 179 L 618 226" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="sync" data-edge-to="vspecs" data-edge-label="merge, then validate" data-edge-key="5" data-edge-id="e5" data-edge-authored-index="4" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="710,260;840,260" d="M 710 260 L 840 260" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="vspecs" data-edge-to="archived" data-edge-label="mv change to archive/" data-edge-key="6" data-edge-id="e6" data-edge-authored-index="5" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="1056,260;1068,260;1068,542" d="M 1056 260 L 1064 260 Q 1068 260 1068 264 L 1068 542" class="a-emphasis" data-animate="edge" style="--step: 5;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="vspecs" data-edge-to="fail" data-edge-label="validation fails" data-edge-key="7" data-edge-id="e7" data-edge-authored-index="6" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="1056,244;1176,244;1176,734;1160,734" d="M 1056 244 L 1168 244 Q 1176 244 1176 252 L 1176 730 Q 1176 734 1172 734 L 1160 734" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-security)" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="apply" data-edge-to="cli" data-edge-label="or run CLI archive" data-edge-key="8" data-edge-id="e8" data-edge-authored-index="7" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="414,294;414,325;498,325;498,384" d="M 414 294 L 414 313 Q 414 325 426 325 L 486 325 Q 498 325 498 337 L 498 384" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="cli" data-edge-to="archived" data-edge-label="write specs, move" data-edge-key="9" data-edge-id="e9" data-edge-authored-index="8" data-composition-routing="workflow-v2-auto" data-edge-role="" data-composition-points="606,418;1044,418;1044,542" d="M 606 418 L 1032 418 Q 1044 418 1044 430 L 1044 542" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
 
         <!-- Nodes -->
-        <g id="node-node-0" data-node-id="node-0" data-node-label="Draft proposal" tabindex="0" role="button" aria-label="Focus Draft proposal, Host harness and agent" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness and agent" data-node-card="">
-          <title>Draft proposal · Host harness and agent</title>
-          <rect x="90.80000000000001" y="68" width="192" height="68" rx="8" class="c-mask"/>
-          <rect x="90.80000000000001" y="68" width="192" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(98.46666666666668 96.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+        <g id="node-choice" data-node-id="choice" data-node-detail="The archive skill asks Sync now, Archive without syncing or Cancel, and also asks to confirm when artifacts or tasks are incomplete. Cancel stops before anything is archived." data-node-label="Choose sync or cancel" tabindex="0" role="button" aria-label="Focus Choose sync or cancel, archive skill prompt, Human" aria-pressed="false" data-node-kind="external" data-node-sublabel="archive skill prompt" data-node-context="Human" data-node-card="" aria-description="The archive skill asks Sync now, Archive without syncing or Cancel, and also asks to confirm when artifacts or tasks are incomplete. Cancel stops before anything is archived.">
+          <title>Choose sync or cancel · archive skill prompt · Human</title>
+          <rect x="390" y="68" width="216" height="68" rx="8" class="c-mask"/>
+          <rect x="390" y="68" width="216" height="68" rx="8" class="c-external" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="person" class="semantic-sigil s-external" transform="translate(397.6666666666667 96.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <circle cx="8" cy="4.5" r="2.5"/><path d="M3 14v-2a5 5 0 0 1 10 0v2"/>
           </g>
-          <text data-node-label="" x="115.80000000000001" y="106" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Draft proposal</text>
+          <text data-node-label="" x="415" y="97.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="186">Choose sync or cancel</text>
+          <text x="415" y="114" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="186">archive skill prompt</text>
         </g>
 
-        <g id="node-node-2" data-node-id="node-2" data-node-label="Implement tasks" tabindex="0" role="button" aria-label="Focus Implement tasks, Host harness and agent" aria-pressed="false" data-node-kind="backend" data-node-context="Host harness and agent" data-node-card="">
-          <title>Implement tasks · Host harness and agent</title>
-          <rect x="314.8" y="68" width="192" height="68" rx="8" class="c-mask"/>
-          <rect x="314.8" y="68" width="192" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(322.4666666666667 96.66666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+        <g id="node-propose" data-node-id="propose" data-node-detail="The spec-driven schema tells the agent to write proposal, then specs as delta operations (ADDED, MODIFIED, REMOVED, RENAMED), then design and tasks." data-node-label="Draft proposal and deltas" tabindex="0" role="button" aria-label="Focus Draft proposal and deltas, schema-guided artifacts, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="schema-guided artifacts" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="The spec-driven schema tells the agent to write proposal, then specs as delta operations (ADDED, MODIFIED, REMOVED, RENAMED), then design and tasks.">
+          <title>Draft proposal and deltas · schema-guided artifacts · Host harness + LLM (prompt-driven)</title>
+          <rect x="30" y="226" width="216" height="68" rx="8" class="c-mask"/>
+          <rect x="30" y="226" width="216" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(37.666666666666664 254.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
           </g>
-          <text data-node-label="" x="339.8" y="106" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Implement tasks</text>
+          <text data-node-label="" x="55" y="255.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="186">Draft proposal and deltas</text>
+          <text x="55" y="272" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="186">schema-guided artifacts</text>
         </g>
 
-        <g id="node-node-3" data-node-id="node-3" data-node-label="Validate archive" tabindex="0" role="button" aria-label="Focus Validate archive, Project code" aria-pressed="false" data-node-kind="security" data-node-tag="deterministic" data-node-context="Project code" data-node-card="">
-          <title>Validate archive · Project code · deterministic</title>
-          <rect x="314.8" y="226" width="192" height="68" rx="8" class="c-mask"/>
-          <rect x="314.8" y="226" width="192" height="68" rx="8" class="c-security" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(322.4666666666667 254.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-apply" data-node-id="apply" data-node-detail="The apply skill reads openspec instructions apply (a blocked state pauses it), implements pending tasks and marks each - [ ] as - [x] in the tracked file." data-node-label="Implement tasks" tabindex="0" role="button" aria-label="Focus Implement tasks, tick each task as done, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="tick each task as done" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="The apply skill reads openspec instructions apply (a blocked state pauses it), implements pending tasks and marks each - [ ] as - [x] in the tracked file.">
+          <title>Implement tasks · tick each task as done · Host harness + LLM (prompt-driven)</title>
+          <rect x="286" y="226" width="184" height="68" rx="8" class="c-mask"/>
+          <rect x="286" y="226" width="184" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(293.6666666666667 254.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
+          </g>
+          <text data-node-label="" x="311" y="255.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="154">Implement tasks</text>
+          <text x="311" y="272" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="154">tick each task as done</text>
+        </g>
+
+        <g id="node-sync" data-node-id="sync" data-node-detail="On Sync, the skill runs the openspec-sync-specs workflow, or merges inline if that skill is missing: the agent applies ADDED, MODIFIED, REMOVED and RENAMED blocks into openspec/specs. The merge is agent-driven, not code." data-node-label="Agent merges deltas" tabindex="0" role="button" aria-label="Focus Agent merges deltas, sync into main specs, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="backend" data-node-sublabel="sync into main specs" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="On Sync, the skill runs the openspec-sync-specs workflow, or merges inline if that skill is missing: the agent applies ADDED, MODIFIED, REMOVED and RENAMED blocks into openspec/specs. The merge is agent-driven, not code.">
+          <title>Agent merges deltas · sync into main specs · Host harness + LLM (prompt-driven)</title>
+          <rect x="526" y="226" width="184" height="68" rx="8" class="c-mask"/>
+          <rect x="526" y="226" width="184" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="ai" class="semantic-sigil s-backend" transform="translate(533.6666666666666 254.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M6.5 3.5C7.1 7.1 8.4 8.4 12 9c-3.6.6-4.9 1.9-5.5 5.5C5.9 10.9 4.6 9.6 1 9c3.6-.6 4.9-1.9 5.5-5.5ZM12.5 1.5v4m-2-2h4"/>
+          </g>
+          <text data-node-label="" x="551" y="255.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="154">Agent merges deltas</text>
+          <text x="551" y="272" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="154">sync into main specs</text>
+        </g>
+
+        <g id="node-vspecs" data-node-id="vspecs" data-node-detail="The sync skill tells the agent to run openspec validate --specs and not to claim success on failure; the archive skill then verifies each main spec and stops before moving if any differs. The validator is CLI code, but nothing in code forces the agent to run it or blocks the mv." data-node-label="openspec validate --specs" tabindex="0" role="button" aria-label="Focus openspec validate --specs, agent runs validator, Host harness + LLM (prompt-driven)" aria-pressed="false" data-node-kind="security" data-node-sublabel="agent runs validator" data-node-tag="prompt-only" data-node-context="Host harness + LLM (prompt-driven)" data-node-card="" aria-description="The sync skill tells the agent to run openspec validate --specs and not to claim success on failure; the archive skill then verifies each main spec and stops before moving if any differs. The validator is CLI code, but nothing in code forces the agent to run it or blocks the mv.">
+          <title>openspec validate --specs · agent runs validator · Host harness + LLM (prompt-driven) · prompt-only</title>
+          <rect x="840" y="226" width="216" height="68" rx="8" class="c-mask"/>
+          <rect x="840" y="226" width="216" height="68" rx="8" class="c-security" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(847.6666666666666 254.66666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="339.8" y="255.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Validate archive</text>
-          <text x="339.8" y="272" class="t-security" font-size="8" text-anchor="start" data-card-width="162">deterministic</text>
+          <text data-node-label="" x="865" y="248" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="186">openspec validate --specs</text>
+          <text x="865" y="264.5" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="186">agent runs validator</text>
+          <text x="865" y="278" class="t-security" font-size="8" text-anchor="start" data-card-width="186">prompt-only</text>
         </g>
 
-        <g id="node-node-1" data-node-id="node-1" data-node-label="Spec deltas and tasks" tabindex="0" role="button" aria-label="Focus Spec deltas and tasks, Artifacts and state" aria-pressed="false" data-node-kind="database" data-node-context="Artifacts and state" data-node-card="">
-          <title>Spec deltas and tasks · Artifacts and state</title>
-          <rect x="90.80000000000001" y="384" width="192" height="68" rx="8" class="c-mask"/>
-          <rect x="90.80000000000001" y="384" width="192" height="68" rx="8" class="c-database" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(98.46666666666668 412.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <ellipse cx="8" cy="4" rx="5" ry="2"/>
-            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
-          </g>
-          <text data-node-label="" x="115.80000000000001" y="422" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Spec deltas and tasks</text>
-        </g>
-
-        <g id="node-node-4" data-node-id="node-4" data-node-label="Live specs and archive" tabindex="0" role="button" aria-label="Focus Live specs and archive, Artifacts and state" aria-pressed="false" data-node-kind="database" data-node-context="Artifacts and state" data-node-card="">
-          <title>Live specs and archive · Artifacts and state</title>
-          <rect x="314.8" y="384" width="192" height="68" rx="8" class="c-mask"/>
-          <rect x="314.8" y="384" width="192" height="68" rx="8" class="c-database" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(322.4666666666667 412.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <ellipse cx="8" cy="4" rx="5" ry="2"/>
-            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
-          </g>
-          <text data-node-label="" x="339.8" y="422" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Live specs and archive</text>
-        </g>
-
-        <g id="node-node-5" data-node-id="node-5" data-node-label="Archive blocked" tabindex="0" role="button" aria-label="Focus Archive blocked, Gates and failures" aria-pressed="false" data-node-kind="security" data-node-context="Gates and failures" data-node-card="">
-          <title>Archive blocked · Gates and failures</title>
-          <rect x="314.8" y="542" width="192" height="68" rx="8" class="c-mask"/>
-          <rect x="314.8" y="542" width="192" height="68" rx="8" class="c-security" data-animate="node" style="--step: 10; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(322.4666666666667 570.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-cli" data-node-id="cli" data-node-detail="The CLI validates the delta specs, confirms when tasks are incomplete unless --yes, rebuilds and validates each merged spec, writes it and moves the change. --no-validate skips the check after a confirmation. The skill path does not call this command, and the CLI help says its spec merge is in maintenance mode." data-node-label="openspec archive (CLI)" tabindex="0" role="button" aria-label="Focus openspec archive (CLI), validate, merge, move in code, Project code (deterministic)" aria-pressed="false" data-node-kind="security" data-node-sublabel="validate, merge, move in code" data-node-tag="deterministic" data-node-context="Project code (deterministic)" data-node-card="" aria-description="The CLI validates the delta specs, confirms when tasks are incomplete unless --yes, rebuilds and validates each merged spec, writes it and moves the change. --no-validate skips the check after a confirmation. The skill path does not call this command, and the CLI help says its spec merge is in maintenance mode.">
+          <title>openspec archive (CLI) · validate, merge, move in code · Project code (deterministic) · deterministic</title>
+          <rect x="390" y="384" width="216" height="68" rx="8" class="c-mask"/>
+          <rect x="390" y="384" width="216" height="68" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(397.6666666666667 412.6666666666667) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="339.8" y="580" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="162">Archive blocked</text>
+          <text data-node-label="" x="415" y="406" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="186">openspec archive (CLI)</text>
+          <text x="415" y="422.5" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="186">validate, merge, move in code</text>
+          <text x="415" y="436" class="t-security" font-size="8" text-anchor="start" data-card-width="186">deterministic</text>
+        </g>
+
+        <g id="node-changes" data-node-id="changes" data-node-detail="The change folder holds the delta specs and the tasks.md checklist. The deltas stay here, apart from the live specs, until an archive merges them." data-node-label="changes/&lt;name&gt;/" tabindex="0" role="button" aria-label="Focus changes/&lt;name&gt;/, deltas and tasks.md, Artifacts &amp; state" aria-pressed="false" data-node-kind="database" data-node-sublabel="deltas and tasks.md" data-node-context="Artifacts &amp; state" data-node-card="" aria-description="The change folder holds the delta specs and the tasks.md checklist. The deltas stay here, apart from the live specs, until an archive merges them.">
+          <title>changes/&lt;name&gt;/ · deltas and tasks.md · Artifacts &amp; state</title>
+          <rect x="166" y="542" width="184" height="68" rx="8" class="c-mask"/>
+          <rect x="166" y="542" width="184" height="68" rx="8" class="c-database" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(173.66666666666666 570.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g>
+          <text data-node-label="" x="191" y="571.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="154">changes/&lt;name&gt;/</text>
+          <text x="191" y="588" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="154">deltas and tasks.md</text>
+        </g>
+
+        <g id="node-archived" data-node-id="archived" data-node-detail="Main specs under openspec/specs are updated and the change folder is moved to archive/YYYY-MM-DD-&lt;name&gt;." data-node-label="Live specs + archive/" tabindex="0" role="button" aria-label="Focus Live specs + archive/, dated change folder, Artifacts &amp; state" aria-pressed="false" data-node-kind="database" data-node-sublabel="dated change folder" data-node-context="Artifacts &amp; state" data-node-card="" aria-description="Main specs under openspec/specs are updated and the change folder is moved to archive/YYYY-MM-DD-&lt;name&gt;.">
+          <title>Live specs + archive/ · dated change folder · Artifacts &amp; state</title>
+          <rect x="976" y="542" width="184" height="68" rx="8" class="c-mask"/>
+          <rect x="976" y="542" width="184" height="68" rx="8" class="c-database" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(983.6666666666666 570.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g>
+          <text data-node-label="" x="1001" y="571.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="154">Live specs + archive/</text>
+          <text x="1001" y="588" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="154">dated change folder</text>
+        </g>
+
+        <g id="node-fail" data-node-id="fail" data-node-detail="CLI: validation errors print Validation failed, set exit code 1 and return before any spec is written. Skill: a failed validate or a mismatched main spec stops the archive with the change folder left in place." data-node-label="Archive stops" tabindex="0" role="button" aria-label="Focus Archive stops, nothing is moved, Gates &amp; failures" aria-pressed="false" data-node-kind="security" data-node-sublabel="nothing is moved" data-node-context="Gates &amp; failures" data-node-card="" aria-description="CLI: validation errors print Validation failed, set exit code 1 and return before any spec is written. Skill: a failed validate or a mismatched main spec stops the archive with the change folder left in place.">
+          <title>Archive stops · nothing is moved · Gates &amp; failures</title>
+          <rect x="976" y="700" width="184" height="68" rx="8" class="c-mask"/>
+          <rect x="976" y="700" width="184" height="68" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(983.6666666666666 728.6666666666666) scale(0.6666666666666666)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" x="1001" y="729.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="154">Archive stops</text>
+          <text x="1001" y="746" class="t-muted" font-size="8.5" text-anchor="start" data-card-width="154">nothing is moved</text>
         </g>
 
         <!-- Edge labels -->
-        <g data-edge-from="node-0" data-edge-to="node-1" data-edge-label="record changes" data-edge-key="0" data-edge-id="edge-1">
-          <rect x="148.20000000000002" y="250" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="186.8" y="260" class="t-edge-emphasis" font-size="8" text-anchor="middle">record changes</text>
+        <g data-edge-from="propose" data-edge-to="changes" data-edge-label="write deltas and tasks" data-edge-key="0" data-edge-id="e1">
+          <rect x="138.39999999999998" y="318" width="115.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="196.2" y="328" class="t-edge-emphasis" font-size="8" text-anchor="middle">write deltas and tasks</text>
         </g>
-        <g data-edge-from="node-1" data-edge-to="node-2" data-edge-label="apply the plan" data-edge-key="1" data-edge-id="edge-2">
-          <rect x="207.60000000000002" y="318" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="246.20000000000002" y="328" class="t-edge-emphasis" font-size="8" text-anchor="middle">apply the plan</text>
+        <g data-edge-from="cli" data-edge-to="fail" data-edge-label="delta errors, exit 1" data-edge-key="1" data-edge-id="e10" data-edge-authored-index="9">
+          <rect x="680.5" y="721" width="106" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="733.5" y="731" class="t-edge-security" font-size="8" text-anchor="middle">delta errors, exit 1</text>
         </g>
-        <g data-edge-from="node-2" data-edge-to="node-3" data-edge-label="check deltas" data-edge-key="2" data-edge-id="edge-3">
-          <rect x="418.8" y="160" width="67.6" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="452.6" y="170" class="t-edge-emphasis" font-size="8" text-anchor="middle">check deltas</text>
+        <g data-edge-from="changes" data-edge-to="apply" data-edge-label="work through tasks.md" data-edge-key="2" data-edge-id="e2" data-edge-authored-index="1">
+          <rect x="266" y="634" width="110.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="321.4" y="644" class="t-edge-emphasis" font-size="8" text-anchor="middle">work through tasks.md</text>
         </g>
-        <g data-edge-from="node-3" data-edge-to="node-4" data-edge-label="merge and move" data-edge-key="3" data-edge-id="edge-4">
-          <rect x="418.8" y="318" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="457.40000000000003" y="328" class="t-edge-emphasis" font-size="8" text-anchor="middle">merge and move</text>
+        <g data-edge-from="apply" data-edge-to="choice" data-edge-label="all tasks done" data-edge-key="3" data-edge-id="e3" data-edge-authored-index="2">
+          <rect x="404.79999999999995" y="160" width="77.2" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="443.4" y="170" class="t-edge-emphasis" font-size="8" text-anchor="middle">all tasks done</text>
         </g>
-        <g data-edge-from="node-3" data-edge-to="node-5" data-edge-label="invalid delta" data-edge-key="4" data-edge-id="edge-5">
-          <rect x="442.4" y="476" width="72.4" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
-          <text x="478.59999999999997" y="486" class="t-edge-security" font-size="8" text-anchor="middle">invalid delta</text>
+        <g data-edge-from="choice" data-edge-to="sync" data-edge-label="Sync now" data-edge-key="4" data-edge-id="e4" data-edge-authored-index="3">
+          <rect x="551.8" y="160" width="48.4" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="576" y="170" class="t-edge-emphasis" font-size="8" text-anchor="middle">Sync now</text>
+        </g>
+        <g data-edge-from="sync" data-edge-to="vspecs" data-edge-label="merge, then validate" data-edge-key="5" data-edge-id="e5" data-edge-authored-index="4">
+          <rect x="722" y="240" width="106" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="775" y="250" class="t-edge-emphasis" font-size="8" text-anchor="middle">merge, then validate</text>
+        </g>
+        <g data-edge-from="vspecs" data-edge-to="archived" data-edge-label="mv change to archive/" data-edge-key="6" data-edge-id="e6" data-edge-authored-index="5">
+          <rect x="1012.6" y="391" width="110.8" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="1068" y="401" class="t-edge-emphasis" font-size="8" text-anchor="middle">mv change to archive/</text>
+        </g>
+        <g data-edge-from="vspecs" data-edge-to="fail" data-edge-label="validation fails" data-edge-key="7" data-edge-id="e7" data-edge-authored-index="6">
+          <rect x="1081.1999999999998" y="318" width="86.8" height="14" rx="7" class="c-mask c-pill c-pill-security"/>
+          <text x="1124.6" y="328" class="t-edge-security" font-size="8" text-anchor="middle">validation fails</text>
+        </g>
+        <g data-edge-from="apply" data-edge-to="cli" data-edge-label="or run CLI archive" data-edge-key="8" data-edge-id="e8" data-edge-authored-index="7">
+          <rect x="506.00000000000006" y="318" width="96.39999999999999" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="554.2" y="328" class="t-muted" font-size="8" text-anchor="middle">or run CLI archive</text>
+        </g>
+        <g data-edge-from="cli" data-edge-to="archived" data-edge-label="write specs, move" data-edge-key="9" data-edge-id="e9" data-edge-authored-index="8">
+          <rect x="779.2" y="398" width="91.6" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="825" y="408" class="t-muted" font-size="8" text-anchor="middle">write specs, move</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="">
-          <text x="20" y="656" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="676" data-legend-width="67">
-            <rect x="20" y="668" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
-            <text x="42" y="676" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
+          <text x="20" y="814" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="834" data-legend-width="67">
+            <rect x="20" y="826" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
+            <text x="42" y="834" class="t-muted" font-size="7.5" font-weight="500">Logic</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-x="94" data-legend-baseline="676" data-legend-width="99">
-            <rect x="94" y="668" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
-            <text x="116" y="676" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
+          <g data-legend-semantic-kind="security" data-legend-x="94" data-legend-baseline="834" data-legend-width="99">
+            <rect x="94" y="826" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>
+            <text x="116" y="834" class="t-muted" font-size="7.5" font-weight="500">Gate / error</text>
           </g>
-          <g data-legend-semantic-kind="database" data-legend-x="200" data-legend-baseline="676" data-legend-width="99">
-            <rect x="200" y="668" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
-            <text x="222" y="676" class="t-muted" font-size="7.5" font-weight="500">Data / state</text>
+          <g data-legend-semantic-kind="database" data-legend-x="200" data-legend-baseline="834" data-legend-width="99">
+            <rect x="200" y="826" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
+            <text x="222" y="834" class="t-muted" font-size="7.5" font-weight="500">Data / state</text>
+          </g>
+          <g data-legend-semantic-kind="external" data-legend-x="306" data-legend-baseline="834" data-legend-width="113">
+            <rect x="306" y="826" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
+            <text x="328" y="834" class="t-muted" font-size="7.5" font-weight="500">External system</text>
           </g>
         </g>
-      </svg>
+      <text x="16" y="885" style="white-space: pre; font-size: 13px; fill: var(--text);">1. choice — Choose sync or cancel — The archive skill asks Sync now, Archive without syncing or Cancel, and also asks to confirm when artifacts or tas</text><text x="16" y="904" style="white-space: pre; font-size: 13px; fill: var(--text);">ks are incomplete. Cancel stops before anything is archived.</text><text x="16" y="931" style="white-space: pre; font-size: 13px; fill: var(--text);">2. propose — Draft proposal and deltas — The spec-driven schema tells the agent to write proposal, then specs as delta operations (ADDED, MODIFIED, RE</text><text x="16" y="950" style="white-space: pre; font-size: 13px; fill: var(--text);">MOVED, RENAMED), then design and tasks.</text><text x="16" y="977" style="white-space: pre; font-size: 13px; fill: var(--text);">3. apply — Implement tasks — The apply skill reads openspec instructions apply (a blocked state pauses it), implements pending tasks and marks each - </text><text x="16" y="996" style="white-space: pre; font-size: 13px; fill: var(--text);">[ ] as - [x] in the tracked file.</text><text x="16" y="1023" style="white-space: pre; font-size: 13px; fill: var(--text);">4. sync — Agent merges deltas — On Sync, the skill runs the openspec-sync-specs workflow, or merges inline if that skill is missing: the agent applies</text><text x="16" y="1042" style="white-space: pre; font-size: 13px; fill: var(--text);"> ADDED, MODIFIED, REMOVED and RENAMED blocks into openspec/specs. The merge is agent-driven, not code.</text><text x="16" y="1069" style="white-space: pre; font-size: 13px; fill: var(--text);">5. vspecs — openspec validate --specs — The sync skill tells the agent to run openspec validate --specs and not to claim success on failure; the archi</text><text x="16" y="1088" style="white-space: pre; font-size: 13px; fill: var(--text);">ve skill then verifies each main spec and stops before moving if any differs. The validator is CLI code, but nothing in code forces the agent to run i</text><text x="16" y="1107" style="white-space: pre; font-size: 13px; fill: var(--text);">t or blocks the mv.</text><text x="16" y="1134" style="white-space: pre; font-size: 13px; fill: var(--text);">6. cli — openspec archive (CLI) — The CLI validates the delta specs, confirms when tasks are incomplete unless --yes, rebuilds and validates each merg</text><text x="16" y="1153" style="white-space: pre; font-size: 13px; fill: var(--text);">ed spec, writes it and moves the change. --no-validate skips the check after a confirmation. The skill path does not call this command, and the CLI he</text><text x="16" y="1172" style="white-space: pre; font-size: 13px; fill: var(--text);">lp says its spec merge is in maintenance mode.</text><text x="16" y="1199" style="white-space: pre; font-size: 13px; fill: var(--text);">7. changes — changes/&lt;name&gt;/ — The change folder holds the delta specs and the tasks.md checklist. The deltas stay here, apart from the live specs, un</text><text x="16" y="1218" style="white-space: pre; font-size: 13px; fill: var(--text);">til an archive merges them.</text><text x="16" y="1245" style="white-space: pre; font-size: 13px; fill: var(--text);">8. archived — Live specs + archive/ — Main specs under openspec/specs are updated and the change folder is moved to archive/YYYY-MM-DD-&lt;name&gt;.</text><text x="16" y="1272" style="white-space: pre; font-size: 13px; fill: var(--text);">9. fail — Archive stops — CLI: validation errors print Validation failed, set exit code 1 and return before any spec is written. Skill: a failed valid</text><text x="16" y="1291" style="white-space: pre; font-size: 13px; fill: var(--text);">ate or a mismatched main spec stops the archive with the change folder left in place.</text></svg>
