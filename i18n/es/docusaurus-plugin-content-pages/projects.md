@@ -1,106 +1,164 @@
-# Proyectos# Projects
-
-
-
-Aquí encontrarás una selección de mis proyectos más destacados. Cada uno representa un desafío único y un aprendizaje valioso.Here you'll find a selection of my most notable projects. Each one represents a unique challenge and valuable learning.
-
-
-
-------
-
-
-
-## 🚀 Proyectos Destacados## 🚀 Featured Projects
-
-
-
-### ⭐ [Tachograph Structure](https://github.com/valdepeace/tachograph-structure)### ⭐ [Tachograph Structure](https://github.com/valdepeace/tachograph-structure)
-
-
-
-**Descripción:** Librería Java para trabajar con la estructura de datos de tacógrafos digitales. Proyecto con mayor número de estrellas (10 ⭐).**Description:** Java library for working with digital tachograph data structure. Project with the highest number of stars (10 ⭐).
-
-
-
-**Tecnologías:** Java**Technologies:** Java
-
-
-
-**Características:****Features:**
-
-- Digital tachograph file parsing
-
-- Parseo de archivos de tacógrafo digital- Robust and typed data structure
-
----
 # Proyectos
 
-Aquí encontrarás una selección de mis proyectos y contribuciones open source más destacados. Cada proyecto incluye una breve descripción, tecnologías y enlaces al código.
+Aquí encontrarás una selección de mis proyectos más destacados. Cada uno representa un desafío único y un aprendizaje valioso.
 
-## 🚀 Proyectos destacados
+---
 
-### ⭐ Tachograph Structure
+## 🚀 Proyectos Destacados
+
+### ⭐ [Tachograph Structure](https://github.com/valdepeace/tachograph-structure)
 
 **Descripción:** Librería Java para trabajar con la estructura de datos de tacógrafos digitales. Proyecto con mayor número de estrellas (10 ⭐).
 
 **Tecnologías:** Java
 
-**Enlaces:**
+**Características:**
+- Parseo de archivos de tacógrafo digital
+- Estructura de datos robusta y tipada
+- Licencia MIT - Código abierto
+- 4 forks de la comunidad
 
-- Código fuente: https://github.com/valdepeace/tachograph-structure
-- Estrellas: https://github.com/valdepeace/tachograph-structure/stargazers
+**Enlaces:**
+- [Código fuente](https://github.com/valdepeace/tachograph-structure) 💻
+- [⭐ 10 estrellas](https://github.com/valdepeace/tachograph-structure/stargazers)
 
 ---
 
-### 📊 Seismograph AmChart
+### 📊 [Seismograph AmChart](https://github.com/valdepeace/seismograph-amchart)
 
-**Descripción:** Visualización de datos sísmicos usando AmCharts. Herramienta para representación gráfica y análisis.
+**Descripción:** Visualización de datos sísmicos usando AmCharts. Herramienta avanzada de representación gráfica.
 
 **Tecnologías:** JavaScript, AmCharts
 
-**Enlace:** https://github.com/valdepeace/seismograph-amchart
+**Características:**
+- Visualización de datos en tiempo real
+- Gráficos interactivos y responsivos
+- Licencia MIT
+
+**Enlaces:**
+- [Código fuente](https://github.com/valdepeace/seismograph-amchart) 💻
 
 ---
 
-### 🎮 Game Ionic PWA
+### 🎮 [Game Ionic PWA](https://github.com/valdepeace/game-ionic-pwa)
 
-**Descripción:** Colección de juegos desarrollados como Progressive Web App con Ionic.
+**Descripción:** Colección de juegos desarrollados como Progressive Web App con Ionic Framework.
 
 **Tecnologías:** TypeScript, Ionic, PWA
 
+**Características:**
+- Progressive Web App
+- Compatible con dispositivos móviles
+- Framework Ionic moderno
+- Apache License 2.0
+
 **Enlaces:**
-
-- Código fuente: https://github.com/valdepeace/game-ionic-pwa
-- API backend: https://github.com/valdepeace/game-ionic-pwa-api
-
----
-
-### ⚡ Electron Stimulsoft
-
-**Descripción:** Integración de Stimulsoft Reports con Electron para crear aplicaciones de escritorio con generación de informes.
-
-**Tecnologías:** TypeScript, Electron, Node.js
-
-**Enlace:** https://github.com/valdepeace/electron-stimulsoft
+- [Código fuente](https://github.com/valdepeace/game-ionic-pwa) 💻
+- [API Backend](https://github.com/valdepeace/game-ionic-pwa-api) 🔧
 
 ---
 
-### 📡 Node-RED Contrib Ruptela
+### ⚡ [Electron Stimulsoft](https://github.com/valdepeace/electron-stimulsoft)
 
-**Descripción:** Nodo personalizado para Node-RED que implementa el protocolo de tracking GPS de Ruptela.
+**Descripción:** Integración de Stimulsoft Reports con Electron para crear aplicaciones de escritorio con capacidades de generación de informes.
+
+**Tecnologías:** TypeScript, Electron, Node.js, Stimulsoft
+
+**Características:**
+- Aplicación de escritorio multiplataforma
+- Generación avanzada de informes
+- Integración con Stimulsoft Reports
+- Licencia MIT
+
+**Enlaces:**
+- [Código fuente](https://github.com/valdepeace/electron-stimulsoft) 💻
+
+---
+
+### 📡 [Node-RED Contrib Ruptela](https://github.com/valdepeace/node-red-contrib-ruptela)
+
+**Descripción:** Nodo personalizado para Node-RED que implementa el protocolo de seguimiento GPS de Ruptela.
 
 **Tecnologías:** JavaScript, Node-RED
 
-**Enlace:** https://github.com/valdepeace/node-red-contrib-ruptela
+**Características:**
+- Protocolo de seguimiento GPS
+- Integración con Node-RED
+- Procesamiento de datos de geolocalización
+- Licencia MIT
+
+**Enlaces:**
+- [Código fuente](https://github.com/valdepeace/node-red-contrib-ruptela) 💻
 
 ---
 
-## 📊 Estadísticas y enlaces
+### 🔌 [LoopBack Connectors](https://github.com/valdepeace)
 
-- Repositorios públicos: 116+
-- Proyecto más popular: tachograph-structure (10 ⭐)
-- Ver todos los proyectos: https://github.com/valdepeace?tab=repositories
+**Descripción:** Conectores personalizados para el framework LoopBack.
+
+**Proyectos:**
+- **loopback-connector-minio** - Conector para MinIO Object Storage
+- **loopback-connector-imap** - Conector IMAP para la gestión de correo electrónico
+
+**Tecnologías:** JavaScript, LoopBack, Node.js
+
+**Enlaces:**
+- [Conector MinIO](https://github.com/valdepeace/loopback-connector-minio) 💻
+- [Conector IMAP](https://github.com/valdepeace/loopback-connector-imap) 📧
 
 ---
 
-¿Tienes una idea o quieres colaborar en alguno de estos proyectos? [Contáctame →](/about)
+## 🌱 Proyectos Recientes
+
+### 🤖 [Awesome IA](https://github.com/valdepeace/awesome-ia)
+
+**Descripción:** Colección curada de recursos de Inteligencia Artificial.
+
+**Enlaces:**
+- [Ver recursos](https://github.com/valdepeace/awesome-ia) 📚
+
+---
+
+## 🤝 Contribuciones Open Source
+
+He contribuido a varios proyectos de la comunidad:
+
+- **Mastra** - Framework de agentes de IA en TypeScript
+- **LoopBack4 Microservice Catalog** - Catálogo de microservicios
+- **AST Explorer** - Herramienta para explorar ASTs
+- **Awesome Node.js** - Lista curada de paquetes de Node.js
+
+---
+
+## 📊 Estadísticas
+
+- **116+ repositorios públicos** en GitHub
+- **⭐ Proyecto más popular:** tachograph-structure (10 estrellas)
+- **Logros:** Arctic Code Vault Contributor, Pull Shark x2
+- **Tecnologías principales:** TypeScript, JavaScript, Java
+
+---
+
+## 💼 Experiencia Profesional
+
+**Empresas:**
+- Nttdata
+- Capitole Consulting
+- Lynxspa España
+- Thingtrack sl
+
+**Ubicación:** Sevilla, España
+
+---
+
+## 🔗 Ver Más
+
+[Ver todos mis proyectos en GitHub →](https://github.com/valdepeace?tab=repositories)
+
+---
+
+## 💡 ¿Tienes una idea?
+
+Si tienes un proyecto interesante o quieres colaborar, ¡me encantaría saber de ti!
+
+[Contáctame →](/about#contact)
